@@ -97,7 +97,7 @@ export function dashboard(ctx: Ctx, mode?: unknown) {
   let leftBySkipping = 0;
   let forced = 0;
   for (const r of resp) {
-    if (r.outcome === "dropped") continue;
+    if (r.outcome === "dropped" || r.outcome === "unscored") continue;
     const t = byTopic[r.topic];
     t.total++;
     if (r.outcome !== "blank") t.answered++;

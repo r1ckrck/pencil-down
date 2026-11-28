@@ -24,6 +24,8 @@ export type QuestionPayload =
       imageHeight: number;
       options: Option[];
       optionLabels: [string, string, string, string] | null; // printed labels for A–D, e.g. 1–4; null = printed A–D
+      animated: boolean;
+      animation: string | null; // the original animated GIF, when recovered
     }
   | {
       id: string;

@@ -93,7 +93,7 @@ FIXED = failed on first check, corrected, re-verified. Commands run in `app/`; t
 | Feature | Status | Evidence |
 |---|---|---|
 | §5.3 Journal: same-prompt re-attempt after 10–14 days | FIXED | `POST /api/sessions` takes `promptId` for `b-drill`; the journal's Re-attempt opens the start dialog on that prompt. `session-b.test.ts › re-attempt`; e2e "Journal: … re-attempt" (also: a quit re-attempt keeps the prompt due, dated from the last committed attempt) |
-| Animated questions in past papers shown as a still with a note | PASS | screen `pa-pastpaper-animated` |
+| Animated questions in past papers play their original GIF; any without one is not scored | PASS | 12 of 15 GIFs recovered (`pipeline/extract/part_a_animations.py`): all 10 in the CEED 2020–26 past papers, plus UCEED 2022 Q06 and Q39 from the Internet Archive. UCEED 2021 Q31, 2023 Q56 and 2024 Q31 not found; UCEED papers are not served. `session-a.test.ts › past paper` (unscored, GIF payload); phone check of CEED 2024 Q28 |
 | Touch targets ≥ 44 px | FIXED | segmented options (drill count), slot chips, past-paper scan on narrow screens, card credit link (44 px hit area); screen walk lists none below 44 |
 
 ## Known limitations

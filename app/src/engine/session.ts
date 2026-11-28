@@ -7,7 +7,7 @@ import { KINDS, type Kind, hasPartA, hasPartB } from "./kinds";
 import { type Db, tx } from "../db/db";
 import { ApiError, badRequest, conflict, notFound } from "./errors";
 import { dueQuestionIds, recordOutcome } from "./errorlog";
-import { questionKey } from "./items";
+import { isUnscored, questionKey } from "./items";
 import { type Mode, type Switches, isMode, switchesFor } from "./modes";
 import {
   type PartBPlan,
@@ -409,6 +409,10 @@ function closeA(ctx: Ctx, sid: number, at: number, status: "completed" | "quit" 
   for (const r of responses(db, sid)) {
     const key = questionKey(ctx, r.question_id);
     if (!key) continue;
+    if (isUnscored(ctx, r.question_id)) {
+      upd.run("unscored", 0, sid, r.pos);
+      continue;
+    }
     const input = r.answer ? (JSON.parse(r.answer) as AnswerInput) : null;
     const scored = scoreAnswer(key.answer, input, s.config.scheme);
     upd.run(scored.outcome, scored.marks, sid, r.pos);

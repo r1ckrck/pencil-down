@@ -63,7 +63,8 @@ export interface PartAQuestion {
   answerStatus: Exclude<AnswerStatus, "constructed">;
   topic: Topic;
   difficulty: Difficulty;
-  animated: boolean; // original used an animated GIF: excluded from mocks, drills and revisit; shown as a still with a note in past papers
+  animated: boolean; // original used an animated GIF: excluded from mocks, drills and revisit; served only in past papers
+  animation?: string; // path relative to content/part-a/ of the original GIF; an animated question without one is shown as a still and not scored
   explanation: string | null; // markdown; must reach the stored answer
   optionLabels?: [string, string, string, string]; // labels as printed when not A–D, e.g. ["1","2","3","4"] or ["a","b","c","d"]; maps in order to A–D
   excluded?: string; // reason the question is kept for its paper but never served in mocks, drills or revisit (duplicate, ambiguous, subjective)

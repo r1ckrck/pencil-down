@@ -665,7 +665,8 @@
     "topic": "observation",
     "difficulty": 2,
     "animated": true,
-    "explanation": null
+    "explanation": null,
+    "animation": "images/ceed-2020-q30.gif"
   },
   {
     "id": "ceed-2020-q31",
@@ -1629,7 +1630,8 @@
     "topic": "design-knowledge",
     "difficulty": 2,
     "animated": true,
-    "explanation": null
+    "explanation": null,
+    "animation": "images/ceed-2021-q33.gif"
   },
   {
     "id": "ceed-2021-q34",
@@ -1734,7 +1736,8 @@
     "topic": "observation",
     "difficulty": 2,
     "animated": true,
-    "explanation": null
+    "explanation": null,
+    "animation": "images/ceed-2021-q38.gif"
   },
   {
     "id": "ceed-2021-q39",
@@ -2165,7 +2168,8 @@
     "topic": "observation",
     "difficulty": 2,
     "animated": true,
-    "explanation": null
+    "explanation": null,
+    "animation": "images/ceed-2022-q16.gif"
   },
   {
     "id": "ceed-2022-q17",
@@ -4269,7 +4273,8 @@
     "topic": "design-knowledge",
     "difficulty": 2,
     "animated": true,
-    "explanation": "In animation, **more frames go where the object moves slowly or changes a lot**. This is the **slow-in, slow-out** rule (also called ease in and ease out): drawings bunch up close together where motion slows, and spread far apart where it is fast.\n\nFollow the fish's arc: it leaves the water at A, rises through B, peaks at C and falls towards D.\n- **C (the peak):** the fish loses its upward speed, hangs for a moment and turns from nose-up to nose-down. Each frame moves it only slightly, so this point needs the most drawings. **Answer: C.**\n- **A:** the fish bursts out of the water at top speed, so it needs few, widely spaced frames.\n- **B:** it is still rising quickly, partway up, so the frames are spaced fairly wide.\n- **D:** gravity has sped it back up as it dives, so again it needs few frames."
+    "explanation": "In animation, **more frames go where the object moves slowly or changes a lot**. This is the **slow-in, slow-out** rule (also called ease in and ease out): drawings bunch up close together where motion slows, and spread far apart where it is fast.\n\nFollow the fish's arc: it leaves the water at A, rises through B, peaks at C and falls towards D.\n- **C (the peak):** the fish loses its upward speed, hangs for a moment and turns from nose-up to nose-down. Each frame moves it only slightly, so this point needs the most drawings. **Answer: C.**\n- **A:** the fish bursts out of the water at top speed, so it needs few, widely spaced frames.\n- **B:** it is still rising quickly, partway up, so the frames are spaced fairly wide.\n- **D:** gravity has sped it back up as it dives, so again it needs few frames.",
+    "animation": "images/ceed-2024-q28.gif"
   },
   {
     "id": "ceed-2024-q29",
@@ -5066,7 +5071,8 @@
     "topic": "observation",
     "difficulty": 2,
     "animated": true,
-    "explanation": null
+    "explanation": null,
+    "animation": "images/ceed-2025-q20.gif"
   },
   {
     "id": "ceed-2025-q21",
@@ -5381,7 +5387,8 @@
     "topic": "observation",
     "difficulty": 2,
     "animated": true,
-    "explanation": null
+    "explanation": null,
+    "animation": "images/ceed-2025-q35.gif"
   },
   {
     "id": "ceed-2025-q36",
@@ -5680,7 +5687,8 @@
     "topic": "observation",
     "difficulty": 2,
     "animated": true,
-    "explanation": null
+    "explanation": null,
+    "animation": "images/ceed-2026-q05.gif"
   },
   {
     "id": "ceed-2026-q06",
@@ -5943,7 +5951,8 @@
     "topic": "observation",
     "difficulty": 2,
     "animated": true,
-    "explanation": null
+    "explanation": null,
+    "animation": "images/ceed-2026-q16.gif"
   },
   {
     "id": "ceed-2026-q17",
@@ -6347,7 +6356,8 @@
     "topic": "mechanisms",
     "difficulty": 3,
     "animated": true,
-    "explanation": null
+    "explanation": null,
+    "animation": "images/ceed-2026-q35.gif"
   },
   {
     "id": "ceed-2026-q36",

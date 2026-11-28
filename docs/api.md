@@ -32,7 +32,8 @@ type Switches = { questionTimer: boolean; forcedSkip: boolean; phaseTimer: boole
 type QuestionPayload =                                   // never contains the key
   | { id; source: "real"; format; topic; label: "CEED 2026 · Q14";
       image: "/content/part-a/images/…"; imageWidth; imageHeight; options: ["A","B","C","D"];
-      optionLabels: [string, string, string, string] | null /* as printed, in A–D order, e.g. ["1","2","3","4"]; null = A–D */ }
+      optionLabels: [string, string, string, string] | null /* as printed, in A–D order, e.g. ["1","2","3","4"]; null = A–D */,
+      animated: boolean, animation: string | null /* the original GIF, when recovered */ }
   | { id; source: "generated"; format; topic; label; stem: string; figure: string /* SVG */;
       options: { label: Option; svg: string }[] | null /* NAT */ };
 
@@ -154,12 +155,12 @@ Images are static files: `/content/part-a/…`, `/content/part-b/…`, `/content
     forcedSkips: number,
     calibration: { sure: {answered, correct, accuracy}, unsure: {…} },
     questions: { pos, id, source, format, topic, answer, confidence, key: Key, answerStatus,
-                 explanation, outcome: "correct"|"partial"|"wrong"|"blank"|"dropped",
+                 explanation, outcome: "correct"|"partial"|"wrong"|"blank"|"dropped"|"unscored",
                  marks, maxMarks, timeMs, budgetMs, visits, forcedSkip, question: QuestionPayload }[]
   },
   partB: null | BResults
 }
-type Tally = { correct, partial, wrong, skipped, dropped, marks, max };
+type Tally = { correct, partial, wrong, skipped, dropped, unscored, marks, max };
 type BResults = { id, pos, slot, status, progress: Progress|null /* null before the self-paced flow */,
   prompt: PromptPayload, secondsToCommit, commitTargetS, autoCommitted, label /* earlier sessions only */,
   ideaCount, rereads, usedMs: number|null, ratings: {criterion, value}[],
@@ -186,7 +187,7 @@ type BResults = { id, pos, slot, status, progress: Progress|null /* null before 
 
 ## Rules the server applies
 
-- **Selection**: retired (real, 2 correct, any mode), animated, dropped and `excluded` questions never enter mocks, drills or revisit. Past papers serve the whole paper in printed order with its own scheme (retired, animated, dropped and excluded included). Retired generators are never selected. Mocks: 8 NAT / 10 MSQ / 26 MCQ, topic quotas from `content/meta/topic-weights.json`, ~30% of visual-topic slots generated, unseen first; served NAT → MSQ → MCQ. Seeds are chosen server-side and live in the question id.
+- **Selection**: retired (real, 2 correct, any mode), animated, dropped and `excluded` questions never enter mocks, drills or revisit. Past papers serve the whole paper in printed order with its own scheme (retired, animated, dropped and excluded included). A real payload carries `animated` and `animation` (the original GIF's URL, or null); an animated question with no animation closes as outcome `unscored` (0 marks, 0 max, no mastery or error log). Retired generators are never selected. Mocks: 8 NAT / 10 MSQ / 26 MCQ, topic quotas from `content/meta/topic-weights.json`, ~30% of visual-topic slots generated, unseen first; served NAT → MSQ → MCQ. Seeds are chosen server-side and live in the question id.
 - **Generated snapshots**: a generated question is stored whole (`generated_questions`) when its session is created; payload, key, explanation, scoring, results and revisit all read that copy, so generator changes never alter served questions. Ids served before snapshots existed are rebuilt once from `generators/legacy-v1` (backfilled on the first request after start, otherwise on first read) and stored.
 - **Option labels**: real questions whose paper prints 1–4 or a–d carry `optionLabels`; answers and keys stay A–D on the wire, the UI shows the printed label (results: `2 (B)`), and the keyboard accepts the printed label or A–D.
 - **Scoring**: spec §9 (current scheme) except past papers (their own scheme, incl. non-partial MSQ). `ANY` scores the best alternative; `DROPPED` gives everyone its marks.

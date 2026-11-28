@@ -175,10 +175,11 @@ interface Tally {
   wrong: number;
   skipped: number;
   dropped: number;
+  unscored: number;
   marks: number;
   max: number;
 }
-const tally = (): Tally => ({ correct: 0, partial: 0, wrong: 0, skipped: 0, dropped: 0, marks: 0, max: 0 });
+const tally = (): Tally => ({ correct: 0, partial: 0, wrong: 0, skipped: 0, dropped: 0, unscored: 0, marks: 0, max: 0 });
 
 export function partAResults(ctx: Ctx, sid: number) {
   const s = settled(ctx, sid);
@@ -193,19 +194,19 @@ export function partAResults(ctx: Ctx, sid: number) {
   let forcedSkips = 0;
   const questions = responses(ctx.db, sid).map((r) => {
     const key = questionKey(ctx, r.question_id);
-    const max = key?.answer.kind === "DROPPED" ? key.answer.marks : fullMarks(r.format, scheme);
     const outcome = r.outcome ?? "blank";
+    const max = outcome === "unscored" ? 0 : key?.answer.kind === "DROPPED" ? key.answer.marks : fullMarks(r.format, scheme);
     const marks = r.marks ?? 0;
     for (const t of [total, (byFormat[r.format] ??= tally()), (byTopic[r.topic] ??= tally())]) {
       t.marks += marks;
       t.max += max;
       if (outcome === "blank") t.skipped++;
-      else t[outcome as "correct" | "partial" | "wrong" | "dropped"]++;
+      else t[outcome as "correct" | "partial" | "wrong" | "dropped" | "unscored"]++;
     }
     if (marks < 0) lostToWrong += -marks;
     if (outcome === "blank") leftBySkipping += max;
     if (r.forced_skip) forcedSkips++;
-    if (outcome !== "blank" && outcome !== "dropped") {
+    if (outcome !== "blank" && outcome !== "dropped" && outcome !== "unscored") {
       cal[r.confidence].answered++;
       if (outcome === "correct") cal[r.confidence].correct++;
     }

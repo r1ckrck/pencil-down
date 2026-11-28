@@ -95,7 +95,8 @@ def main():
         check(not orphans, f"{p['id']}: orphan keys {sorted(orphans)}")
         for q in qs:
             qid, a = q["id"], q["answer"]
-            check(FIELDS <= set(q) <= FIELDS | {"excluded"}, f"{qid}: fields {sorted(set(q) ^ FIELDS)}")
+            check(FIELDS <= set(q) <= FIELDS | {"excluded", "animation"}, f"{qid}: fields {sorted(set(q) ^ FIELDS)}")
+            check("animation" not in q or q["animated"], f"{qid}: animation on a question not marked animated")
             reason = tags.get(qid, {}).get("excluded")
             check(q.get("excluded") == reason and (reason is None or len(reason) > 10), f"{qid}: excluded")
             if reason and reason.startswith("duplicate of "):

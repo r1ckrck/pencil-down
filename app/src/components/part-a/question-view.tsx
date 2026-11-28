@@ -4,7 +4,7 @@ import * as DialogPrimitive from "@radix-ui/react-dialog";
 import { MagnifyingGlassPlus, X } from "@phosphor-icons/react";
 import { useState } from "react";
 import { Figure } from "@/components/ui/figure";
-import { RoleLabel } from "@/components/ui/label";
+import { Eyebrow, RoleLabel } from "@/components/ui/label";
 import { cn } from "@/lib/cn";
 import type { QuestionPayload } from "./types";
 
@@ -92,7 +92,7 @@ export function QuestionView({
   compact = false,
 }: {
   question: QuestionPayload;
-  /** Past papers: the original used an animation; we show its still. */
+  /** Past papers: the original used an animation (played below the scan when recovered). */
   animated?: boolean;
   /** Results review: smaller figure. */
   compact?: boolean;
@@ -101,7 +101,22 @@ export function QuestionView({
     return (
       <div className="flex flex-col gap-3" style={{ maxWidth: compact ? 720 : question.imageWidth }}>
         <ScanZoom src={question.image} alt={question.label} width={question.imageWidth} height={question.imageHeight} />
-        {animated && <RoleLabel>This question was animated in the original paper.</RoleLabel>}
+        {question.animation ? (
+          <figure className="flex flex-col gap-2" data-testid="question-animation">
+            <Eyebrow>The original animation · plays on a loop</Eyebrow>
+            {/* eslint-disable-next-line @next/next/no-img-element -- animated GIF: Next's optimiser would flatten it */}
+            <img
+              src={question.animation}
+              alt={`Animation for ${question.label}`}
+              loading="lazy"
+              className={cn("block h-auto w-full max-w-full rounded-md border border-hairline", SCAN_BLEND)}
+            />
+          </figure>
+        ) : (
+          (animated || question.animated) && (
+            <RoleLabel>The original animation is not available, so this question is not scored.</RoleLabel>
+          )
+        )}
       </div>
     );
   }

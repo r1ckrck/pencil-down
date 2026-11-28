@@ -14,7 +14,8 @@ export type AnswerInput =
   | { kind: "MSQ"; options: Option[] }
   | { kind: "NAT"; value: number };
 
-export type Outcome = "correct" | "partial" | "wrong" | "blank" | "dropped";
+// unscored: an animated question whose animation could not be recovered; no marks either way.
+export type Outcome = "correct" | "partial" | "wrong" | "blank" | "dropped" | "unscored";
 
 export interface Scored {
   outcome: Outcome;

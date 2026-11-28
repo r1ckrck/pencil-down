@@ -20,6 +20,8 @@ export type QuestionPayload =
       imageHeight: number;
       options: Option[];
       optionLabels: [string, string, string, string] | null; // printed labels for A–D when the paper does not use A–D
+      animated: boolean; // the original was an animated GIF
+      animation: string | null; // URL of that GIF under /content/part-a/, when recovered
     }
   | {
       id: string;
@@ -31,6 +33,12 @@ export type QuestionPayload =
       figure: string; // SVG markup
       options: { label: Option; svg: string }[] | null;
     };
+
+/** An animated real question whose animation was never recovered: shown as a still, not scored. */
+export function isUnscored(ctx: ItemsCtx, id: string): boolean {
+  const q = ctx.content.questionById.get(id);
+  return !!q && q.animated && !q.animation;
+}
 
 export function questionPayload(ctx: ItemsCtx, id: string): QuestionPayload | null {
   const q = ctx.content.questionById.get(id);
@@ -46,6 +54,8 @@ export function questionPayload(ctx: ItemsCtx, id: string): QuestionPayload | nu
       imageHeight: q.imageHeight,
       options: OPTIONS,
       optionLabels: q.optionLabels ?? null,
+      animated: q.animated,
+      animation: q.animation ? `/content/part-a/${q.animation}` : null,
     };
   const g = generatedQuestion(ctx, id);
   if (!g) return null;

@@ -405,11 +405,38 @@ describe("past paper", () => {
     finish(ctx, s.id);
     const res = partAResults(ctx, s.id)!;
     expect(res.score).toBeCloseTo(3 - 0.2 - 0.5 + 2); // dropped pp-q4 gives everyone 2
-    expect(res.maxScore).toBe(3 + 3 + 2 + 2 + 2);
+    expect(res.maxScore).toBe(3 + 3 + 2 + 2); // pp-q5: animated, animation never recovered → not scored
+    const q5 = res.questions.find((q) => q.id === "pp-q5")!;
+    expect(q5).toMatchObject({ outcome: "unscored", marks: 0, maxMarks: 0 });
+    expect(res.totals.unscored).toBe(1);
+    expect(ctx.db.prepare("SELECT 1 FROM error_log WHERE question_id = 'pp-q5'").get()).toBeUndefined();
     expect(res.cutoff).toBe(24.58);
     expect(res.band).toBeNull();
     const again = createSession(ctx, { kind: "past-paper", paperId: "ceed-2021" });
     expect(again.config.retake).toBe(true);
+  });
+
+  it("an animated question with its recovered animation is scored, and its payload carries the GIF", () => {
+    const withGif = fixtureContent({
+      extraQuestions: [
+        question("pp-q1", "mechanisms", "MSQ", { paperId: "ceed-2021" }),
+        question("pp-q2", "observation", "MCQ", { paperId: "ceed-2021" }),
+        question("pp-q3", "language", "NAT", { paperId: "ceed-2021" }),
+        question("pp-q4", "observation", "MCQ", { paperId: "ceed-2021", answer: { kind: "DROPPED", marks: 2 } }),
+        question("pp-q5", "observation", "MCQ", { paperId: "ceed-2021", animated: true, animation: "images/pp-q5.gif" }),
+      ],
+      papers: content.papers,
+    });
+    const ctx = makeCtx(withGif, []);
+    const s = createSession(ctx, { kind: "past-paper", paperId: "ceed-2021", mode: "easy" });
+    visit(ctx, s.id, 4);
+    const payload = sessionState(ctx, s.id).partA!.current!.question!;
+    expect(payload).toMatchObject({ animated: true, animation: "/content/part-a/images/pp-q5.gif" });
+    answer(ctx, s.id, 4, RIGHT.MCQ);
+    finish(ctx, s.id);
+    const res = partAResults(ctx, s.id)!;
+    expect(res.questions.find((q) => q.id === "pp-q5")).toMatchObject({ outcome: "correct", maxMarks: 2 });
+    expect(res.maxScore).toBe(3 + 3 + 2 + 2 + 2);
   });
 
   it("dropped questions never enter mocks, drills or revisit", () => {

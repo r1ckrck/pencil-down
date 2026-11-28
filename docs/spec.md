@@ -245,6 +245,7 @@ answer_status official | solved | constructed
 topic         one of the topic list (§7)
 difficulty    1–3
 animated      true if original used a GIF (excluded from pool)
+animation     path of the original GIF, when recovered (pipeline/extract/part_a_animations.py)
 excluded      real only, optional: reason (duplicate, ambiguous, subjective); kept in its paper, never served elsewhere
 explanation   markdown | null
 ```
@@ -308,6 +309,7 @@ Isometric solids (rotation-3d, iso-to-ortho, ortho-to-iso) follow one stated con
 ### 7.4 Eligibility (applies before any assembly)
 - **Retired:** a real question answered correctly twice (any mode, any time) is never served again. Generated questions are unique per seed, so they never repeat by construction.
 - **Never in mocks, drills or revisit:** animated, `DROPPED` by the key, or `excluded`. Past papers still serve them whole, in printed order.
+- **Animated in past papers:** the original GIF plays below the scan. An animated question whose GIF was never recovered is shown as its still and not scored (no marks either way, left out of the paper's maximum, never in the error log).
 - **Retired generators** are never selected; questions they already served still read back from their snapshot (§10).
 
 ### 7.5 Mock assembly
@@ -410,6 +412,7 @@ One continuous build, worked in this order because each step feeds the next:
 - [ ] Every 2020–2026 record has an `official` answer joined from the key; 0 orphan keys, 0 unkeyed questions.
 - [ ] A contact sheet per paper shows every crop; 100% reviewed, 0 truncated stems or options.
 - [ ] `animated: true` set on every GIF question; none appear in any assembled mock.
+- [ ] Every animated question in an eligible past paper has its original GIF; any without one is not scored.
 - [ ] Every record has exactly one topic from §7.2.
 - [ ] Every shipped explanation's conclusion equals the official answer.
 - [ ] Part B: every real 2020–2026 prompt present with its printed criteria; ≥ 50 authored prompts per slot; 0 prompts containing banned topics (grep list in `content/meta/banned.txt`).

@@ -17,7 +17,7 @@ export type ReviewQuestion = {
   key: Key | null;
   answerStatus: "official" | "solved" | "constructed" | null;
   explanation: string | null;
-  outcome: "correct" | "partial" | "wrong" | "blank" | "dropped";
+  outcome: "correct" | "partial" | "wrong" | "blank" | "dropped" | "unscored";
   marks: number;
   maxMarks: number;
   timeMs: number;
@@ -33,6 +33,7 @@ const OUTCOME: Record<ReviewQuestion["outcome"], { label: string; tone: string }
   wrong: { label: "wrong", tone: "text-bad" },
   blank: { label: "skipped", tone: "text-mute" },
   dropped: { label: "dropped", tone: "text-mute" },
+  unscored: { label: "not scored", tone: "text-mute" },
 };
 
 function keyOptions(k: Key | null): Option[] {

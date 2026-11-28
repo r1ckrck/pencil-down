@@ -12965,7 +12965,8 @@
     "topic": "observation",
     "difficulty": 2,
     "animated": true,
-    "explanation": null
+    "explanation": null,
+    "animation": "images/uceed-2022-q06.gif"
   },
   {
     "id": "uceed-2022-q07",
@@ -13728,7 +13729,8 @@
     "topic": "folding-and-patterns",
     "difficulty": 2,
     "animated": true,
-    "explanation": null
+    "explanation": null,
+    "animation": "images/uceed-2022-q39.gif"
   },
   {
     "id": "uceed-2022-q40",

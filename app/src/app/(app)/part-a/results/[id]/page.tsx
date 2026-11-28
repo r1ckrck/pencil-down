@@ -14,7 +14,7 @@ import { Metric, Stat } from "@/components/ui/stat";
 
 export const metadata: Metadata = { title: "Part A results" };
 
-type Tally = { correct: number; partial: number; wrong: number; skipped: number; dropped: number; marks: number; max: number };
+type Tally = { correct: number; partial: number; wrong: number; skipped: number; dropped: number; unscored: number; marks: number; max: number };
 
 const STATUS_NOTE: Record<string, string> = {
   quit: "Quit early. Every unanswered question was recorded as skipped.",

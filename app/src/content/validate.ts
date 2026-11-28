@@ -117,6 +117,11 @@ export function validateContent(dir: string): string[] {
     if (!TOPICS.includes(q.topic as never)) err(at, "topic not in the topic list");
     if (![1, 2, 3].includes(q.difficulty as number)) err(at, "difficulty must be 1–3");
     if (typeof q.animated !== "boolean") err(at, "animated must be boolean");
+    if (q.animation !== undefined) {
+      if (q.animated !== true) err(at, "animation set on a question not marked animated");
+      if (!isStr(q.animation) || !q.animation.endsWith(".gif")) err(at, "animation must be a .gif path");
+      else if (!existsSync(join(dir, "part-a", q.animation))) err(at, `animation missing: part-a/${q.animation}`);
+    }
     if (q.explanation !== null && typeof q.explanation !== "string") err(at, "explanation must be string | null");
     if (q.excluded !== undefined && !(isStr(q.excluded) && q.excluded.trim()))
       err(at, "excluded must be a non-empty reason string");
