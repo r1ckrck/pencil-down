@@ -1,0 +1,303 @@
+[
+  {
+    "id": "nid-a-symbols-01",
+    "source": "authored",
+    "origin": null,
+    "type": "symbols",
+    "title": "Platform signs for first-time travellers",
+    "text": "A woman from a village is taking a long-distance train alone for the first time. She cannot read Hindi, English or the local script. At a busy junction station she has to find her way using signs alone.\n\n(a) Design **5 symbols** for her: *ladies coach stops here*, *drinking water*, *wait here for your coach number*, *general (unreserved) coach*, and *ask for help here*. Draw each in a 6 cm square.\n\n(b) Draw one symbol as it would hang above the platform, with a woman standing below it for scale.\n\n(c) In **under 60 words**, explain how your set works without any words.",
+    "rules": [
+      "Pencil or pen only",
+      "Colour optional, not marked",
+      "No letters or words inside the symbols",
+      "5 symbols",
+      "Under 60 words for (c)"
+    ],
+    "criteria": [
+      {
+        "name": "Clarity without reading",
+        "marks": 5
+      },
+      {
+        "name": "Consistency as one set",
+        "marks": 4
+      },
+      {
+        "name": "Placement and scale",
+        "marks": 3
+      },
+      {
+        "name": "Explanation",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-a-symbols-02",
+    "source": "authored",
+    "origin": null,
+    "type": "symbols",
+    "title": "Status lights for a balcony washing machine",
+    "text": "A semi-automatic washing machine stands on the balcony of a small flat. The person using it is cooking in the kitchen and checks it from the doorway, about 4 metres away.\n\n(a) Design **5 status symbols** for its small display panel: *washing*, *rinsing*, *spinning*, *done*, and *lid open, cannot start*. Draw each at full size in a 3 cm circle.\n\n(b) Draw the control panel showing where the symbols sit and how the active one is shown.\n\n(c) In **2 lines each**, say how *done* and *lid open* differ so they are never confused from a distance.",
+    "rules": [
+      "Pencil or pen only",
+      "Colour optional, not marked",
+      "5 symbols",
+      "Symbols drawn at full size"
+    ],
+    "criteria": [
+      {
+        "name": "Readable from a distance",
+        "marks": 5
+      },
+      {
+        "name": "Distinct states",
+        "marks": 4
+      },
+      {
+        "name": "Panel layout",
+        "marks": 3
+      },
+      {
+        "name": "Written reasoning",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-a-symbols-03",
+    "source": "authored",
+    "origin": null,
+    "type": "symbols",
+    "title": "Spice-lid marks you read by touch",
+    "text": "A blind homemaker keeps five steel spice containers with identical round lids: *salt*, *sugar*, *red chilli*, *turmeric* and *tea leaves*. She wants to know each one by running a fingertip over the lid.\n\n(a) Design **5 raised marks**, one per lid. Draw each as a top view on a 5 cm circle and as a small side section showing the height of the raised parts.\n\n(b) Show how she would tell *salt* from *sugar* in one touch, with arrows for finger movement.\n\n(c) In **under 80 words**, explain the logic of the set and how a sighted family member would also understand it.",
+    "rules": [
+      "Pencil or pen only",
+      "Colour optional, not marked",
+      "5 marks, each in top view and side section",
+      "Marks must be readable by touch alone",
+      "Under 80 words for (c)"
+    ],
+    "criteria": [
+      {
+        "name": "Tactile distinctness",
+        "marks": 6
+      },
+      {
+        "name": "Logic of the set",
+        "marks": 6
+      },
+      {
+        "name": "Drawing clarity: views and section",
+        "marks": 4
+      },
+      {
+        "name": "Explanation",
+        "marks": 4
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-a-symbols-04",
+    "source": "authored",
+    "origin": null,
+    "type": "symbols",
+    "title": "Ripeness stamps for mandi crates",
+    "text": "At a wholesale fruit market, mango crates are marked by hand before they leave for shops. The marks are stamped with a cut half-potato dipped in ink, so each stamp can only use shapes you can carve with a few straight knife cuts.\n\n(a) Design **4 stamps** showing: *raw, keep 5 days*, *ripening, sell in 2 days*, *ripe, sell today*, and *handle gently*. Draw the carved potato face for each and the print it leaves.\n\n(b) Draw a crate side with two stamps on it as a shopkeeper would see it.\n\n(c) In **under 60 words**, say how the four stamps read as one sequence.",
+    "rules": [
+      "Pencil or pen only",
+      "Colour optional, not marked",
+      "4 stamps",
+      "Only straight cuts on the potato",
+      "Under 60 words for (c)"
+    ],
+    "criteria": [
+      {
+        "name": "Meaning at a glance",
+        "marks": 5
+      },
+      {
+        "name": "Fit to the stamping material",
+        "marks": 4
+      },
+      {
+        "name": "Sequence as a set",
+        "marks": 3
+      },
+      {
+        "name": "Explanation",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-a-symbols-05",
+    "source": "authored",
+    "origin": null,
+    "type": "symbols",
+    "title": "Glance alerts for a delivery rider",
+    "text": "A food delivery rider has his phone clipped to the handlebar. In traffic and bright sun he can look at it for under one second.\n\n(a) Design **5 alert symbols**: *customer is calling*, *address changed*, *order is ready at the restaurant*, *delay because of rain*, and *collect cash on delivery*. Draw each in a 4 cm square using one colour only.\n\n(b) Draw the phone on its mount with one alert on screen, showing its size relative to the screen.\n\n(c) Rank the five alerts by urgency and say in **one line each** how the symbol shows that urgency.",
+    "rules": [
+      "Pencil or pen only",
+      "One colour only",
+      "5 symbols",
+      "No words inside the symbols"
+    ],
+    "criteria": [
+      {
+        "name": "One-glance readability",
+        "marks": 5
+      },
+      {
+        "name": "Distinct meanings",
+        "marks": 4
+      },
+      {
+        "name": "Urgency shown visually",
+        "marks": 3
+      },
+      {
+        "name": "Written ranking",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-a-symbols-06",
+    "source": "authored",
+    "origin": null,
+    "type": "symbols",
+    "title": "Stickers for a housing society group",
+    "text": "Residents of a 60-flat housing society share one phone group for daily notices. Long messages get ignored, so the society wants a set of stickers anyone can send instead.\n\n(a) Design **6 stickers**: *water tank being cleaned*, *lift not working*, *parcel waiting at the gate*, *guest arriving, please let in*, *power cut*, and *problem solved*. Draw each in a 5 cm square.\n\n(b) Give the set one shared style element and point it out on two stickers.\n\n(c) Write the label, **3 words or fewer**, that would appear under each sticker.",
+    "rules": [
+      "Pencil or pen only",
+      "Colour optional, not marked",
+      "6 stickers",
+      "Labels of 3 words or fewer"
+    ],
+    "criteria": [
+      {
+        "name": "Meaning without the label",
+        "marks": 5
+      },
+      {
+        "name": "Consistent style",
+        "marks": 4
+      },
+      {
+        "name": "Expressiveness",
+        "marks": 3
+      },
+      {
+        "name": "Labels",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-a-symbols-07",
+    "source": "authored",
+    "origin": null,
+    "type": "symbols",
+    "title": "Bedside cards for a general ward",
+    "text": "In a government hospital's general ward, nurses, ward attendants and visiting family members all need to know a patient's needs at a glance. A small card hangs at the head of each bed.\n\n(a) Design **5 symbols** for the card: *nothing by mouth*, *risk of falling*, *needs help to walk*, *allergic to some medicines*, and *resting, do not wake*.\n\n(b) Draw one complete bed card using three of the symbols, with the patient's bed number.\n\n(c) In **under 80 words**, explain how a visitor who has never seen the card would understand *nothing by mouth*.",
+    "rules": [
+      "Pencil or pen only",
+      "Colour optional, not marked",
+      "5 symbols",
+      "Under 80 words for (c)"
+    ],
+    "criteria": [
+      {
+        "name": "Clarity for staff and visitors",
+        "marks": 6
+      },
+      {
+        "name": "Consistency as a set",
+        "marks": 6
+      },
+      {
+        "name": "Card layout",
+        "marks": 4
+      },
+      {
+        "name": "Explanation",
+        "marks": 4
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-a-symbols-08",
+    "source": "authored",
+    "origin": null,
+    "type": "symbols",
+    "title": "Expressions for a school bus",
+    "text": "A school bus has a simple round light panel on its back, the size of a plate. It shows a face, so children and the drivers behind can tell what the bus is doing.\n\n(a) Design **5 expressions** for the panel: *stopping, children getting off*, *waiting for a late child*, *about to move*, *thank you for letting me pass*, and *breakdown, keep away*. Draw each in a 6 cm circle.\n\n(b) Draw the back of the bus with one expression in place, as seen by a scooter rider behind it.\n\n(c) In **2 lines**, say which expression was hardest to show and why.",
+    "rules": [
+      "Pencil or pen only",
+      "Colour optional, not marked",
+      "5 expressions",
+      "Faces only, no words or arrows"
+    ],
+    "criteria": [
+      {
+        "name": "Expressiveness",
+        "marks": 5
+      },
+      {
+        "name": "Distinct states",
+        "marks": 4
+      },
+      {
+        "name": "Context drawing",
+        "marks": 3
+      },
+      {
+        "name": "Reflection",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-a-symbols-09",
+    "source": "authored",
+    "origin": null,
+    "type": "symbols",
+    "title": "Chalk weather marks for a village board",
+    "text": "Outside a village panchayat office, a clerk writes tomorrow's weather on a blackboard each evening for farmers. He has only white chalk and about 10 seconds to draw each mark.\n\n(a) Design **6 weather marks**: *clear and hot*, *light rain*, *heavy rain, do not spray crops*, *strong wind*, *fog in the morning*, and *cold night*. Draw each as it would look in chalk.\n\n(b) Show the stroke order for two marks with numbered arrows.\n\n(c) In **under 60 words**, explain how the marks would still read when smudged.",
+    "rules": [
+      "Pencil or pen only",
+      "Single colour, as chalk",
+      "6 marks",
+      "Each mark drawable in about 10 seconds",
+      "Under 60 words for (c)"
+    ],
+    "criteria": [
+      {
+        "name": "Clarity for farmers",
+        "marks": 6
+      },
+      {
+        "name": "Speed and simplicity of strokes",
+        "marks": 6
+      },
+      {
+        "name": "Consistency as a set",
+        "marks": 4
+      },
+      {
+        "name": "Explanation",
+        "marks": 4
+      }
+    ],
+    "images": []
+  }
+]

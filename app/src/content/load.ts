@@ -6,6 +6,7 @@ import type {
   PartAPaper,
   PartAQuestion,
   PartBPaper,
+  NidPrompt,
   PartBPrompt,
   Playbook,
   TopicWeights,
@@ -17,6 +18,7 @@ export interface Content {
   papers: PartAPaper[];
   prompts: PartBPrompt[];
   bPapers: PartBPaper[];
+  nidPrompts: NidPrompt[];
   cards: Card[];
   topicWeights: TopicWeights | null;
   playbooks: Playbook[];
@@ -26,6 +28,7 @@ export interface Content {
   paperById: Map<string, PartAPaper>;
   promptById: Map<string, PartBPrompt>;
   bPaperById: Map<string, PartBPaper>;
+  nidPromptById: Map<string, NidPrompt>;
   cardById: Map<string, Card>;
 }
 
@@ -35,6 +38,7 @@ export interface ContentParts {
   papers?: PartAPaper[];
   prompts?: PartBPrompt[];
   bPapers?: PartBPaper[];
+  nidPrompts?: NidPrompt[];
   cards?: Card[];
   topicWeights?: TopicWeights | null;
   playbooks?: Playbook[];
@@ -49,6 +53,7 @@ export function buildContent(p: ContentParts): Content {
   const papers = p.papers ?? [];
   const prompts = p.prompts ?? [];
   const bPapers = p.bPapers ?? [];
+  const nidPrompts = p.nidPrompts ?? [];
   const cards = p.cards ?? [];
   return {
     dir: p.dir ?? "",
@@ -56,6 +61,7 @@ export function buildContent(p: ContentParts): Content {
     papers,
     prompts,
     bPapers,
+    nidPrompts,
     cards,
     topicWeights: p.topicWeights ?? null,
     playbooks: p.playbooks ?? [],
@@ -65,6 +71,7 @@ export function buildContent(p: ContentParts): Content {
     paperById: byId(papers),
     promptById: byId(prompts),
     bPaperById: byId(bPapers),
+    nidPromptById: byId(nidPrompts),
     cardById: byId(cards),
   };
 }
@@ -120,6 +127,7 @@ export function loadContentFrom(dir: string): Content {
     papers: readAll<PartAPaper>(join(dir, "part-a"), "papers"),
     prompts: readAll<PartBPrompt>(join(dir, "part-b"), "prompts"),
     bPapers: readAll<PartBPaper>(join(dir, "part-b"), "papers"),
+    nidPrompts: readAll<NidPrompt>(join(dir, "nid"), "prompts"),
     cards: existsSync(cardsFile) ? asArray<Card>(readJson(cardsFile), cardsFile) : [],
     topicWeights: (meta["topic-weights"] as TopicWeights | undefined) ?? null,
     playbooks: meta.playbooks ? asArray<Playbook>(meta.playbooks, "meta/playbooks.json") : [],

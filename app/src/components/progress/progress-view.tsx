@@ -15,6 +15,8 @@ import { BarList, ColumnChart, type Point, TrendChart } from "./charts";
 type Mode = "easy" | "hard" | "custom";
 type ModeFilter = "all" | Mode;
 type PartFilter = "all" | "a" | "b";
+/** CEED and NID are tracked apart (spec §5.8). */
+export type Exam = "ceed" | "nid";
 
 type HistoryRow = {
   id: number;
@@ -62,7 +64,8 @@ type Dashboard = {
 };
 
 const A_KINDS = new Set(["mock", "drill", "revisit", "past-paper", "full"]);
-const B_KINDS = new Set(["b-drill", "b-mock", "b-past-paper", "full"]);
+const B_KINDS = new Set(["b-drill", "b-mock", "b-past-paper", "full", "nid-paper", "nid-drill"]);
+const isNidKind = (k: string) => k.startsWith("nid-");
 
 const KIND_LABEL: Record<string, string> = {
   mock: "Part A mock",
@@ -73,6 +76,8 @@ const KIND_LABEL: Record<string, string> = {
   "b-mock": "Part B mock",
   "b-past-paper": "Part B past paper",
   full: "Full exam",
+  "nid-paper": "NID paper",
+  "nid-drill": "NID question",
 };
 
 export const SLOT_LABEL: Record<string, string> = {
@@ -81,9 +86,27 @@ export const SLOT_LABEL: Record<string, string> = {
   visual: "Visual sensitivity",
   form: "Form sensitivity",
   "problem-id": "Problem identification",
+  redesign: "Redesign for a user",
+  sequence: "Sequence or storyboard",
+  poster: "Poster or social post",
+  symbols: "Symbols and expressions",
+  "problem-solution": "Problem → solution",
+  observation: "Observation drawing",
+  story: "Story and illustration",
+  "alternative-uses": "Alternative uses",
+  screens: "Screens and layouts",
 };
-// Commit point per slot script (spec §5.3), seconds from block start.
-const COMMIT_BY: Record<string, number> = { sketching: 300, creativity: 660, visual: 660, form: 660, "problem-id": 780 };
+// Commit point per question script (spec §5.3, §5.8), seconds on the question clock.
+const COMMIT_BY: Record<string, number> = {
+  sketching: 300,
+  creativity: 660,
+  visual: 660,
+  form: 660,
+  "problem-id": 780,
+  ...Object.fromEntries(
+    ["redesign", "sequence", "poster", "symbols", "problem-solution", "observation", "story", "alternative-uses", "screens"].map((t) => [t, 600]),
+  ),
+};
 
 const TOPIC_LABEL: Record<string, string> = {
   "3d-visualisation": "3D visualisation",
@@ -105,6 +128,7 @@ export const mmss = (s: number) => `${Math.floor(s / 60)}:${String(Math.round(s 
 
 // A full exam has both parts: it opens Part B results when the list is filtered to Part B, Part A results otherwise.
 export function resultsHref(kind: string, id: number, part: PartFilter = "all") {
+  if (isNidKind(kind)) return `/nid/results/${id}`;
   const toB = kind === "full" ? part === "b" : B_KINDS.has(kind);
   return toB ? `/part-b/results/${id}` : `/part-a/results/${id}`;
 }
@@ -115,35 +139,55 @@ async function getJson<T>(url: string): Promise<T> {
   return r.json() as Promise<T>;
 }
 
-export function ProgressView() {
+export function ProgressView({ initialExam = "ceed" }: { initialExam?: Exam }) {
+  const [exam, setExam] = useState<Exam>(initialExam);
   const [mode, setMode] = useState<ModeFilter>("all");
-  const [part, setPart] = useState<PartFilter>("all");
-  const [data, setData] = useState<{ history: HistoryRow[]; dash: Dashboard; mode: ModeFilter } | null>(null);
+  const [ceedPart, setPart] = useState<PartFilter>("all");
+  const part: PartFilter = exam === "nid" ? "b" : ceedPart;
+  const [data, setData] = useState<{ history: HistoryRow[]; dash: Dashboard; mode: ModeFilter; exam: Exam } | null>(null);
   const [failed, setFailed] = useState(false);
 
   useEffect(() => {
     let live = true;
-    const q = mode === "all" ? "" : `?mode=${mode}`;
+    const q = `?exam=${exam}${mode === "all" ? "" : `&mode=${mode}`}`;
     Promise.all([
       getJson<{ sessions: HistoryRow[] }>(`/api/progress/history${q}`),
       getJson<Dashboard>(`/api/progress/dashboard${q}`),
     ])
       .then(([h, dash]) => {
         if (!live) return;
-        setData({ history: h.sessions, dash, mode });
+        setData({ history: h.sessions, dash, mode, exam });
         setFailed(false);
       })
       .catch(() => live && setFailed(true));
     return () => {
       live = false;
     };
-  }, [mode]);
+  }, [mode, exam]);
 
-  const loading = !data || data.mode !== mode;
+  const loading = !data || data.mode !== mode || data.exam !== exam;
+  const shownExam = data?.exam ?? exam;
+  const shownPart: PartFilter = shownExam === "nid" ? "b" : ceedPart;
 
   return (
     <div className="flex flex-col gap-10">
       <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
+        <SegmentedControl<Exam>
+          aria-label="Exam"
+          value={exam}
+          onValueChange={(e) => {
+            setExam(e);
+            try {
+              window.history.replaceState(null, "", e === "nid" ? "?exam=nid" : window.location.pathname);
+            } catch {
+              // history unavailable: the toggle still works
+            }
+          }}
+          options={[
+            { value: "ceed", label: "CEED" },
+            { value: "nid", label: "NID" },
+          ]}
+        />
         <SegmentedControl<ModeFilter>
           aria-label="Filter by mode"
           value={mode}
@@ -155,16 +199,18 @@ export function ProgressView() {
             { value: "custom", label: "Custom" },
           ]}
         />
-        <SegmentedControl<PartFilter>
-          aria-label="Filter by part"
-          value={part}
-          onValueChange={setPart}
-          options={[
-            { value: "all", label: "Both parts" },
-            { value: "a", label: "Part A" },
-            { value: "b", label: "Part B" },
-          ]}
-        />
+        {exam === "ceed" && (
+          <SegmentedControl<PartFilter>
+            aria-label="Filter by part"
+            value={part}
+            onValueChange={setPart}
+            options={[
+              { value: "all", label: "Both parts" },
+              { value: "a", label: "Part A" },
+              { value: "b", label: "Part B" },
+            ]}
+          />
+        )}
       </div>
 
       {failed ? (
@@ -175,11 +221,11 @@ export function ProgressView() {
         </p>
       ) : (
         <div className={cn("flex flex-col gap-10 transition-opacity", loading && "opacity-50")} aria-busy={loading}>
-          <Headline dash={data.dash} part={part} history={data.history} />
-          <History rows={data.history} part={part} mode={mode} />
-          {part !== "b" && <PartASection a={data.dash.partA} />}
-          {part !== "a" && <PartBSection b={data.dash.partB} />}
-          {part === "all" && <CardsSection c={data.dash.cards} />}
+          <Headline dash={data.dash} part={shownPart} history={data.history} exam={shownExam} />
+          <History rows={data.history} part={shownPart} mode={mode} exam={shownExam} />
+          {shownPart !== "b" && <PartASection a={data.dash.partA} />}
+          {shownPart !== "a" && <PartBSection b={data.dash.partB} exam={shownExam} />}
+          {shownPart === "all" && <CardsSection c={data.dash.cards} />}
         </div>
       )}
     </div>
@@ -188,7 +234,7 @@ export function ProgressView() {
 
 /* ── Headline: the one display number ─────────────────────────────── */
 
-function Headline({ dash, part, history }: { dash: Dashboard; part: PartFilter; history: HistoryRow[] }) {
+function Headline({ dash, part, history, exam }: { dash: Dashboard; part: PartFilter; history: HistoryRow[]; exam: Exam }) {
   const { band, target, mockTrend } = dash.partA;
   const last = mockTrend.at(-1);
   const bAttempts = dash.partB.attempts;
@@ -204,7 +250,15 @@ function Headline({ dash, part, history }: { dash: Dashboard; part: PartFilter; 
         label="Median seconds-to-commit · last 5 attempts"
         value={medianB === null ? "–" : mmss(medianB)}
         unit={medianB === null ? undefined : "min:s"}
-        note={medianB === null ? "Run a Part B drill to start this number." : "Lower is a faster decision. Commit by min 5 (Sketching) or 11–13."}
+        note={
+          medianB === null
+            ? exam === "nid"
+              ? "Do one NID question to start this number."
+              : "Run a Part B drill to start this number."
+            : exam === "nid"
+              ? "Lower is a faster decision. Commit by min 10."
+              : "Lower is a faster decision. Commit by min 5 (Sketching) or 11–13."
+        }
       />
     );
   } else {
@@ -237,7 +291,10 @@ function Headline({ dash, part, history }: { dash: Dashboard; part: PartFilter; 
       {stat}
       <div className="grid grid-cols-3 gap-6 md:gap-8">
         <Metric value={shown.length} label="sessions" />
-        <Metric value={part === "b" ? bAttempts.length : mockTrend.length} label={part === "b" ? "slot attempts" : "mocks scored"} />
+        <Metric
+          value={part === "b" ? bAttempts.length : mockTrend.length}
+          label={part === "b" ? (exam === "nid" ? "questions committed" : "slot attempts") : "mocks scored"}
+        />
         <Metric value={quits} label="quit or expired" tone={quits ? "fg" : "mute"} />
       </div>
     </section>
@@ -246,7 +303,7 @@ function Headline({ dash, part, history }: { dash: Dashboard; part: PartFilter; 
 
 /* ── History ───────────────────────────────────────────────────────── */
 
-function History({ rows, part, mode }: { rows: HistoryRow[]; part: PartFilter; mode: ModeFilter }) {
+function History({ rows, part, mode, exam }: { rows: HistoryRow[]; part: PartFilter; mode: ModeFilter; exam: Exam }) {
   const [limit, setLimit] = useState(8);
   const shown = rows.filter((h) => part === "all" || (part === "a" ? A_KINDS.has(h.kind) : B_KINDS.has(h.kind)));
 
@@ -257,9 +314,11 @@ function History({ rows, part, mode }: { rows: HistoryRow[]; part: PartFilter; m
           text={
             rows.length || mode !== "all"
               ? "No sessions match these filters."
-              : "No sessions yet. Start with a short Part A drill or one Part B slot; every session lands here."
+              : exam === "nid"
+                ? "No NID sessions yet. Start with one question; every session lands here."
+                : "No sessions yet. Start with a short Part A drill or one Part B slot; every session lands here."
           }
-          action={rows.length || mode !== "all" ? undefined : { href: "/part-a", label: "Go to Part A" }}
+          action={rows.length || mode !== "all" ? undefined : exam === "nid" ? { href: "/nid", label: "Go to NID" } : { href: "/part-a", label: "Go to Part A" }}
         />
       ) : (
         <>
@@ -436,7 +495,8 @@ function PartASection({ a }: { a: Dashboard["partA"] }) {
 
 /* ── Part B ────────────────────────────────────────────────────────── */
 
-function PartBSection({ b }: { b: Dashboard["partB"] }) {
+function PartBSection({ b, exam }: { b: Dashboard["partB"]; exam: Exam }) {
+  const nid = exam === "nid";
   const atts = b.attempts;
   const pts = (pick: (a: (typeof atts)[number]) => number | null, list = atts): Point[] =>
     list.map((a, i) => ({ n: i + 1, label: day(a.at), value: pick(a), note: SLOT_LABEL[a.slot] }));
@@ -445,15 +505,22 @@ function PartBSection({ b }: { b: Dashboard["partB"] }) {
   return (
     <section className="flex flex-col gap-4" aria-labelledby="pb">
       <Eyebrow as="h2" index="03">
-        <span id="pb">Part B</span>
+        <span id="pb">{nid ? "NID questions" : "Part B"}</span>
       </Eyebrow>
       {atts.length === 0 ? (
         <Panel>
-          <Empty text="Commit one Part B slot. Seconds-to-commit, ideas and ratings chart from there." action={{ href: "/part-b", label: "Go to Part B" }} />
+          <Empty
+            text={
+              nid
+                ? "Commit one NID question. Seconds-to-commit, ideas and ratings chart from there."
+                : "Commit one Part B slot. Seconds-to-commit, ideas and ratings chart from there."
+            }
+            action={nid ? { href: "/nid", label: "Go to NID" } : { href: "/part-b", label: "Go to Part B" }}
+          />
         </Panel>
       ) : (
         <div className="grid gap-4 lg:grid-cols-2">
-          <Panel label="Seconds to commit, per slot" aside="each attempt · line = commit point" className="lg:col-span-2">
+          <Panel label={nid ? "Seconds to commit, per type" : "Seconds to commit, per slot"} aside="each attempt · line = commit point" className="lg:col-span-2">
             <div className="grid gap-x-6 gap-y-8 sm:grid-cols-2 xl:grid-cols-3">
               {Object.entries(b.perSlot).map(([slot, s]) => {
                 const series: Point[] = atts

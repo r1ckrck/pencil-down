@@ -1,6 +1,6 @@
 # Pencil Down — spec
 
-A single-user web platform that prepares one aspirant for CEED 2027 (17 Jan 2027). Two tools: a Part A timed practice engine and a Part B thinking-under-time tool, plus design-knowledge flashcards and progress tracking. This file is the source of truth. `docs/research/` holds the evidence behind it; where research suggests an option this spec does not take, the spec wins.
+A single-user web platform that prepares one aspirant for CEED 2027 (17 Jan 2027) and the NID DAT M.Des Prelims (20 Dec 2026). CEED has two tools, a Part A timed practice engine and a Part B thinking-under-time tool; NID has its own section for the subjective Prelims paper (§5.8). Design-knowledge flashcards and progress tracking complete it. This file is the source of truth. `docs/research/` holds the evidence behind it; where research suggests an option this spec does not take, the spec wins.
 
 ---
 
@@ -227,6 +227,23 @@ Per-question budgets · Custom mode switches (question timer, forced skip, phase
 - **Walk-away:** if the overall time runs out while she is away, the session closes the same way at its end time.
 - Only one session can be live at a time; Today shows it with a "return" control.
 
+### 5.8 NID Prelims
+
+A separate section for the NID DAT M.Des Prelims (20 Dec 2026): one subjective pen-and-paper paper, about 6 questions with sub-parts, 3 hours, 100 marks, no objective part (`docs/research/4-nid-mdes-prelims/report.md`). It shares the Part B question engine (§5.3: steps, question clock, hiding, rereads, forced advance, debrief) and nothing else.
+
+**Separation.** Own nav entry ("NID"), hub, live screen, results and prompt pool. NID sessions, prompts and attempts never appear in CEED screens, pools, Journal, re-attempts, Today or CEED charts, and CEED never appears in NID's. Progress has a CEED / NID toggle. Nav reads: Today · CEED Part A · CEED Part B · NID · Knowledge · Progress · Settings.
+
+**Question types** (each prompt has one): redesign for a user or context · sequence or storyboard · poster or social post · symbols and expressions · problem → solution · observation drawing · story and illustration · alternative uses · screens and layouts.
+
+| Mode | Shape |
+|---|---|
+| **Full paper (180 min)** | 6 min read-all · 6 questions × 28 min, six distinct types · 6 min spare (end page) |
+| **Single question (28 min)** | Pick a type (or least practised) |
+
+**Question script (28 min):** Read 0–2 · Ideas 2–9 · Commit 9–10 · Draw 10–26 · Buffer 26–28.
+
+**Hub:** days to the NID Prelims (the one large number), Start paper, Start question by type, recent NID sessions, what each type asks.
+
 ---
 
 ## 6 · Content model
@@ -261,6 +278,18 @@ rules         [ "black/HB pencil only", "no text", … ]
 criteria      4 criteria, 5 marks each (or the real split, e.g. 8 + 12)
 images        [] | stimulus images (real crops or SVG primitives/symbols)
 tags          { user, setting, object, pov, twist, hook }
+```
+
+### NID prompt (`content/nid/prompts*.json`)
+```
+id            "nid-2026-q5" | "nid-a-redesign-007"
+source        real | authored
+origin        { exam: "NID", year, recalledBy, adapted } | null   (real = coaching-site recollection, reworded)
+type          redesign | sequence | poster | symbols | problem-solution | observation | story | alternative-uses | screens
+title, text   text states every sub-part and any word limit
+rules         [ "Pencil or pen", "Under 200 words", … ]
+criteria      4 criteria for self-rating; marks sum to the question's marks (15–20)
+images        [] | stimulus images (relative to content/nid/)
 ```
 
 ### Card
@@ -457,6 +486,12 @@ One continuous build, worked in this order because each step feeds the next:
 - [ ] Accent appears at most once per screen (manual check on every screen).
 - [ ] Data written on the laptop is visible on the phone after reload.
 - [ ] Export produces one archive containing the DB and all photos.
+
+### NID
+- [ ] NID prompts: ≥ 30 real recollections and ≥ 8 authored per type; every prompt valid, Indian everyday settings, 0 banned topics.
+- [ ] Full NID paper: read-all 6 min, six questions of six distinct types at 28 min, 180 min wall; single question 28 min; step targets match §5.8 to the second (fake clock).
+- [ ] No NID session, attempt or prompt appears in any CEED screen, query or count (Today, Part B hub, Journal, re-attempts, Progress CEED), and none of CEED's in NID's (tests).
+- [ ] Nav shows CEED Part A, CEED Part B and NID; Progress toggles CEED / NID.
 
 ### Ship
 - [ ] The production build (Next standalone) starts natively; `/api/health` returns 200; data persists across a process restart.

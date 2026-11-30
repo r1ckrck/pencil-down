@@ -2,7 +2,7 @@
 
 ## Goal
 
-Pencil Down: a private, single-user web platform that trains one aspirant for **CEED 2027 (Sun 17 Jan 2027)**, IIT Bombay's M.Des entrance.
+Pencil Down: a private, single-user web platform that trains one aspirant for **CEED 2027 (Sun 17 Jan 2027)**, IIT Bombay's M.Des entrance, and the **NID DAT M.Des Prelims (Sun 20 Dec 2026)**, in its own separate section (spec §5.8).
 - **Part A** (computer, 44 objective questions, a pass/fail gate): answer fast, skip without guilt, clear the cutoff (target ~60/150).
 - **Part B** (paper, 5 design questions, 75% of the score): decide and commit under time. The app trains the thinking, never judges drawings.
 
@@ -32,11 +32,13 @@ pencil-down/
 │   └── research/
 │       ├── 1-exam-and-prep/          exam pattern, marking, cutoffs, prep habits, tools landscape
 │       ├── 2-part-b-timed-thinking/  slot playbooks, ideation science, drills
-│       └── 3-part-b-prompt-themes/   2010–2026 Part B audits, prompt grammar, design history, India context
+│       ├── 3-part-b-prompt-themes/   2010–2026 Part B audits, prompt grammar, design history, India context
+│       └── 4-nid-mdes-prelims/       NID M.Des Prelims pattern, 2016–2026 paper audit
 ├── pipeline/        laptop-only Python (.venv): fetch/ extract/ verify/ cards/ authored/ · raw/ git-ignored
 ├── content/         committed pool, read-only at runtime
 │   ├── part-a/      questions*.json · papers*.json · images/   (CEED 2010–2026, UCEED 2015–2026)
 │   ├── part-b/      prompts*.json · papers*.json · images/     (real + authored)
+│   ├── nid/         prompts*.json (NID Prelims, real recollections + authored)
 │   ├── cards/       cards.json · images/
 │   └── meta/        topic-weights · playbooks · banned.txt
 ├── app/             Next.js 16 (read app/AGENTS.md before Next code)

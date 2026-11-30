@@ -22,7 +22,7 @@ function browseCards(): BrowseCard[] {
 export default function KnowledgePage() {
   return (
     <>
-      <PageHeader eyebrow="Knowledge" index="03" title="Knowledge">
+      <PageHeader eyebrow="Knowledge" index="04" title="Knowledge">
         Image flashcards for the design-knowledge questions: movements, Indian art and craft, anthropometry, Gestalt, UI,
         icons. Review what is due; browse to read ahead.
       </PageHeader>

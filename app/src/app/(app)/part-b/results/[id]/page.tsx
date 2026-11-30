@@ -34,6 +34,7 @@ async function Results({ params }: { params: Promise<{ id: string }> }) {
   const { session } = state;
   if (session.status === "live") redirect(sessionHref(id, session.kind));
   const ctx = getCtx();
+  if (session.kind.startsWith("nid-")) redirect(`/nid/results/${id}`);
   const results = partBResults(ctx, id);
   if (!results) redirect(`/part-a/results/${id}`);
 

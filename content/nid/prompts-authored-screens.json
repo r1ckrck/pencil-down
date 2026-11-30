@@ -1,0 +1,299 @@
+[
+  {
+    "id": "nid-a-screens-01",
+    "source": "authored",
+    "origin": null,
+    "type": "screens",
+    "title": "Ration shop app for card holder and shopkeeper",
+    "text": "At a fair-price ration shop in a small town, families wait in a long line only to learn that sugar has run out or that the shop will close early. The shopkeeper keeps stock in a paper register and has a basic smartphone.\n\n(a) Design an app used by **two users**: the card holder and the shopkeeper. Draw **three screens for the card holder** (today's stock and timings, booking a time slot, the confirmation shown at the counter) and **two screens for the shopkeeper** (updating stock, seeing the next ten bookings). Draw each screen inside a phone outline about 6 cm × 12 cm.\n\n(b) Draw arrows between the screens to show how one user moves from one to the next.\n\n(c) In **under 80 words**, say how your design works for a card holder who shares one phone with the whole family.",
+    "rules": [
+      "Pencil or pen only",
+      "Colour optional, not marked",
+      "5 screens in phone outlines",
+      "(c) under 80 words"
+    ],
+    "criteria": [
+      {
+        "name": "Understanding of both users",
+        "marks": 5
+      },
+      {
+        "name": "Screen content and hierarchy",
+        "marks": 6
+      },
+      {
+        "name": "Flow between screens",
+        "marks": 5
+      },
+      {
+        "name": "Written answer",
+        "marks": 4
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-a-screens-02",
+    "source": "authored",
+    "origin": null,
+    "type": "screens",
+    "title": "Coach position board on a railway platform",
+    "text": "On a busy junction platform, passengers with luggage run up and down when a long-distance train arrives because they do not know where their coach will stop. A digital board about 3 m wide and 1 m high hangs every 50 m along the platform.\n\n(a) Design the board's display in **three states**: 20 minutes before arrival, while the train is pulling in, and when the train is running late or the platform has changed. Draw each state as a wide rectangle about 15 cm × 5 cm.\n\n(b) Show how the board tells a passenger **where they are standing** compared to their coach, so they know which way to walk and how far.\n\n(c) List **three rules** you followed so the board can be read from 20 m away by someone walking with a suitcase.",
+    "rules": [
+      "Pencil or pen only",
+      "Colour optional, not marked",
+      "3 board states",
+      "(c) three rules, one line each"
+    ],
+    "criteria": [
+      {
+        "name": "Information chosen for each state",
+        "marks": 4
+      },
+      {
+        "name": "Readability from a distance",
+        "marks": 4
+      },
+      {
+        "name": "Wayfinding idea",
+        "marks": 4
+      },
+      {
+        "name": "Rules and their reasoning",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-a-screens-03",
+    "source": "authored",
+    "origin": null,
+    "type": "screens",
+    "title": "Delivery screen on a milkman's wrist",
+    "text": "A milkman delivers packets to 120 flats across six buildings of a housing society every morning between 5 and 7 am. Both his hands carry crates, and his only device is a round watch with a screen **3 cm across** and one button on the side.\n\n(a) Design **four screens** for the watch: the next building and floor, the flats on that floor with how many packets each, a flat that has paused delivery today, and the end-of-round summary. Draw each screen as a circle **at actual size**, then the same screen enlarged three times beside it.\n\n(b) Show what a **single press of the button** does on each screen.\n\n(c) In **under 60 words**, explain how you fitted the information into so small a space.",
+    "rules": [
+      "Pencil or pen only",
+      "Colour optional, not marked",
+      "4 screens, each drawn at actual size and enlarged",
+      "(c) under 60 words"
+    ],
+    "criteria": [
+      {
+        "name": "Fit to user and moment",
+        "marks": 4
+      },
+      {
+        "name": "Reduction of information",
+        "marks": 5
+      },
+      {
+        "name": "Clarity at actual size",
+        "marks": 3
+      },
+      {
+        "name": "Interaction with one button",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-a-screens-04",
+    "source": "authored",
+    "origin": null,
+    "type": "screens",
+    "title": "Video call for a grandmother who cannot read",
+    "text": "A grandmother in a village cannot read or write in any script. Her grandson works in another city and gives her a smartphone so she can call him, her daughter and her neighbour's son who helps her with errands.\n\n(a) Design **four screens** of a calling app that uses **no written words or numbers at all**: the home screen, choosing whom to call, an incoming call, and a missed call she should return. Draw each in a phone outline about 6 cm × 12 cm.\n\n(b) Draw **one screen** that her grandson uses on his own phone to add a new person to her list.\n\n(c) In **under 100 words**, say how she will tell the three people apart and how she will know the call has connected.",
+    "rules": [
+      "Pencil or pen only",
+      "Colour optional, not marked",
+      "No written words or numbers on (a) screens",
+      "(c) under 100 words"
+    ],
+    "criteria": [
+      {
+        "name": "Understanding of the user",
+        "marks": 5
+      },
+      {
+        "name": "Screens without text",
+        "marks": 6
+      },
+      {
+        "name": "Flow and feedback",
+        "marks": 5
+      },
+      {
+        "name": "Written answer",
+        "marks": 4
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-a-screens-05",
+    "source": "authored",
+    "origin": null,
+    "type": "screens",
+    "title": "Attendance app for a crowded school classroom",
+    "text": "A teacher in a government school takes attendance for a class of 60 students every morning. The school has weak mobile network, and she has only five minutes before the first lesson starts.\n\n(a) Design **three screens** of an attendance app: the class list, marking a student present, absent or late, and the summary she sees before saving. Draw each in a phone outline about 6 cm × 12 cm.\n\n(b) Draw **one screen** that shows what happens when there is no network, and how she knows the record will be sent later.\n\n(c) List **three ways** your design saves her time compared to calling out 60 names.",
+    "rules": [
+      "Pencil or pen only",
+      "Colour optional, not marked",
+      "4 screens in phone outlines",
+      "(c) three points, one line each"
+    ],
+    "criteria": [
+      {
+        "name": "Understanding of the setting",
+        "marks": 3
+      },
+      {
+        "name": "Speed of the main task",
+        "marks": 5
+      },
+      {
+        "name": "Clarity of screens",
+        "marks": 4
+      },
+      {
+        "name": "Handling of no network",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-a-screens-06",
+    "source": "authored",
+    "origin": null,
+    "type": "screens",
+    "title": "Credit book app for a kirana shop",
+    "text": "A kirana shop owner in a busy lane lets regular customers buy on credit and writes every amount in a thick notebook. Customers often dispute what they owe, and he forgets to ask for payment.\n\n(a) Design **three screens for the shopkeeper**: the list of customers who owe money, one customer's record, and adding a new purchase while another customer waits at the counter. Draw each in a phone outline about 6 cm × 12 cm.\n\n(b) Design the **message the customer receives** on their phone after each purchase, as one screen.\n\n(c) In **under 80 words**, say how your design keeps the relationship between the shopkeeper and the customer friendly when money is overdue.",
+    "rules": [
+      "Pencil or pen only",
+      "Colour optional, not marked",
+      "4 screens in phone outlines",
+      "(c) under 80 words"
+    ],
+    "criteria": [
+      {
+        "name": "Understanding of both users",
+        "marks": 4
+      },
+      {
+        "name": "Speed at the counter",
+        "marks": 5
+      },
+      {
+        "name": "Screen layout and hierarchy",
+        "marks": 6
+      },
+      {
+        "name": "Tone and written answer",
+        "marks": 5
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-a-screens-07",
+    "source": "authored",
+    "origin": null,
+    "type": "screens",
+    "title": "Waiting hall display in a hospital OPD",
+    "text": "In the outpatient department of a district hospital, about 200 patients sit in one waiting hall for six doctors. Many patients cannot hear the names called over the speaker, and some come with a family member who holds their token slip.\n\n(a) Design the display for a TV screen on the wall of the waiting hall. Draw it in **two states**: a normal moment, and the moment a doctor leaves for an emergency and the queue for that room stops. Draw each as a rectangle about 16 cm × 9 cm.\n\n(b) Design the **token slip** a patient receives at registration so that it matches the display.\n\n(c) In **under 60 words**, say how a patient who cannot read numbers well will know it is their turn.",
+    "rules": [
+      "Pencil or pen only",
+      "Colour optional, not marked",
+      "2 display states and 1 token slip",
+      "(c) under 60 words"
+    ],
+    "criteria": [
+      {
+        "name": "Understanding of the setting",
+        "marks": 3
+      },
+      {
+        "name": "Display layout for six doctors",
+        "marks": 5
+      },
+      {
+        "name": "Match between slip and display",
+        "marks": 4
+      },
+      {
+        "name": "Written answer",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-a-screens-08",
+    "source": "authored",
+    "origin": null,
+    "type": "screens",
+    "title": "Recipe screen for flour-covered hands",
+    "text": "A home cook keeps a tablet propped against the wall of her kitchen while she makes rotis, a sabzi and dal together on two burners. Her hands are covered in flour, water or oil, so she can only touch the screen **with her elbow**, and only for large targets.\n\n(a) Design **three screens** of a recipe app used in this way: the list of steps for all three dishes, the current step with a timer, and the moment when two timers end together. Draw each as a tablet in landscape, about 15 cm × 10 cm.\n\n(b) Mark on each screen the area that can be touched with an elbow and show what it does.\n\n(c) In **under 80 words**, say how your design helps her keep track of three dishes at once.",
+    "rules": [
+      "Pencil or pen only",
+      "Colour optional, not marked",
+      "3 tablet screens",
+      "(c) under 80 words"
+    ],
+    "criteria": [
+      {
+        "name": "Understanding of user and moment",
+        "marks": 5
+      },
+      {
+        "name": "Elbow-sized interaction",
+        "marks": 5
+      },
+      {
+        "name": "Handling of three dishes at once",
+        "marks": 6
+      },
+      {
+        "name": "Written answer",
+        "marks": 4
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-a-screens-09",
+    "source": "authored",
+    "origin": null,
+    "type": "screens",
+    "title": "Mandi price app for a farmer",
+    "text": "A farmer in a village has 20 quintals of onions ready to sell. Three mandis lie at 15 km, 40 km and 70 km from his village, and prices change every day. He hires a tempo to carry the crop, and the fare depends on the distance.\n\n(a) Design **three screens** of an app that helps him decide where and when to sell: today's prices at the three mandis, a comparison of what he would actually earn after transport, and the price trend for the last seven days. Draw each in a phone outline about 6 cm × 12 cm.\n\n(b) Draw a **fourth screen** he sees on the morning he has decided to go, with what he must carry and when the mandi opens.\n\n(c) In **under 60 words**, say which single number on your screens matters most to him, and how you made it stand out.",
+    "rules": [
+      "Pencil or pen only",
+      "Colour optional, not marked",
+      "4 screens in phone outlines",
+      "(c) under 60 words"
+    ],
+    "criteria": [
+      {
+        "name": "Understanding of the decision",
+        "marks": 4
+      },
+      {
+        "name": "Comparison and data display",
+        "marks": 5
+      },
+      {
+        "name": "Screen layout and hierarchy",
+        "marks": 3
+      },
+      {
+        "name": "Written answer",
+        "marks": 3
+      }
+    ],
+    "images": []
+  }
+]

@@ -4,6 +4,7 @@ import {
   CalendarDot,
   Cards,
   ChartLineUp,
+  Compass,
   GearSix,
   ListChecks,
   PencilSimpleLine,
@@ -15,8 +16,9 @@ import { cn } from "@/lib/cn";
 
 export const NAV_ITEMS: { href: string; label: string; short: string; icon: Icon }[] = [
   { href: "/", label: "Today", short: "Today", icon: CalendarDot },
-  { href: "/part-a", label: "Part A", short: "Part A", icon: ListChecks },
-  { href: "/part-b", label: "Part B", short: "Part B", icon: PencilSimpleLine },
+  { href: "/part-a", label: "CEED Part A", short: "CEED A", icon: ListChecks },
+  { href: "/part-b", label: "CEED Part B", short: "CEED B", icon: PencilSimpleLine },
+  { href: "/nid", label: "NID", short: "NID", icon: Compass },
   { href: "/knowledge", label: "Knowledge", short: "Cards", icon: Cards },
   { href: "/progress", label: "Progress", short: "Progress", icon: ChartLineUp },
   { href: "/settings", label: "Settings", short: "Settings", icon: GearSix },
@@ -58,7 +60,7 @@ export function RailNav({ pathname }: { pathname: string | null }) {
 /** Bottom tab bar (<768px). */
 export function TabNav({ pathname }: { pathname: string | null }) {
   return (
-    <ul className="grid grid-cols-6">
+    <ul className="grid grid-cols-7">
       {NAV_ITEMS.map(({ href, short, icon: I }) => {
         const active = isActive(pathname, href);
         return (

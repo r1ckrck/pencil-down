@@ -86,14 +86,14 @@ async function TodayBody() {
         <div className="grid gap-3 lg:grid-cols-2">
           <SuggestRow
             href={`/part-a?topic=${t.suggested.partATopic}#drill`}
-            eyebrow="Part A · drill"
+            eyebrow="CEED Part A · drill"
             title={TOPIC_LABEL[t.suggested.partATopic]}
             note="10 questions, per-question budget."
             primary={!live}
           />
           <SuggestRow
             href={`/part-b?slot=${t.suggested.partBSlot}`}
-            eyebrow="Part B · drill"
+            eyebrow="CEED Part B · drill"
             title={SLOT_LABEL[t.suggested.partBSlot] ?? t.suggested.partBSlot}
             note="One slot, 24 minutes, commit on time."
           />

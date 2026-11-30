@@ -1,5 +1,6 @@
 // Content contract. Every file under /content and every generator conforms to these types.
-// Loaders merge every file matching content/part-a/questions*.json, papers*.json and content/part-b/prompts*.json, papers*.json.
+// Loaders merge every file matching content/part-a/questions*.json, papers*.json, content/part-b/prompts*.json, papers*.json
+// and content/nid/prompts*.json.
 // Validated by app/scripts/validate-content.ts.
 
 export type Option = "A" | "B" | "C" | "D";
@@ -123,9 +124,49 @@ export interface Generator {
 export type Slot = "sketching" | "creativity" | "visual" | "form" | "problem-id";
 export const SLOTS: Slot[] = ["sketching", "creativity", "visual", "form", "problem-id"];
 
+// NID Prelims question types (spec §5.8). Kept apart from CEED slots.
+export type NidType =
+  | "redesign"
+  | "sequence"
+  | "poster"
+  | "symbols"
+  | "problem-solution"
+  | "observation"
+  | "story"
+  | "alternative-uses"
+  | "screens";
+export const NID_TYPES: NidType[] = [
+  "redesign",
+  "sequence",
+  "poster",
+  "symbols",
+  "problem-solution",
+  "observation",
+  "story",
+  "alternative-uses",
+  "screens",
+];
+
+/** A question in the Part B engine: a CEED slot or an NID type. */
+export type QuestionKind = Slot | NidType;
+
 export interface Criterion {
   name: string; // "Proportion and composition"
   marks: number; // usually 5; the four sum to 20
+}
+
+// ---------- NID Prelims prompts (content/nid/prompts*.json) ----------
+
+export interface NidPrompt {
+  id: string; // "nid-2026-bottle-three-settings", "nid-a-redesign-01"
+  source: "real" | "authored";
+  origin: { exam: "NID"; year: number; recalledBy: string; adapted: boolean } | null; // real = recollected, reworded
+  type: NidType;
+  title: string;
+  text: string; // markdown; states every sub-part and any word limit
+  rules: string[];
+  criteria: Criterion[]; // 4, summing to the question's marks (15 or 20)
+  images: { path: string; alt: string }[]; // relative to content/nid/
 }
 
 export interface PartBPrompt {

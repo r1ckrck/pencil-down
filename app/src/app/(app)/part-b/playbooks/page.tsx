@@ -9,7 +9,7 @@ export default function PlaybooksPage() {
   const books = getContent().playbooks;
   return (
     <>
-      <PageHeader eyebrow="Part B" index="02" title="Playbooks">
+      <PageHeader eyebrow="CEED Part B" index="02" title="Playbooks">
         One per slot. Each names the single decision to make, when to make it, and the ways it usually goes wrong.
       </PageHeader>
       <div className="flex flex-col gap-8">

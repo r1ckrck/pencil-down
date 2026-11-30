@@ -1,6 +1,7 @@
 // Server-side reads for the Part B screens: the same engine read models the API routes return.
 // Call only from server components, after `await connection()`.
 import { ApiError } from "@/engine/errors";
+import { CEED_SQL } from "@/engine/kinds";
 import { partBResults, sessionState } from "@/engine/view";
 import { getCtx } from "@/server/api";
 
@@ -40,7 +41,7 @@ export function journalPhotos(): JournalPhoto[] {
     .prepare(
       `SELECT p.id, p.created_at, a.pos, a.slot, a.prompt_id, a.commit_label, s.id AS sid, s.kind
        FROM photos p JOIN b_attempts a ON a.id = p.attempt_id JOIN sessions s ON s.id = a.session_id
-       ORDER BY p.created_at DESC, p.id DESC`,
+       WHERE ${CEED_SQL} ORDER BY p.created_at DESC, p.id DESC`,
     )
     .all() as {
     id: number;
@@ -70,7 +71,7 @@ export function reattempts(promptIds: string[]) {
   const ctx = getCtx();
   const last = ctx.db.prepare(
     `SELECT a.session_id AS sid, s.started_at AS at FROM b_attempts a JOIN sessions s ON s.id = a.session_id
-     WHERE a.prompt_id = ? AND a.status = 'committed' ORDER BY s.started_at DESC LIMIT 1`,
+     WHERE a.prompt_id = ? AND a.status = 'committed' AND ${CEED_SQL} ORDER BY s.started_at DESC LIMIT 1`,
   );
   return promptIds.flatMap((pid) => {
     const p = ctx.content.promptById.get(pid);

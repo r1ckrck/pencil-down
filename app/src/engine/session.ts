@@ -2,19 +2,22 @@
 // derived from stored timestamps, and `settle` replays whatever the clock implies (forced skips,
 // section expiry, Part B forced advance) before any read or write. Nothing here can pause a session.
 import type { Content } from "../content/load";
-import type { Format, Generator, MarkScheme, Slot, Topic } from "../content/types";
-import { KINDS, type Kind, hasPartA, hasPartB } from "./kinds";
+import { NID_TYPES, type Format, type Generator, type MarkScheme, type NidType, type QuestionKind, type Slot, type Topic } from "../content/types";
+import { CEED_SQL, KINDS, type Kind, NID_SQL, hasPartA, hasPartB } from "./kinds";
 import { type Db, tx } from "../db/db";
 import { ApiError, badRequest, conflict, notFound } from "./errors";
 import { dueQuestionIds, recordOutcome } from "./errorlog";
-import { isUnscored, questionKey } from "./items";
+import { isUnscored, promptRecord, questionKey } from "./items";
 import { type Mode, type Switches, isMode, switchesFor } from "./modes";
 import {
   type PartBPlan,
   type Step,
   B_MOCK_MINUTES,
+  NID_PAPER_QUESTIONS,
   drillPlan,
   nextReread,
+  nidDrillPlan,
+  nidPaperPlan,
   paperPlan,
   questionScript,
   targetsOf,
@@ -28,8 +31,11 @@ import {
   assembleMock,
   assemblePastPaper,
   assembleRevisit,
+  leastPractisedNidType,
   leastPractisedSlot,
   selectDrillPrompt,
+  selectNidPaperPrompts,
+  selectNidPrompt,
   selectMockPrompts,
   selectPastPaperPrompts,
 } from "./selection";
@@ -58,6 +64,7 @@ export interface SessionConfig {
   format?: Format | null;
   n?: number;
   slot?: Slot;
+  nidType?: NidType;
   retake?: boolean;
   partB?: PartBPlan; // Part B read-all, per-question budget and section length
   timeline?: { total: number }; // Part B plan of sessions made before the self-paced flow
@@ -115,7 +122,7 @@ export interface AttemptRow {
   session_id: number;
   pos: number;
   prompt_id: string;
-  slot: Slot;
+  slot: QuestionKind; // CEED slot or NID type
   phases: string;
   block_start_s: number;
   block_end_s: number;
@@ -219,6 +226,7 @@ export interface CreateRequest {
   format?: Format | null;
   n?: number;
   slot?: Slot | null;
+  nidType?: NidType | null; // nid-drill: the question type (least practised when absent)
   promptId?: string; // b-drill: re-attempt this exact prompt (journal)
 }
 
@@ -272,12 +280,14 @@ export function createSession(ctx: Ctx, req: CreateRequest): SessionRow {
       aMinutes = items.reduce((s, it) => s + config.budgets[it.format], 0) / 60;
 
     // Part B prompts and timeline
-    let prompts: { id: string; slot: Slot }[] = [];
+    let prompts: { id: string; slot: QuestionKind }[] = [];
     if (kind === "b-drill") {
       const counts = Object.fromEntries(
-        (db.prepare("SELECT slot, COUNT(*) AS n FROM b_attempts GROUP BY slot").all() as { slot: Slot; n: number }[]).map(
-          (r) => [r.slot, r.n],
-        ),
+        (
+          db
+            .prepare(`SELECT a.slot, COUNT(*) AS n FROM b_attempts a JOIN sessions s ON s.id = a.session_id WHERE ${CEED_SQL} GROUP BY a.slot`)
+            .all() as { slot: Slot; n: number }[]
+        ).map((r) => [r.slot, r.n]),
       );
       // A re-attempt names its prompt; otherwise the slot picked (or least practised), unseen first.
       const again = req.promptId != null ? content.promptById.get(req.promptId) : undefined;
@@ -302,6 +312,25 @@ export function createSession(ctx: Ctx, req: CreateRequest): SessionRow {
         .prepare("SELECT 1 FROM sessions WHERE kind = 'b-past-paper' AND json_extract(config, '$.bPaperId') = ?")
         .get(paper.id);
       config.partB = paperPlan(paper.durationMin);
+    } else if (kind === "nid-drill") {
+      if (req.nidType != null && !NID_TYPES.includes(req.nidType)) throw badRequest("unknown nidType");
+      const counts = Object.fromEntries(
+        (
+          db
+            .prepare(`SELECT a.slot, COUNT(*) AS n FROM b_attempts a JOIN sessions s ON s.id = a.session_id WHERE ${NID_SQL} GROUP BY a.slot`)
+            .all() as { slot: NidType; n: number }[]
+        ).map((r) => [r.slot, r.n]),
+      );
+      const type = req.nidType ?? leastPractisedNidType(counts);
+      const p = selectNidPrompt(content, pool, ctx.rand, type);
+      if (!p) throw new ApiError(422, `no NID prompts available for ${type}`);
+      prompts = [{ id: p.id, slot: p.type }];
+      config.nidType = type;
+      config.partB = nidDrillPlan();
+    } else if (kind === "nid-paper") {
+      prompts = selectNidPaperPrompts(content, pool, ctx.rand, NID_PAPER_QUESTIONS).map((p) => ({ id: p.id, slot: p.type }));
+      if (prompts.length < NID_PAPER_QUESTIONS) throw new ApiError(422, "not enough NID prompts for a paper");
+      config.partB = nidPaperPlan();
     }
 
     const aMs = Math.round(aMinutes * MIN);
@@ -843,7 +872,7 @@ export function reportIdeas(ctx: Ctx, sid: number, pos: number, count: number) {
 export function selfRate(ctx: Ctx, sid: number, pos: number, criterion: number, value: number) {
   return tx(ctx.db, () => {
     const a = requireDebrief(ctx, sid, pos);
-    const prompt = ctx.content.promptById.get(a.prompt_id);
+    const prompt = promptRecord(ctx, a.prompt_id);
     const nCriteria = prompt?.criteria.length ?? 4;
     if (!Number.isInteger(criterion) || criterion < 0 || criterion >= nCriteria) throw badRequest("criterion out of range");
     if (!Number.isInteger(value) || value < 0 || value > 5) throw badRequest("value must be 0–5");

@@ -10,7 +10,7 @@ import { ConfirmDialog } from "@/components/ui/dialog";
 import { Eyebrow } from "@/components/ui/label";
 import type { Playbook } from "@/content/types";
 import { cn } from "@/lib/cn";
-import { RequestError, postJSON } from "./api";
+import { RequestError, postJSON, resultsHref } from "./api";
 import { Debrief } from "./debrief";
 import { CommitPane, CommittedNote, IdeasPane, ReadPane, SeedNote } from "./phase-panes";
 import { PhaseClock, StepBar, barSegments, spanText } from "./phase-clock";
@@ -90,7 +90,7 @@ export function PartBRunner({ sessionId, initial, initialResults, onState }: Par
   const quit = () =>
     run(async () => {
       await act("quit");
-      router.push(`/part-b/results/${sessionId}`);
+      router.push(resultsHref(sessionId, state.session.kind));
     });
   const finish = () => run(() => act("finish"));
 
@@ -114,7 +114,7 @@ export function PartBRunner({ sessionId, initial, initialResults, onState }: Par
           <section className="flex flex-col gap-4 py-8">
             <h1 className="text-title font-semibold">Part B did not start</h1>
             <p className="text-body text-mute">The session ended during Part A.</p>
-            <Link href={`/part-b/results/${sessionId}`} className={buttonClasses({ variant: "primary", size: "lg" })}>
+            <Link href={resultsHref(sessionId, state.session.kind)} className={buttonClasses({ variant: "primary", size: "lg" })}>
               See results
             </Link>
           </section>
@@ -141,7 +141,7 @@ export function PartBRunner({ sessionId, initial, initialResults, onState }: Par
               <Debrief sessionId={sessionId} initial={initialResults} />
             </div>
             <Link
-              href={`/part-b/results/${sessionId}`}
+              href={resultsHref(sessionId, state.session.kind)}
               className={buttonClasses({ variant: "primary", size: "lg", block: true })}
             >
               See the summary
@@ -249,7 +249,12 @@ export function PartBRunner({ sessionId, initial, initialResults, onState }: Par
   }
 
   const palette = paper && (
-    <nav aria-label="Questions" className="grid grid-cols-[repeat(5,minmax(0,1fr))_auto] gap-1.5" data-testid="b-palette">
+    <nav
+      aria-label="Questions"
+      className="grid gap-1.5"
+      style={{ gridTemplateColumns: `repeat(${pb.attempts.length}, minmax(0, 1fr)) auto` }}
+      data-testid="b-palette"
+    >
       {pb.attempts.map((a) => {
         const p = progressOf(a);
         const left = a.budgetMs - (a.current && a.progress !== "out" ? a.usedMs + (now - state.serverNow) : a.usedMs);

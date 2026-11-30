@@ -1,6 +1,6 @@
 // Part B question clock (spec §5.3) and prompt-visibility rules (spec §5.0). Pure; times in seconds
 // on the question clock unless named otherwise.
-import type { Slot } from "../content/types";
+import { NID_TYPES, type QuestionKind, type Slot } from "../content/types";
 
 /** The four steps she moves through on one question. */
 export type Step = "read" | "ideas" | "commit" | "draw";
@@ -52,9 +52,22 @@ export const B_MOCK_MINUTES = 120;
 export const PEEK_SECONDS = 15; // prompt shown each time a question is opened (hiding on)
 export const REREAD_SECONDS = [60, 30, 15]; // the three rereads, each shorter
 
-/** The script for one question, clipped to its budget (a paper question gets 22 of the 24 minutes). */
-export function questionScript(slot: Slot, budget: number): ScriptSpan[] {
-  return slotScript(slot)
+// NID Prelims question (spec §5.8), 28 minutes: one script for every type.
+export function nidScript(): ScriptSpan[] {
+  return [
+    span("read", "Read", 0, 2),
+    span("ideas", "Ideas", 2, 9),
+    span("commit", "Commit", 9, 10),
+    span("draw", "Draw", 10, 26),
+    span("draw", "Buffer", 26, 28),
+  ];
+}
+
+const isNidType = (k: QuestionKind) => (NID_TYPES as string[]).includes(k);
+
+/** The script for one question, clipped to its budget (a CEED paper question gets 22 of the 24 minutes). */
+export function questionScript(kind: QuestionKind, budget: number): ScriptSpan[] {
+  return (isNidType(kind) ? nidScript() : slotScript(kind as Slot))
     .filter((s) => s.from < budget)
     .map((s) => ({ ...s, to: Math.min(s.to, budget) }));
 }
@@ -86,6 +99,18 @@ export function drillPlan(): PartBPlan {
 // Full mock / past paper: 6 min read-all, then 22 min per question; the rest of the paper is spare.
 export function paperPlan(durationMin = B_MOCK_MINUTES): PartBPlan {
   return { readAll: READ_ALL_SECONDS, budget: PAPER_BUDGET_SECONDS, total: m(durationMin) };
+}
+
+export const NID_BUDGET_SECONDS = m(28);
+export const NID_PAPER_QUESTIONS = 6;
+
+export function nidDrillPlan(): PartBPlan {
+  return { readAll: 0, budget: NID_BUDGET_SECONDS, total: NID_BUDGET_SECONDS };
+}
+
+// NID paper: 6 min read-all, 6 × 28 min, 6 min spare = 180 min.
+export function nidPaperPlan(): PartBPlan {
+  return { readAll: READ_ALL_SECONDS, budget: NID_BUDGET_SECONDS, total: m(180) };
 }
 
 /** Seconds of the next reread, or null when all three are used. */

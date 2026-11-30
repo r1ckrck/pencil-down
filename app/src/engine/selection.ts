@@ -6,12 +6,14 @@ import type {
   Format,
   GeneratedQuestion,
   Generator,
+  NidPrompt,
+  NidType,
   PartAQuestion,
   PartBPrompt,
   Slot,
   Topic,
 } from "../content/types";
-import { SLOTS, TOPICS } from "../content/types";
+import { NID_TYPES, SLOTS, TOPICS } from "../content/types";
 
 export const MOCK_FORMATS: Record<Format, number> = { NAT: 8, MSQ: 10, MCQ: 26 };
 export const MOCK_SIZE = 44;
@@ -320,7 +322,7 @@ export function assemblePastPaper(content: Content, paperId: string): ServedItem
 
 // ---------- Part B ----------
 
-function pickPrompt(cands: PartBPrompt[], pool: PoolState, rand: Rand, used: Set<string>): PartBPrompt | null {
+function pickPrompt<P extends { id: string }>(cands: P[], pool: PoolState, rand: Rand, used: Set<string>): P | null {
   const free = cands.filter((p) => !used.has(p.id));
   const unseen = free.filter((p) => !pool.seen.has(p.id));
   if (unseen.length) return pick(unseen, rand);
@@ -357,4 +359,32 @@ export function selectPastPaperPrompts(content: Content, bPaperId: string): Part
   const paper = content.bPaperById.get(bPaperId);
   if (!paper) throw new Error(`unknown Part B paper ${bPaperId}`);
   return paper.promptIds.map((id) => content.promptById.get(id)).filter((p): p is PartBPrompt => !!p);
+}
+
+// ---------- NID Prelims (spec §5.8) ----------
+
+export function leastPractisedNidType(attemptsPerType: Partial<Record<NidType, number>>): NidType {
+  return NID_TYPES.reduce((a, b) => ((attemptsPerType[b] ?? 0) < (attemptsPerType[a] ?? 0) ? b : a));
+}
+
+export function selectNidPrompt(content: Content, pool: PoolState, rand: Rand, type: NidType): NidPrompt | null {
+  return pickPrompt(content.nidPrompts.filter((p) => p.type === type), pool, rand, new Set());
+}
+
+// A paper: six questions of six distinct types, types with unseen prompts first, order shuffled.
+export function selectNidPaperPrompts(content: Content, pool: PoolState, rand: Rand, n: number): NidPrompt[] {
+  const shuffled = [...NID_TYPES];
+  for (let i = shuffled.length - 1; i > 0; i--) {
+    const j = Math.floor(rand() * (i + 1));
+    [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+  }
+  const fresh = (t: NidType) => content.nidPrompts.some((p) => p.type === t && !pool.seen.has(p.id));
+  const types = [...shuffled.filter(fresh), ...shuffled.filter((t) => !fresh(t))];
+  const out: NidPrompt[] = [];
+  for (const t of types) {
+    if (out.length === n) break;
+    const p = selectNidPrompt(content, pool, rand, t);
+    if (p) out.push(p);
+  }
+  return out;
 }

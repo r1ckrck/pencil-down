@@ -14,7 +14,7 @@ export interface HabitData {
 
 type IconProps = { size?: number; weight?: "fill"; className?: string; "aria-hidden"?: boolean };
 const ICON: Record<HabitKey, ComponentType<IconProps>> = { partA: ListChecks, partB: PencilSimpleLine, cards: Cards };
-const SHORT: Record<HabitKey, string> = { partA: "Part A", partB: "Part B", cards: "Cards" };
+const SHORT: Record<HabitKey, string> = { partA: "CEED A", partB: "CEED B", cards: "Cards" };
 
 const weekday = (date: string) =>
   new Intl.DateTimeFormat("en-IN", { weekday: "narrow", timeZone: "UTC" }).format(new Date(`${date}T00:00:00Z`));

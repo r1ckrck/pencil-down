@@ -2,7 +2,7 @@
 import { existsSync } from "node:fs";
 import { basename, join } from "node:path";
 import { asArray, matchingFiles, readBanned, readJson } from "./load";
-import { OPTIONS, SLOTS, TOPICS } from "./types";
+import { NID_TYPES, OPTIONS, SLOTS, TOPICS } from "./types";
 import type { Answer, Format, MarkScheme } from "./types";
 
 type Rec = Record<string, unknown>;
@@ -207,6 +207,41 @@ export function validateContent(dir: string): string[] {
     if (hits.length) err(at, `banned terms: ${hits.join(", ")}`);
   }
   const promptIds = new Set(prompts.map(({ rec }) => rec.id));
+
+  // ---------- NID prompts ----------
+  const nidPrompts = load("nid", "prompts");
+  uniq(nidPrompts, "NID prompt");
+  for (const { file, rec: p } of nidPrompts) {
+    const at = `${file} ${p.id}`;
+    if (isStr(p.id) && promptIds.has(p.id)) err(at, "id also used by a CEED prompt");
+    if (p.source !== "real" && p.source !== "authored") err(at, "source must be real | authored");
+    if (p.source === "authored" && p.origin !== null) err(at, "authored prompts have origin null");
+    if (p.source === "real") {
+      const o = p.origin as Rec | null;
+      if (!o || o.exam !== "NID" || !isInt(o.year) || !isStr(o.recalledBy) || typeof o.adapted !== "boolean")
+        err(at, "real NID prompts need origin { exam: NID, year, recalledBy, adapted }");
+    }
+    if (!NID_TYPES.includes(p.type as never)) err(at, "type not in the NID type list");
+    if (!isStr(p.title)) err(at, "title required");
+    if (!isStr(p.text)) err(at, "text required");
+    if (!Array.isArray(p.rules) || !p.rules.every(isStr)) err(at, "rules must be a list of strings");
+    const crit = p.criteria as Rec[] | undefined;
+    if (!Array.isArray(crit) || crit.length !== 4 || !crit.every((c) => isStr(c.name) && isNum(c.marks)))
+      err(at, "criteria must be 4 × { name, marks }");
+    else {
+      const total = crit.reduce((s, c) => s + (c.marks as number), 0);
+      if (total !== 15 && total !== 20) err(at, `criteria sum to ${total}, not 15 or 20`);
+    }
+    const imgs = p.images as Rec[] | undefined;
+    if (!Array.isArray(imgs)) err(at, "images must be a list");
+    else
+      for (const im of imgs) {
+        if (!isStr(im.path) || typeof im.alt !== "string") err(at, "image needs path and alt");
+        else if (!existsSync(join(dir, "nid", im.path))) err(at, `image missing: nid/${im.path}`);
+      }
+    const hits = banned([p.title, p.text, ...((p.rules as string[]) ?? [])].join("\n"));
+    if (hits.length) err(at, `banned terms: ${hits.join(", ")}`);
+  }
 
   // ---------- Part B papers ----------
   const bPapers = load("part-b", "papers");

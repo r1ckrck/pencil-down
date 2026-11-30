@@ -1,0 +1,1604 @@
+[
+  {
+    "id": "nid-2021-vaccine-carrier",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2021,
+      "recalledBy": "Silica Institute",
+      "adapted": true
+    },
+    "type": "redesign",
+    "title": "Vaccine carrier for village rounds",
+    "text": "A health worker walks and rides a scooter from house to house across a cluster of villages, carrying 20 vaccine vials that must stay cool for a full day in summer heat.\n\n(a) List four problems she faces with the plain cool box she carries today. One line each.\n\n(b) Design a storage unit that carries 20 vials door to door. Draw it in perspective with labels, and show how a single vial is taken out without exposing the rest.\n\n(c) Draw one small sketch of the unit in use on the scooter or on her shoulder.",
+    "rules": [
+      "Pencil or pen only",
+      "Colour optional, not marked",
+      "Labels in English",
+      "Four problems, one line each"
+    ],
+    "criteria": [
+      {
+        "name": "Problems identified",
+        "marks": 3
+      },
+      {
+        "name": "Idea and storage logic",
+        "marks": 5
+      },
+      {
+        "name": "Drawing and labels",
+        "marks": 4
+      },
+      {
+        "name": "Use in context",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2021-selfie-hand",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2021,
+      "recalledBy": "Silica Institute",
+      "adapted": true
+    },
+    "type": "observation",
+    "title": "Your hand taking a selfie",
+    "text": "Hold your phone as you would to take a selfie.\n\n(a) Draw your own hand holding the phone, from your eye level, showing the grip, the thumb on the screen and the fingers behind the phone.\n\n(b) Draw a second small view of the same grip from the side.\n\n(c) In under 50 words, note what the grip tells you about where the shutter button should sit.",
+    "rules": [
+      "Pencil only",
+      "Draw from observation, not memory",
+      "No ruler",
+      "Note under 50 words"
+    ],
+    "criteria": [
+      {
+        "name": "Proportion and structure of the hand",
+        "marks": 6
+      },
+      {
+        "name": "Grip and contact points",
+        "marks": 4
+      },
+      {
+        "name": "Line quality and tone",
+        "marks": 3
+      },
+      {
+        "name": "Observation in the note",
+        "marks": 2
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2021-vaccination-poster",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2021,
+      "recalledBy": "Silica Institute",
+      "adapted": true
+    },
+    "type": "poster",
+    "title": "Poster for a vaccination camp",
+    "text": "A primary health centre is holding a free vaccination camp for children in a small town next Sunday. Many parents are unsure whether to come.\n\n(a) Design an A4 poster for the camp, to be pasted at the ration shop, the school gate and the bus stop. Include a headline, an illustration and the key details (who, where, when).\n\n(b) Write a tagline of no more than eight words that a parent would remember.",
+    "rules": [
+      "One A4 frame",
+      "Tagline of no more than 8 words",
+      "Colour optional",
+      "No photographs or traced images"
+    ],
+    "criteria": [
+      {
+        "name": "Message clarity",
+        "marks": 4
+      },
+      {
+        "name": "Illustration and idea",
+        "marks": 5
+      },
+      {
+        "name": "Layout and hierarchy",
+        "marks": 4
+      },
+      {
+        "name": "Tagline",
+        "marks": 2
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2021-headphone-controls",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2021,
+      "recalledBy": "Silica Institute",
+      "adapted": true
+    },
+    "type": "sequence",
+    "title": "Gestures for touch headphones",
+    "text": "A pair of wireless over-ear headphones has no buttons. The outer face of the right ear cup is a smooth, round touch surface about 6 cm across; the left cup is plain.\n\n(a) Decide the touch gestures for: volume up, volume down, next song, previous song and switching to a different playlist.\n\n(b) Illustrate each action as a frame showing the hand on the ear cup, with arrows for the movement and a one-line caption.\n\n(c) In under 50 words, explain how a user would learn these gestures without a manual.",
+    "rules": [
+      "5 frames, one per action",
+      "Pencil or pen only",
+      "Arrows to show movement",
+      "Explanation under 50 words"
+    ],
+    "criteria": [
+      {
+        "name": "Gesture logic and consistency",
+        "marks": 5
+      },
+      {
+        "name": "Clarity of each frame",
+        "marks": 4
+      },
+      {
+        "name": "Hand drawing",
+        "marks": 3
+      },
+      {
+        "name": "Learnability",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2021-fitness-poster",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2021,
+      "recalledBy": "Silica Institute",
+      "adapted": true
+    },
+    "type": "poster",
+    "title": "Fitness message for India",
+    "text": "Many office workers in Indian cities sit for nine hours a day and walk only from the parking lot to the lift.\n\n(a) Design one poster that gets them to move more. Include a headline and an illustration.\n\n(b) Rewrite the same message as (i) an SMS of under 20 words and (ii) a billboard line of under 6 words.",
+    "rules": [
+      "One poster frame",
+      "SMS under 20 words",
+      "Billboard line under 6 words",
+      "Colour optional"
+    ],
+    "criteria": [
+      {
+        "name": "Idea and insight",
+        "marks": 5
+      },
+      {
+        "name": "Poster layout and illustration",
+        "marks": 5
+      },
+      {
+        "name": "SMS copy",
+        "marks": 2
+      },
+      {
+        "name": "Billboard line",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2021-table-lamp",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2021,
+      "recalledBy": "Silica Institute",
+      "adapted": true
+    },
+    "type": "redesign",
+    "title": "Table lamp for a one-room flat",
+    "text": "A 28-year-old works from a rented one-room flat. The same small table is used for laptop work in the day, dinner in the evening and reading at night.\n\n(a) List three ways an ordinary table lamp fails this person. One line each.\n\n(b) Design a table lamp for them. Draw it in perspective, with a second sketch showing how it changes between work, dinner and reading.\n\n(c) Label the materials and the main mechanism.",
+    "rules": [
+      "Pencil or pen only",
+      "Colour optional, not marked",
+      "Three problems, one line each"
+    ],
+    "criteria": [
+      {
+        "name": "User insight",
+        "marks": 3
+      },
+      {
+        "name": "Form and idea",
+        "marks": 5
+      },
+      {
+        "name": "Mechanism and modes",
+        "marks": 4
+      },
+      {
+        "name": "Drawing and labels",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2022-pencil-sharpening",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2022,
+      "recalledBy": "Silica Institute",
+      "adapted": true
+    },
+    "type": "sequence",
+    "title": "Sharpening a pencil",
+    "text": "(a) Show the process of sharpening a wooden pencil with a small handheld sharpener in exactly 5 frames, each 5 cm by 10 cm.\n\n(b) Write a caption of no more than 10 words under each frame.",
+    "rules": [
+      "5 frames, 5 x 10 cm each",
+      "Captions of no more than 10 words",
+      "Pencil or pen only"
+    ],
+    "criteria": [
+      {
+        "name": "Choice of key moments",
+        "marks": 4
+      },
+      {
+        "name": "Hands and object drawing",
+        "marks": 4
+      },
+      {
+        "name": "Continuity between frames",
+        "marks": 4
+      },
+      {
+        "name": "Captions",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2022-senior-phone-poster",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2022,
+      "recalledBy": "Silica Institute",
+      "adapted": true
+    },
+    "type": "redesign",
+    "title": "Phone for a 75-year-old",
+    "text": "Mr Iyer is 75, lives with his son's family in Chennai, has weak eyesight and shaky fingers, and wants to stay in touch with his brother in a village and his granddaughter in Pune.\n\n(a) Design a communication device for him. Draw it in perspective and label its salient features.\n\n(b) Show how it works in 3 small frames: switching on, calling his brother, seeing a photo from his granddaughter.\n\n(c) Design a half-page poster promoting the device to families like his, with a headline.",
+    "rules": [
+      "3 frames for the working",
+      "Poster half an A4 page",
+      "Pencil or pen only",
+      "Colour optional"
+    ],
+    "criteria": [
+      {
+        "name": "Understanding of the user",
+        "marks": 4
+      },
+      {
+        "name": "Device design and features",
+        "marks": 7
+      },
+      {
+        "name": "Working sequence",
+        "marks": 5
+      },
+      {
+        "name": "Poster",
+        "marks": 4
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2022-pencil-transformations",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2022,
+      "recalledBy": "Silica Institute",
+      "adapted": true
+    },
+    "type": "observation",
+    "title": "A pencil, transformed",
+    "text": "(a) Draw an ordinary hexagonal pencil, sharpened at one end, in isometric view.\n\n(b) Draw the same pencil four more times, each in its own box, transformed as follows: (i) bent into a curve, (ii) scaled so one end is twice as thick as the other, (iii) twisted by half a turn along its length, (iv) pressed flat in the middle.\n\nKeep the hexagonal faces, the wood and the lead believable in every drawing.",
+    "rules": [
+      "5 drawings: 1 original + 4 transformed",
+      "Isometric view throughout",
+      "Pencil only",
+      "No ruler for curves"
+    ],
+    "criteria": [
+      {
+        "name": "Isometric accuracy",
+        "marks": 4
+      },
+      {
+        "name": "Believable transformation",
+        "marks": 5
+      },
+      {
+        "name": "Consistency of faces and details",
+        "marks": 3
+      },
+      {
+        "name": "Line quality and tone",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2022-old-broom",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2022,
+      "recalledBy": "Silica Institute",
+      "adapted": true
+    },
+    "type": "story",
+    "title": "What the old broom said",
+    "text": "A household has just bought a new plastic broom. The old grass broom, worn short, stands beside it in the corner of the balcony.\n\n(a) Draw the two brooms as characters in the corner, with their expressions and posture showing who they are.\n\n(b) Draw two speech bubbles: the two things the old broom tells the new one.\n\n(c) Write the new broom's reply in under 40 words.",
+    "rules": [
+      "One illustration with 2 speech bubbles",
+      "Reply under 40 words",
+      "Pencil or pen only"
+    ],
+    "criteria": [
+      {
+        "name": "Character in the drawing",
+        "marks": 5
+      },
+      {
+        "name": "Wit and insight in the advice",
+        "marks": 4
+      },
+      {
+        "name": "Composition",
+        "marks": 3
+      },
+      {
+        "name": "Reply",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2022-quality-of-life",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2022,
+      "recalledBy": "Silica Institute",
+      "adapted": true
+    },
+    "type": "observation",
+    "title": "Three products that changed life",
+    "text": "Think of three products, devices or accessories that have improved the quality of everyday life in Indian homes.\n\n(a) Draw each one in a box about 7 cm square, from observation or careful memory.\n\n(b) Under each box, write in under 40 words what it changed and for whom.",
+    "rules": [
+      "3 boxes, about 7 cm each",
+      "Under 40 words per product",
+      "Pencil or pen only"
+    ],
+    "criteria": [
+      {
+        "name": "Choice of products",
+        "marks": 3
+      },
+      {
+        "name": "Drawing accuracy",
+        "marks": 5
+      },
+      {
+        "name": "Insight in the write-up",
+        "marks": 4
+      },
+      {
+        "name": "Presentation",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2022-designer-2035",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2022,
+      "recalledBy": "Silica Institute",
+      "adapted": true
+    },
+    "type": "story",
+    "title": "A day in 2035",
+    "text": "It is 2035 and you are a product designer working in an Indian city.\n\n(a) Draw 4 frames showing moments from one working day: morning, studio, a site or user visit, and evening.\n\n(b) Write about the day in under 150 words: what you design, for whom, and what has changed since today.",
+    "rules": [
+      "4 frames",
+      "Under 150 words",
+      "Pencil or pen only"
+    ],
+    "criteria": [
+      {
+        "name": "Imagination grounded in today",
+        "marks": 5
+      },
+      {
+        "name": "Frames and storytelling",
+        "marks": 5
+      },
+      {
+        "name": "Writing",
+        "marks": 3
+      },
+      {
+        "name": "Drawing",
+        "marks": 2
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2022-airport-seniors",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2022,
+      "recalledBy": "Silica Institute",
+      "adapted": true
+    },
+    "type": "problem-solution",
+    "title": "Senior citizens at the airport",
+    "text": "A 72-year-old woman is flying alone for the first time, from Lucknow to Bengaluru, to visit her daughter.\n\n(a) List five problems she may face between the airport entrance and her seat on the plane.\n\n(b) Mark the two most critical and say why in one line each.\n\n(c) Depict a solution for each of the two, with labelled sketches.",
+    "rules": [
+      "Five problems listed",
+      "Two solutions sketched",
+      "Pencil or pen only"
+    ],
+    "criteria": [
+      {
+        "name": "Range of problems",
+        "marks": 4
+      },
+      {
+        "name": "Judgement of critical ones",
+        "marks": 3
+      },
+      {
+        "name": "Solutions",
+        "marks": 5
+      },
+      {
+        "name": "Sketches and labels",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2022-wheelchair-crutches",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2022,
+      "recalledBy": "Silica Institute",
+      "adapted": true
+    },
+    "type": "story",
+    "title": "A wheelchair meets crutches",
+    "text": "At a busy railway station, a wheelchair and a pair of crutches wait near the foot-over-bridge.\n\n(a) Write the conversation between them in under 200 words.\n\n(b) Draw one scene of the two at the station.",
+    "rules": [
+      "Under 200 words",
+      "One illustration",
+      "Pencil or pen only"
+    ],
+    "criteria": [
+      {
+        "name": "Insight into the station",
+        "marks": 5
+      },
+      {
+        "name": "Character and voice",
+        "marks": 4
+      },
+      {
+        "name": "Writing",
+        "marks": 3
+      },
+      {
+        "name": "Illustration",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2022-book-cover",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2022,
+      "recalledBy": "Silica Institute",
+      "adapted": true
+    },
+    "type": "poster",
+    "title": "Front, back and spine",
+    "text": "You have written a book of short stories about the people who live and work along one railway line.\n\n(a) Give the book a title.\n\n(b) Design its full cover as one flat layout: back cover, spine and front cover. The front carries the title, author and an illustration; the back carries a blurb of under 50 words; the spine carries title and author.\n\n(c) Draw the closed book in perspective once.",
+    "rules": [
+      "Flat layout: back, spine, front",
+      "Blurb under 50 words",
+      "Colour optional"
+    ],
+    "criteria": [
+      {
+        "name": "Concept and title",
+        "marks": 4
+      },
+      {
+        "name": "Front cover illustration",
+        "marks": 5
+      },
+      {
+        "name": "Layout of spine and back",
+        "marks": 3
+      },
+      {
+        "name": "Typography",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2022-senior-tv-remote",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2022,
+      "recalledBy": "Silica Institute",
+      "adapted": true
+    },
+    "type": "redesign",
+    "title": "TV remote for senior citizens",
+    "text": "Many grandparents in Indian homes watch two or three channels a day but struggle with a remote that has more than 40 small buttons.\n\n(a) List four problems seniors face with today's remote. One line each.\n\n(b) Design an easy-to-use remote. Draw it in plan and in perspective, held in a hand, with labels.\n\n(c) Show in two frames how a senior switches to a favourite channel.",
+    "rules": [
+      "Four problems, one line each",
+      "2 frames for use",
+      "Pencil or pen only"
+    ],
+    "criteria": [
+      {
+        "name": "Problems identified",
+        "marks": 3
+      },
+      {
+        "name": "Simplicity of the layout",
+        "marks": 5
+      },
+      {
+        "name": "Drawing and labels",
+        "marks": 4
+      },
+      {
+        "name": "Use frames",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2022-elderly-criteria-product",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2022,
+      "recalledBy": "Silica Institute",
+      "adapted": true
+    },
+    "type": "problem-solution",
+    "title": "Five criteria, one product",
+    "text": "(a) Write five design criteria for products meant for people aged 75. One line each.\n\n(b) Design a new interactive product for a 75-year-old living in a small town that meets all five. Draw it with labels.\n\n(c) Beside each label, mark which criterion it answers.",
+    "rules": [
+      "Five criteria, one line each",
+      "One product",
+      "Pencil or pen only"
+    ],
+    "criteria": [
+      {
+        "name": "Quality of criteria",
+        "marks": 4
+      },
+      {
+        "name": "Novelty of the product",
+        "marks": 5
+      },
+      {
+        "name": "Fit to all five criteria",
+        "marks": 3
+      },
+      {
+        "name": "Drawing and labels",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2022-smart-home-object",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2022,
+      "recalledBy": "Silica Institute",
+      "adapted": true
+    },
+    "type": "sequence",
+    "title": "One object in a smart home",
+    "text": "You live in a smart home in an Indian city.\n\n(a) Pick one ordinary product in it (a door, a fridge, a mirror, a water tank or another). Define five functions it could do beyond its actual use, with one line on each.\n\n(b) Draw 5 frames of a family member using it through one day, showing each function once.",
+    "rules": [
+      "Five functions, one line each",
+      "5 frames",
+      "Pencil or pen only"
+    ],
+    "criteria": [
+      {
+        "name": "Usefulness of functions",
+        "marks": 5
+      },
+      {
+        "name": "Interaction shown",
+        "marks": 4
+      },
+      {
+        "name": "Sequence and storytelling",
+        "marks": 4
+      },
+      {
+        "name": "Drawing",
+        "marks": 2
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2022-calendar-app",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2022,
+      "recalledBy": "Silica Institute",
+      "adapted": true
+    },
+    "type": "screens",
+    "title": "Calendar app on a tablet",
+    "text": "Design a calendar app for a tablet that shows the weather, personal events and Indian festivals.\n\n(a) Draw the monthly view with all its components: dates, festivals, events, weather and navigation.\n\n(b) Draw the weekly view, with rain tracking for each day.\n\n(c) Annotate three decisions on the screens.",
+    "rules": [
+      "2 screens, tablet landscape",
+      "Three annotations",
+      "Pencil or pen only"
+    ],
+    "criteria": [
+      {
+        "name": "Information hierarchy",
+        "marks": 5
+      },
+      {
+        "name": "Monthly view",
+        "marks": 4
+      },
+      {
+        "name": "Weekly rain view",
+        "marks": 3
+      },
+      {
+        "name": "Annotations",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2022-smartwatch-gestures",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2022,
+      "recalledBy": "Silica Institute",
+      "adapted": true
+    },
+    "type": "symbols",
+    "title": "Smartwatch hand gestures",
+    "text": "A smartwatch can track the movements of the hand it is worn on.\n\n(a) Sketch five hand gestures it could track.\n\n(b) For each gesture, write the action it performs on a paired smartphone (five actions in all).\n\n(c) Draw a 3-frame scenario showing one gesture in use in an everyday moment.",
+    "rules": [
+      "5 gesture sketches",
+      "One action per gesture",
+      "3-frame scenario",
+      "Pencil or pen only"
+    ],
+    "criteria": [
+      {
+        "name": "Gesture clarity",
+        "marks": 5
+      },
+      {
+        "name": "Logic of mapping",
+        "marks": 4
+      },
+      {
+        "name": "Scenario",
+        "marks": 3
+      },
+      {
+        "name": "Hand drawing",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2022-bicycle-proportions",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2022,
+      "recalledBy": "Careers360",
+      "adapted": true
+    },
+    "type": "observation",
+    "title": "Draw a bicycle in proportion",
+    "text": "Draw a complete ordinary bicycle, side view, with correct proportions: two equal wheels, a diamond frame, saddle, handlebar, pedals, chain and carrier.\n\n(a) Draw the side view.\n\n(b) Draw a second view in perspective, three-quarters from the front.\n\n(c) Label six parts.",
+    "rules": [
+      "Pencil only",
+      "No ruler for circles",
+      "Six labels"
+    ],
+    "criteria": [
+      {
+        "name": "Proportion",
+        "marks": 5
+      },
+      {
+        "name": "Perspective view",
+        "marks": 4
+      },
+      {
+        "name": "Detail and construction",
+        "marks": 3
+      },
+      {
+        "name": "Line quality",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2022-tap-three-users",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2022,
+      "recalledBy": "Careers360",
+      "adapted": true
+    },
+    "type": "redesign",
+    "title": "One tap, three users",
+    "text": "An ordinary kitchen tap has a single knob that turns, and a spout 15 cm above the sink.\n\n(a) Modify the tap for (i) a six-year-old child, (ii) an artist who washes brushes at it, (iii) a visually impaired person.\n\n(b) Draw each version with labels, and write one line on what changed and why.",
+    "rules": [
+      "3 versions",
+      "One line each",
+      "Pencil or pen only"
+    ],
+    "criteria": [
+      {
+        "name": "Child version",
+        "marks": 4
+      },
+      {
+        "name": "Artist version",
+        "marks": 4
+      },
+      {
+        "name": "Visually impaired version",
+        "marks": 4
+      },
+      {
+        "name": "Drawing and labels",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2023-worms-eye-room",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2023,
+      "recalledBy": "Toprankers",
+      "adapted": true
+    },
+    "type": "observation",
+    "title": "A room from a rat's eye",
+    "text": "A rat sits on the floor in the corner of a bedroom, looking up.\n\n(a) Draw the room as the rat sees it, in three-point perspective: the bed, a table, a shelf with books, the ceiling fan and the window.\n\n(b) Mark the three vanishing points.",
+    "rules": [
+      "Three-point perspective",
+      "Pencil only",
+      "Vanishing points shown"
+    ],
+    "criteria": [
+      {
+        "name": "Correct three-point construction",
+        "marks": 6
+      },
+      {
+        "name": "Sense of scale from low view",
+        "marks": 4
+      },
+      {
+        "name": "Detail and composition",
+        "marks": 3
+      },
+      {
+        "name": "Line quality and tone",
+        "marks": 2
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2023-bucket-story",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2023,
+      "recalledBy": "Toprankers",
+      "adapted": true
+    },
+    "type": "story",
+    "title": "Until the bucket is filled",
+    "text": "A story begins with \"A girl is sitting in the backyard...\" and ends with \"At last the bucket is filled.\"\n\n(a) Complete the story in 6 frames, with the first and last frames showing the first and last lines.\n\n(b) Write a caption of no more than 12 words under each frame.",
+    "rules": [
+      "6 frames",
+      "Captions of no more than 12 words",
+      "Pencil or pen only"
+    ],
+    "criteria": [
+      {
+        "name": "Story idea",
+        "marks": 5
+      },
+      {
+        "name": "Frame-to-frame continuity",
+        "marks": 4
+      },
+      {
+        "name": "Drawing and setting",
+        "marks": 4
+      },
+      {
+        "name": "Captions",
+        "marks": 2
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2023-littering-solutions",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2023,
+      "recalledBy": "Toprankers",
+      "adapted": true
+    },
+    "type": "problem-solution",
+    "title": "Litter under the sign",
+    "text": "Outside a tea stall on a busy market road, a 'No Littering' board stands above a heap of paper cups and wrappers.\n\n(a) In 3 points, say why people still litter here.\n\n(b) Propose two solutions that do not depend on fines. Draw each with labels.",
+    "rules": [
+      "3 reasons",
+      "2 solutions",
+      "Pencil or pen only"
+    ],
+    "criteria": [
+      {
+        "name": "Insight into behaviour",
+        "marks": 4
+      },
+      {
+        "name": "Solution 1",
+        "marks": 4
+      },
+      {
+        "name": "Solution 2",
+        "marks": 4
+      },
+      {
+        "name": "Drawing and labels",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2023-instruction-manual",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2023,
+      "recalledBy": "Toprankers",
+      "adapted": true
+    },
+    "type": "sequence",
+    "title": "Illustrated instructions",
+    "text": "Design a one-page illustrated instruction manual for two everyday actions:\n\n(a) combing hair, in 4 frames,\n\n(b) cutting fingernails with a nail cutter, in 4 frames.\n\nEach frame needs a short instruction of no more than 8 words.",
+    "rules": [
+      "8 frames: 4 + 4",
+      "Instructions of no more than 8 words",
+      "No other text"
+    ],
+    "criteria": [
+      {
+        "name": "Choice of steps",
+        "marks": 4
+      },
+      {
+        "name": "Clarity of hands and objects",
+        "marks": 5
+      },
+      {
+        "name": "Consistency of style",
+        "marks": 3
+      },
+      {
+        "name": "Instructions",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2023-usb-c-cable",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2023,
+      "recalledBy": "Silica Institute",
+      "adapted": true
+    },
+    "type": "observation",
+    "title": "A USB Type-C cable",
+    "text": "(a) Draw a USB Type-C charging cable in perspective, with one connector in the foreground and the cable coiling away.\n\n(b) Draw an enlarged view of the connector tip showing its oval opening and the moulded grip.",
+    "rules": [
+      "Pencil only",
+      "2 drawings",
+      "Draw from observation"
+    ],
+    "criteria": [
+      {
+        "name": "Perspective and form",
+        "marks": 6
+      },
+      {
+        "name": "Detail of the connector",
+        "marks": 4
+      },
+      {
+        "name": "Cable curve and overlap",
+        "marks": 3
+      },
+      {
+        "name": "Line quality and tone",
+        "marks": 2
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2023-shapes-for-words",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2023,
+      "recalledBy": "Silica Institute",
+      "adapted": true
+    },
+    "type": "symbols",
+    "title": "Shapes for five words",
+    "text": "Using only geometric shapes (no faces, figures or letters), represent each of these words in its own box: **family**, **companionship**, **failure**, **insect bite**, **darkness**.\n\n(a) Draw the five compositions.\n\n(b) Under each, write one line on your choice.",
+    "rules": [
+      "5 boxes",
+      "Geometric shapes only",
+      "Black and white",
+      "One line each"
+    ],
+    "criteria": [
+      {
+        "name": "Idea in each composition",
+        "marks": 6
+      },
+      {
+        "name": "Range across the five",
+        "marks": 3
+      },
+      {
+        "name": "Visual control",
+        "marks": 4
+      },
+      {
+        "name": "Explanations",
+        "marks": 2
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2023-art-kit",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2023,
+      "recalledBy": "Silica Institute",
+      "adapted": true
+    },
+    "type": "redesign",
+    "title": "Compact art kit",
+    "text": "A fine arts student travels by local train to sketch outdoors at markets and ghats, carrying paints, brushes, water, pencils and a sketchbook in a cloth bag.\n\n(a) List three problems with how she carries her materials today.\n\n(b) Design a compact art kit for her. Draw it closed and open, with labels.\n\n(c) Show in one sketch how she uses it standing in a crowd.",
+    "rules": [
+      "Three problems",
+      "Closed and open views",
+      "Pencil or pen only"
+    ],
+    "criteria": [
+      {
+        "name": "Problems identified",
+        "marks": 3
+      },
+      {
+        "name": "Compactness and organisation",
+        "marks": 5
+      },
+      {
+        "name": "Drawing and labels",
+        "marks": 4
+      },
+      {
+        "name": "Use in context",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2023-knife-making",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2023,
+      "recalledBy": "Silica Institute",
+      "adapted": true
+    },
+    "type": "sequence",
+    "title": "Making a kitchen knife",
+    "text": "Show how a kitchen knife is made, from a strip of steel and a piece of wood to the finished knife, in 6 frames.\n\n(a) Draw the 6 frames in order.\n\n(b) Write a caption of no more than 10 words under each.",
+    "rules": [
+      "6 frames",
+      "Captions of no more than 10 words",
+      "Pencil or pen only"
+    ],
+    "criteria": [
+      {
+        "name": "Understanding of the process",
+        "marks": 5
+      },
+      {
+        "name": "Clarity of each step",
+        "marks": 4
+      },
+      {
+        "name": "Drawing of tools and material",
+        "marks": 3
+      },
+      {
+        "name": "Captions",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2023-railway-station",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2023,
+      "recalledBy": "Silica Institute",
+      "adapted": true
+    },
+    "type": "problem-solution",
+    "title": "Problems at a railway station",
+    "text": "(a) Draw three problems you have faced at an Indian railway station, one per box, with a one-line caption each.\n\n(b) Pick one and draw your solution with labels.\n\n(c) In under 50 words, say who benefits most.",
+    "rules": [
+      "3 problem boxes",
+      "1 solution",
+      "Under 50 words",
+      "Pencil or pen only"
+    ],
+    "criteria": [
+      {
+        "name": "Observation of problems",
+        "marks": 4
+      },
+      {
+        "name": "Solution",
+        "marks": 5
+      },
+      {
+        "name": "Drawing",
+        "marks": 3
+      },
+      {
+        "name": "Written note",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2023-gender-equality",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2023,
+      "recalledBy": "Silica Institute",
+      "adapted": true
+    },
+    "type": "poster",
+    "title": "Symbol and poster on equality",
+    "text": "In many homes, a daughter is asked to help in the kitchen after school while her brother goes out to play.\n\n(a) Design a symbol that stands for equality between men and women. Show 2 rough options and 1 final.\n\n(b) Design a public awareness poster using the symbol, with a tagline of no more than 8 words.",
+    "rules": [
+      "Symbol in black and white",
+      "Tagline of no more than 8 words",
+      "One poster frame"
+    ],
+    "criteria": [
+      {
+        "name": "Symbol idea",
+        "marks": 5
+      },
+      {
+        "name": "Symbol form",
+        "marks": 4
+      },
+      {
+        "name": "Poster layout",
+        "marks": 3
+      },
+      {
+        "name": "Tagline",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2023-other-hand",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2023,
+      "recalledBy": "Silica Institute",
+      "adapted": true
+    },
+    "type": "sequence",
+    "title": "With your other hand",
+    "text": "Your dominant hand is in a plaster cast for six weeks.\n\n(a) Choose one: brushing your teeth, or buttoning a shirt.\n\n(b) Draw the task done with your other hand in 5 boxes, showing where it becomes hard.\n\n(c) Circle the hardest moment and write in one line what object could help.",
+    "rules": [
+      "5 boxes",
+      "Pencil or pen only",
+      "One-line note"
+    ],
+    "criteria": [
+      {
+        "name": "Observation of difficulty",
+        "marks": 5
+      },
+      {
+        "name": "Hand drawing",
+        "marks": 4
+      },
+      {
+        "name": "Sequence",
+        "marks": 3
+      },
+      {
+        "name": "Idea for help",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2023-gas-stove",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2023,
+      "recalledBy": "Silica Institute",
+      "adapted": true
+    },
+    "type": "redesign",
+    "title": "Gas stove for a blind cook",
+    "text": "A two-burner gas stove stands on a kitchen platform. It has two round black knobs on the front, each turned to set the flame, and a gas cylinder below connected by a rubber pipe. A woman who is visually impaired cooks on it every day.\n\n(a) List four problems she faces with this stove.\n\n(b) Show one of those problems as sketches in 3 boxes.\n\n(c) Redesign the stove to solve it. Draw the solution with labels.",
+    "rules": [
+      "Four problems",
+      "3 boxes for the problem",
+      "Pencil or pen only"
+    ],
+    "criteria": [
+      {
+        "name": "Problems identified",
+        "marks": 3
+      },
+      {
+        "name": "Problem sketches",
+        "marks": 4
+      },
+      {
+        "name": "Redesign idea",
+        "marks": 5
+      },
+      {
+        "name": "Drawing and labels",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2023-medicine-packaging",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2023,
+      "recalledBy": "Silica Institute",
+      "adapted": true
+    },
+    "type": "problem-solution",
+    "title": "Medicine packaging for elders",
+    "text": "(a) Write three problems elderly people face with medicine packaging. One line each.\n\n(b) Design a solution for one of them. Draw it with labels, and show it in use in 2 frames.",
+    "rules": [
+      "Three problems, one line each",
+      "2 use frames",
+      "Pencil or pen only"
+    ],
+    "criteria": [
+      {
+        "name": "Problems identified",
+        "marks": 3
+      },
+      {
+        "name": "Solution idea",
+        "marks": 6
+      },
+      {
+        "name": "Drawing and labels",
+        "marks": 3
+      },
+      {
+        "name": "Use frames",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2023-baking-lesson",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2023,
+      "recalledBy": "Silica Institute",
+      "adapted": true
+    },
+    "type": "screens",
+    "title": "Baking lesson for children",
+    "text": "Design an interactive digital baking lesson, on a tablet, for children aged 10 to 12 who want to bake a cake or bread at home.\n\n(a) Choose cake or bread.\n\n(b) Draw 4 screens of the lesson in order, showing how the child is guided and how the lesson responds to what the child does.\n\n(c) Annotate one moment where the lesson keeps the child safe.",
+    "rules": [
+      "4 screens",
+      "One safety annotation",
+      "Pencil or pen only"
+    ],
+    "criteria": [
+      {
+        "name": "Flow of the lesson",
+        "marks": 5
+      },
+      {
+        "name": "Interactivity",
+        "marks": 4
+      },
+      {
+        "name": "Suitability for age",
+        "marks": 3
+      },
+      {
+        "name": "Screen layout",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2023-pet-toy",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2023,
+      "recalledBy": "Silica Institute",
+      "adapted": true
+    },
+    "type": "problem-solution",
+    "title": "Toy for a pet left alone",
+    "text": "A dog spends nine hours alone in a flat while both owners are at work.\n\n(a) Write three problems the dog faces during the day.\n\n(b) Design an interactive toy for it. Draw it with labels.\n\n(c) Show in 3 frames how the dog plays with it.",
+    "rules": [
+      "Three problems",
+      "3 frames",
+      "Pencil or pen only"
+    ],
+    "criteria": [
+      {
+        "name": "Understanding of the pet",
+        "marks": 3
+      },
+      {
+        "name": "Toy idea",
+        "marks": 5
+      },
+      {
+        "name": "Interaction",
+        "marks": 4
+      },
+      {
+        "name": "Drawing",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2023-desk-robot",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2023,
+      "recalledBy": "Silica Institute",
+      "adapted": true
+    },
+    "type": "symbols",
+    "title": "Expressions for a desk robot",
+    "text": "A small tabletop robot helps a family with reminders and questions. It has a 10 cm by 6 cm screen as its face.\n\n(a) Design the robot's body. Draw it in perspective.\n\n(b) Draw its screen expression for five states: confused, delighted, did not understand the command, network problem, and one state of your choice.",
+    "rules": [
+      "5 expressions, each in a 10 x 6 cm frame",
+      "Black and white",
+      "Pencil or pen only"
+    ],
+    "criteria": [
+      {
+        "name": "Robot form",
+        "marks": 4
+      },
+      {
+        "name": "Expressiveness",
+        "marks": 6
+      },
+      {
+        "name": "Consistency of the set",
+        "marks": 3
+      },
+      {
+        "name": "Drawing",
+        "marks": 2
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2024-litter-billboard",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2024,
+      "recalledBy": "Careers360",
+      "adapted": true
+    },
+    "type": "sequence",
+    "title": "Billboard against littering",
+    "text": "A digital billboard at a city bus depot will carry a public message asking people to throw waste in the bins provided.\n\n(a) Design 3 display frames that play one after another and tell a short story carrying the message.\n\n(b) Write the text on each frame in no more than 8 words.",
+    "rules": [
+      "3 frames",
+      "No more than 8 words per frame",
+      "Colour optional"
+    ],
+    "criteria": [
+      {
+        "name": "Story idea",
+        "marks": 5
+      },
+      {
+        "name": "Clarity of message",
+        "marks": 4
+      },
+      {
+        "name": "Frame composition",
+        "marks": 3
+      },
+      {
+        "name": "Text",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2024-elder-phone-features",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2024,
+      "recalledBy": "Careers360",
+      "adapted": true
+    },
+    "type": "redesign",
+    "title": "Phone features for elders",
+    "text": "A smartphone has these parts: speaker, torch, screen, vibration motor, camera, microphone and fingerprint sensor.\n\n(a) Pick 4 of them.\n\n(b) For each, propose a new feature built on that part that makes the phone more useful to an elderly person. Draw it in use with a one-line description.",
+    "rules": [
+      "4 features",
+      "One line each",
+      "Pencil or pen only"
+    ],
+    "criteria": [
+      {
+        "name": "Usefulness to elders",
+        "marks": 5
+      },
+      {
+        "name": "Inventiveness",
+        "marks": 4
+      },
+      {
+        "name": "Use sketches",
+        "marks": 3
+      },
+      {
+        "name": "Descriptions",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2024-health-emojis",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2024,
+      "recalledBy": "Careers360",
+      "adapted": true
+    },
+    "type": "symbols",
+    "title": "Health emojis for elders",
+    "text": "Many elderly parents live alone while their children work in other cities.\n\n(a) Design 4 emojis they can send to tell their family how they feel that day.\n\n(b) Name each emoji and write in one line when it would be sent.",
+    "rules": [
+      "4 emojis",
+      "Black and white",
+      "One line each"
+    ],
+    "criteria": [
+      {
+        "name": "Clarity of each state",
+        "marks": 6
+      },
+      {
+        "name": "Set consistency",
+        "marks": 3
+      },
+      {
+        "name": "Suitability for elders",
+        "marks": 3
+      },
+      {
+        "name": "Names and use",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2024-village-tree",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2024,
+      "recalledBy": "Careers360",
+      "adapted": true
+    },
+    "type": "problem-solution",
+    "title": "Gathering under the village tree",
+    "text": "In many villages, people gather under a large tree to meet for fun, to sit quietly, or to exchange ideas.\n\n(a) Pick one of these three activities.\n\n(b) Design a digital experience that adds to it without replacing the gathering. Draw it in 3 frames showing people using it under the tree, with labels.\n\n(c) Write about it in under 100 words.",
+    "rules": [
+      "One activity",
+      "3 frames",
+      "Under 100 words",
+      "Pencil or pen only"
+    ],
+    "criteria": [
+      {
+        "name": "Respect for the setting",
+        "marks": 4
+      },
+      {
+        "name": "Idea",
+        "marks": 5
+      },
+      {
+        "name": "Sketches",
+        "marks": 3
+      },
+      {
+        "name": "Write-up",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2024-phonebook-app",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2024,
+      "recalledBy": "Careers360",
+      "adapted": true
+    },
+    "type": "screens",
+    "title": "A phonebook that delights",
+    "text": "Design a fresh phonebook app for a phone.\n\n(a) Choose 2 of these 3 user groups: family, friends, domestic help.\n\n(b) For each chosen group, draw 2 screens in phone frames showing how contacts in that group are found and used.\n\n(c) Annotate one moment of delight on each pair.",
+    "rules": [
+      "4 screens in phone frames",
+      "One annotation per group",
+      "Pencil or pen only"
+    ],
+    "criteria": [
+      {
+        "name": "Understanding of the groups",
+        "marks": 4
+      },
+      {
+        "name": "Screen layout",
+        "marks": 4
+      },
+      {
+        "name": "Delight",
+        "marks": 4
+      },
+      {
+        "name": "Annotations",
+        "marks": 3
+      }
+    ],
+    "images": []
+  }
+]

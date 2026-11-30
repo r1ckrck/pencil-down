@@ -6,7 +6,7 @@ import { sessionHref } from "@/components/part-b/api";
 import { loadSession } from "@/components/part-b/load";
 import { PartBRunner } from "@/components/part-b/part-b-runner";
 
-export const metadata: Metadata = { title: "Part B" };
+export const metadata: Metadata = { title: "CEED Part B" };
 
 async function Live({ params }: { params: Promise<{ id: string }> }) {
   await connection();

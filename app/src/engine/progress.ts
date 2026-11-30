@@ -1,16 +1,17 @@
 // History, dashboard aggregates (spec §5.5) and the Today summary (spec §5.1).
-import type { Slot, Topic } from "../content/types";
+import type { Topic } from "../content/types";
 import type { Db } from "../db/db";
-import { SLOTS, TOPICS } from "../content/types";
+import { NID_TYPES, SLOTS, TOPICS } from "../content/types";
 import { cardStats, dueQueue } from "./cards";
 import { dueQuestionIds } from "./errorlog";
-import { hasPartA } from "./kinds";
+import { CEED_SQL, NID_SQL, hasPartA } from "./kinds";
 import { type Mode, isMode } from "./modes";
 import { type Ctx, liveSessionId, settle } from "./session";
 import { getSettings } from "./settings";
 import { CUTOFF_BAND, TARGET } from "./view";
 
 export const EXAM_DATE = "2027-01-17";
+export const NID_EXAM_DATE = "2026-12-20"; // NID DAT M.Des Prelims (spec §5.8)
 const DAY_MS = 86_400_000;
 
 interface SessionLite {
@@ -33,8 +34,13 @@ export function median(xs: number[]): number | null {
   return s.length % 2 ? s[mid] : (s[mid - 1] + s[mid]) / 2;
 }
 
-function modeFilter(mode: unknown): { sql: string; args: string[] } {
-  return isMode(mode) ? { sql: " AND s.mode = ?", args: [mode] } : { sql: "", args: [] };
+/** CEED and NID are tracked apart (spec §5.8): every history and chart query names one. */
+export type Exam = "ceed" | "nid";
+export const isExam = (v: unknown): v is Exam => v === "ceed" || v === "nid";
+
+function modeFilter(mode: unknown, exam: Exam = "ceed"): { sql: string; args: string[] } {
+  const examSql = ` AND ${exam === "nid" ? NID_SQL : CEED_SQL}`;
+  return isMode(mode) ? { sql: ` AND s.mode = ?${examSql}`, args: [mode] } : { sql: examSql, args: [] };
 }
 
 // Settles the live session first so a walked-away session shows as expired, not live.
@@ -43,9 +49,9 @@ function settleLive(ctx: Ctx) {
   if (live !== null) settle(ctx, live);
 }
 
-export function history(ctx: Ctx, mode?: unknown) {
+export function history(ctx: Ctx, mode?: unknown, exam: Exam = "ceed") {
   settleLive(ctx);
-  const f = modeFilter(mode);
+  const f = modeFilter(mode, exam);
   const rows = ctx.db
     .prepare(`SELECT s.* FROM sessions s WHERE 1 = 1${f.sql} ORDER BY s.started_at DESC, s.id DESC`)
     .all(...f.args) as unknown as SessionLite[];
@@ -66,15 +72,15 @@ export function history(ctx: Ctx, mode?: unknown) {
       medianSecondsToCommit: median(secs),
       paperId: config.paperId ?? config.bPaperId ?? null,
       retake: !!config.retake,
-      slot: config.slot ?? null,
+      slot: config.slot ?? config.nidType ?? null,
     };
   });
 }
 
-export function dashboard(ctx: Ctx, mode?: unknown) {
+export function dashboard(ctx: Ctx, mode?: unknown, exam: Exam = "ceed") {
   settleLive(ctx);
   const { db } = ctx;
-  const f = modeFilter(mode);
+  const f = modeFilter(mode, exam);
   const closed = `s.status != 'live'${f.sql}`;
 
   const mockTrend = (
@@ -119,7 +125,7 @@ export function dashboard(ctx: Ctx, mode?: unknown) {
     )
     .all(...f.args) as {
     id: number;
-    slot: Slot;
+    slot: string;
     seconds_to_commit: number;
     idea_count: number;
     rereads: number;
@@ -127,7 +133,7 @@ export function dashboard(ctx: Ctx, mode?: unknown) {
     started_at: number;
   }[];
   const perSlot = Object.fromEntries(
-    SLOTS.map((slot) => {
+    (exam === "nid" ? NID_TYPES : SLOTS).map((slot) => {
       const xs = atts.filter((a) => a.slot === slot).map((a) => a.seconds_to_commit);
       return [slot, { attempts: xs.length, medianSecondsToCommit: median(xs) }];
     }),
@@ -150,6 +156,7 @@ export function dashboard(ctx: Ctx, mode?: unknown) {
   return {
     serverNow: ctx.now(),
     mode: isMode(mode) ? mode : null,
+    exam,
     partA: {
       band: CUTOFF_BAND,
       target: TARGET,
@@ -177,8 +184,8 @@ function questionEndings(db: Db, closed: string, args: (string | number)[]) {
   return { questions: rows.reduce((t, r) => t + r.n, 0), skipped: n("skipped"), outOfTime: n("out") };
 }
 
-export function daysToExam(now: number): number {
-  const exam = new Date(`${EXAM_DATE}T00:00:00`).getTime();
+export function daysToExam(now: number, date = EXAM_DATE): number {
+  const exam = new Date(`${date}T00:00:00`).getTime();
   const today = new Date(now);
   today.setHours(0, 0, 0, 0);
   return Math.max(0, Math.round((exam - today.getTime()) / DAY_MS));
@@ -193,8 +200,8 @@ const istDate = (day: number) => new Date(day * DAY_MS).toISOString().slice(0, 1
 
 export type HabitKey = "partA" | "partB" | "cards";
 export const HABITS: { key: HabitKey; label: string }[] = [
-  { key: "partA", label: "Part A practice" },
-  { key: "partB", label: "Part B practice" },
+  { key: "partA", label: "CEED Part A" },
+  { key: "partB", label: "CEED Part B" },
   { key: "cards", label: "Flashcards" },
 ];
 
@@ -218,7 +225,10 @@ export function habits(ctx: Ctx, days = 7) {
     .all(since) as { at: number }[])
     done.partA.add(istDay(r.at));
   for (const r of db
-    .prepare("SELECT committed_at AS at FROM b_attempts WHERE status = 'committed' AND committed_at >= ?")
+    .prepare(
+      `SELECT a.committed_at AS at FROM b_attempts a JOIN sessions s ON s.id = a.session_id
+       WHERE a.status = 'committed' AND a.committed_at >= ? AND ${CEED_SQL}`,
+    )
     .all(since) as { at: number }[])
     done.partB.add(istDay(r.at));
   for (const r of db.prepare("SELECT at FROM card_review_log WHERE at >= ?").all(since) as { at: number }[])
@@ -262,7 +272,7 @@ export function today(ctx: Ctx) {
   const reattempt = ctx.db
     .prepare(
       `SELECT a.prompt_id, MAX(s.started_at) AS last FROM b_attempts a JOIN sessions s ON s.id = a.session_id
-       WHERE a.status = 'committed' GROUP BY a.prompt_id HAVING last BETWEEN ? AND ?`,
+       WHERE a.status = 'committed' AND ${CEED_SQL} GROUP BY a.prompt_id HAVING last BETWEEN ? AND ?`,
     )
     .all(now - 14 * DAY_MS, now - 10 * DAY_MS) as { prompt_id: string; last: number }[];
 

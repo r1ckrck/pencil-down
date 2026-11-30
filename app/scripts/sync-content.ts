@@ -8,7 +8,7 @@ const dest = join(import.meta.dirname, "..", "public", "content");
 
 rmSync(dest, { recursive: true, force: true });
 mkdirSync(dest, { recursive: true });
-for (const area of ["part-a", "part-b", "cards"]) {
+for (const area of ["part-a", "part-b", "nid", "cards"]) {
   for (const dir of ["images"]) {
     const from = join(src, area, dir);
     if (existsSync(from)) cpSync(from, join(dest, area, dir), { recursive: true });

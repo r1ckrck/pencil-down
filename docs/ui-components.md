@@ -44,4 +44,6 @@ Design rules live in `spec.md` §4. This file is how to use what exists. Gallery
 
 Part B (`app/src/components/part-b/`): `StepBar` + `barSegments` (labelled, proportional step bar: past steps at the time taken, the current one to its target, the rest ahead; names always on screen) · `PhaseClock` (server-anchored countdown) · `HiddenPrompt` (slot, step and the Reread control) · step panes `ReadPane`, `IdeasPane`, `CommitPane`, `CommittedNote`, `SeedNote`.
 
+NID (`app/src/components/nid/`): `NidHub` (days to the Prelims, full paper, one question by type, recent sessions, the nine types). Live, debrief and results reuse the Part B components.
+
 Shell (`app/src/components/shell/`): app shell, exam shell, nav, page header, `ThemeControl` (Settings only), theme script.

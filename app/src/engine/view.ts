@@ -1,6 +1,6 @@
 // Read models for the API: live session state and results. Every read settles first.
 import type { Format, Topic } from "../content/types";
-import { promptPayload, questionKey, questionPayload } from "./items";
+import { promptPayload, promptRecord, questionKey, questionPayload } from "./items";
 import { hasPartA, hasPartB } from "./kinds";
 import { type ScriptSpan, PEEK_SECONDS, nextReread, targetsOf } from "./partb";
 import { fullMarks } from "./scoring";
@@ -93,7 +93,7 @@ export function sessionState(ctx: Ctx, sid: number) {
       currentPos: v?.pos ?? null,
       visitStartedAt: v?.started_at ?? null,
       attempts: attempts(ctx.db, sid).map((a) => {
-        const prompt = ctx.content.promptById.get(a.prompt_id);
+        const prompt = promptRecord(ctx, a.prompt_id);
         const script: ScriptSpan[] = plan ? JSON.parse(a.phases) : [];
         const targets = plan ? targetsOf(script) : null;
         const current = !!v && v.attempt_id === a.id;
@@ -259,7 +259,7 @@ export function partBResults(ctx: Ctx, sid: number) {
   const s = settled(ctx, sid);
   if (!hasPartB(s.kind)) return null;
   return attempts(ctx.db, sid).map((a) => {
-    const prompt = ctx.content.promptById.get(a.prompt_id);
+    const prompt = promptRecord(ctx, a.prompt_id);
     const ratings = ctx.db
       .prepare("SELECT criterion, value FROM b_self_ratings WHERE attempt_id = ? ORDER BY criterion")
       .all(a.id) as { criterion: number; value: number }[];

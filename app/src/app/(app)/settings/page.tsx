@@ -7,7 +7,7 @@ export const metadata: Metadata = { title: "Settings" };
 export default function SettingsPage() {
   return (
     <>
-      <PageHeader eyebrow="Settings" index="05" title="Settings" />
+      <PageHeader eyebrow="Settings" index="06" title="Settings" />
       <SettingsForm examDate="Sun 17 Jan 2027" />
     </>
   );

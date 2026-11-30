@@ -10,7 +10,7 @@ import { today } from "@/engine/progress";
 import { getSettings } from "@/engine/settings";
 import { getCtx } from "@/server/api";
 
-export const metadata: Metadata = { title: "Part A" };
+export const metadata: Metadata = { title: "CEED Part A" };
 
 async function Hub({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
   const { topic } = await searchParams;
@@ -35,7 +35,7 @@ async function Hub({ searchParams }: { searchParams: Promise<Record<string, stri
 export default function PartAPage(props: PageProps<"/part-a">) {
   return (
     <>
-      <PageHeader eyebrow="Part A" index="01" title="Part A">
+      <PageHeader eyebrow="CEED" index="01" title="CEED Part A">
         Answer fast, skip without guilt, clear the cutoff. Target 60 of 150; the cutoff band sits at 48–54.
       </PageHeader>
       <Suspense fallback={<p className="font-mono text-label uppercase text-mute">Loading</p>}>

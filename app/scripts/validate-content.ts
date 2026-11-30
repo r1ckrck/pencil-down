@@ -11,6 +11,6 @@ if (problems.length) {
 }
 const c = loadContentFrom(dir);
 console.log(
-  `content ok: ${c.questions.length} questions, ${c.papers.length} papers, ${c.prompts.length} prompts, ` +
+  `content ok: ${c.questions.length} questions, ${c.papers.length} papers, ${c.prompts.length} prompts, ${c.nidPrompts.length} NID prompts, ` +
     `${c.bPapers.length} Part B papers, ${c.cards.length} cards`,
 );

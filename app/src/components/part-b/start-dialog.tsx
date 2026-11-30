@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Dialog } from "@/components/ui/dialog";
 import { Eyebrow } from "@/components/ui/label";
 import { SegmentedControl } from "@/components/ui/segmented-control";
-import type { Slot } from "@/content/types";
+import type { NidType, Slot } from "@/content/types";
 import type { Mode, Switches } from "@/engine/modes";
 import { sessionHref } from "./api";
 
@@ -15,7 +15,9 @@ export type BStartRequest =
   | { kind: "b-drill"; slot?: Slot; promptId?: string }
   | { kind: "b-mock" }
   | { kind: "b-past-paper"; bPaperId: string }
-  | { kind: "full" };
+  | { kind: "full" }
+  | { kind: "nid-paper" }
+  | { kind: "nid-drill"; nidType?: NidType };
 
 const MODE_LABEL: Record<Mode, string> = { easy: "Easy", hard: "Hard", custom: "Custom" };
 

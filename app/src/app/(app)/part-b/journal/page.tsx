@@ -38,7 +38,7 @@ async function Pages() {
 export default function JournalPage() {
   return (
     <>
-      <PageHeader eyebrow="Part B" index="02" title="Journal">
+      <PageHeader eyebrow="CEED Part B" index="02" title="Journal">
         Your pages by slot and date. Never scored: the record is for you to see how your decisions change.
       </PageHeader>
       <Suspense fallback={<p className="font-mono text-label uppercase text-mute">Loading</p>}>

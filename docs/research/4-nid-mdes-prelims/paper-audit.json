@@ -1,0 +1,4235 @@
+[
+ {
+  "paper": "NID M.Des 2020 (DAT Prelims, Part B / subjective) \u2014 Silica reconstruction",
+  "year": 2020,
+  "format": "Coaching memory-based reconstruction by Silica, titled \"NID M.Des 2020 Original Paper (Part B)\". 6 pages: cover + 5 pages of paraphrased subjective questions. Page 2 holds 3 common questions (no discipline heading); then discipline-specific sets: Interior Design (3), Apparel Design (2), Interaction Design (1), Transportation & Automobile Design (2). 11 subjective questions total, no objective section. No marks, durations or question counts stated.",
+  "isMDes": true,
+  "hasAnswerKey": false,
+  "readable": "good \u2014 all 6 pages are clean typeset images (no text layer), fully legible; Silica watermark doesn't block any text",
+  "objective": [],
+  "subjective": [
+   {
+    "discipline": "common",
+    "qno": "1",
+    "type": "observation drawing",
+    "summary": "Sketch a person's hand holding a stapler and stapling paper; tests observation, proportion, detail.",
+    "marks": ""
+   },
+   {
+    "discipline": "common",
+    "qno": "2",
+    "type": "problem-solution",
+    "summary": "Draw measures (solutions) to deal with the hazardous air we breathe (air pollution).",
+    "marks": ""
+   },
+   {
+    "discipline": "common",
+    "qno": "3",
+    "type": "symbol/logo",
+    "summary": "Furniture names given; write each name as lettering shaped like the product (example: Executive Chair). Items: coffee table, rocking chair, store cabinet, bean bag.",
+    "marks": ""
+   },
+   {
+    "discipline": "Interior Design",
+    "qno": "ID-1",
+    "type": "sequential drawing",
+    "summary": "Living in a studio apartment, planning a home film festival: draw three steps to prepare (planning and execution).",
+    "marks": ""
+   },
+   {
+    "discipline": "Interior Design",
+    "qno": "ID-2",
+    "type": "product redesign",
+    "summary": "Design a chair for a kid; state the age, need and purpose; balance aesthetics and function.",
+    "marks": ""
+   },
+   {
+    "discipline": "Interior Design",
+    "qno": "ID-3",
+    "type": "illustration",
+    "summary": "Given a dough (shape/material), draw 3 chairs derived from it.",
+    "marks": ""
+   },
+   {
+    "discipline": "Apparel Design",
+    "qno": "AD-1",
+    "type": "illustration",
+    "summary": "Design apparel inspired by the lotus-leaf effect (rough surface beads water, droplets carry dirt off); cover client, category, occasion, fabric, colours, surface techniques, silhouette, embellishment, accessories.",
+    "marks": ""
+   },
+   {
+    "discipline": "Apparel Design",
+    "qno": "AD-2",
+    "type": "problem-solution",
+    "summary": "Draw apparel for a rickshaw puller to protect him from smog in Old Delhi.",
+    "marks": ""
+   },
+   {
+    "discipline": "Interaction Design",
+    "qno": "IxD-1",
+    "type": "layout",
+    "summary": "Illustrate the sketch and plan for a display unit (described only vaguely in the source).",
+    "marks": ""
+   },
+   {
+    "discipline": "Transportation & Automobile Design",
+    "qno": "TAD-1",
+    "type": "perspective/view drawing",
+    "summary": "Given a side view of a branded car, redraw it with finer detail in different views and perspectives.",
+    "marks": ""
+   },
+   {
+    "discipline": "Transportation & Automobile Design",
+    "qno": "TAD-2",
+    "type": "product redesign",
+    "summary": "Design different modes of transport from certain given images.",
+    "marks": ""
+   }
+  ],
+  "notes": "Memory-based paraphrase, not the official booklet: wording is a candidate's recollection (\"The second question asked for...\", \"This needed planning and execution steps\"). The source doesn't say whether page 2's three questions were common to all disciplines; they're labelled \"common\" here as an inference because they carry no discipline heading. The source has no Part A / objective questions despite the \"Original Paper\" label. Recurring Part B themes: Indian-context problem-solving (air pollution, Delhi smog, rickshaw puller), observation of everyday objects (stapler, hand), typography-as-object, and nature-inspired design (lotus effect). Most discipline sets look incomplete (Interaction Design has only one vague item). Low authenticity weight for exact wording; useful only for themes."
+ },
+ {
+  "paper": "NID DAT 2023 Prelims (UG / B.Des), CreativeEdge by Toprankers paper analysis",
+  "year": 2023,
+  "format": "Coaching reconstruction: 3-page PDF of screenshots from a Toprankers/CreativeEdge \"NID UG Paper Analysis\" video. Covers only Part B (subjective), 4 questions, with the coaching's sample sketches. No Part A questions, no marks, no duration stated.",
+  "isMDes": false,
+  "hasAnswerKey": false,
+  "readable": "good: 3 pages, all image-based except the title line; every slide is legible. The right edge of p01 and p02 slides is slightly cropped, which cuts a few characters but loses no question text.",
+  "objective": [],
+  "subjective": [
+   {
+    "discipline": "common",
+    "qno": "B1",
+    "type": "perspective/view drawing",
+    "summary": "Draw a 3-point perspective scene from a rat's (worm's-eye) point of view. The coaching sample shows a room with a shelf and table.",
+    "marks": ""
+   },
+   {
+    "discipline": "common",
+    "qno": "B2",
+    "type": "storyboard",
+    "summary": "Complete the story as a sequence of frames. First line: 'A girl is sitting in the backyard...'; last line: 'At last the bucket is filled.'",
+    "marks": ""
+   },
+   {
+    "discipline": "common",
+    "qno": "B3",
+    "type": "problem-solution",
+    "summary": "Propose solutions to stop littering. The prompt describes garbage lying next to a 'No Littering' sign board.",
+    "marks": ""
+   },
+   {
+    "discipline": "common",
+    "qno": "B4",
+    "type": "sequential drawing",
+    "summary": "Design an illustrated instruction manual for (i) combing hair, (ii) cutting nails, (iii) sharpening a pencil.",
+    "marks": ""
+   }
+  ],
+  "notes": "This is the UG paper (B.Des), not M.Des: every slide is titled 'NID UG Paper Analysis'. It is reconstructed from memory by the coaching, so wording is paraphrased; the sketches are the coaching's sample answers, not the official ones. Part A is not covered at all. The themes are useful for Part B practice: an unusual viewpoint in perspective, a storyboard bounded by a fixed first and last line, a civic problem (litter beside a no-litter sign) in an Indian everyday setting, and step-by-step instructions for everyday actions. B4 lists the items as I, I, III (a typo for I, II, III)."
+ },
+ {
+  "paper": "NID DAT Prelims 2023 M.Des (Silica memory-based reconstruction): CDAT summary + DDAT questions for 8 disciplines",
+  "year": 2023,
+  "format": "Silica coaching reconstruction (typed, 4 pages, candidate-recalled), not an official booklet. Header says paper-based, 2.5 h, \"CDAT = 40 marks, Discipline DAT = 60 marks\", but the notes say CDAT 30 marks/30 min and DDAT 70 marks/2 h (internal contradiction). CDAT had 37 questions (GK, English comprehension, 3D visualisation, logical ability, visual reasoning) but none are reproduced. DDAT questions are listed for 8 disciplines: Product, Lifestyle Accessory, Universal, Animation Film (two separate recollections), Toy & Game, Textile, Interaction. No per-question marks.",
+  "isMDes": true,
+  "hasAnswerKey": false,
+  "readable": "good: all 4 pages read as rendered PNGs and from the text layer, which is complete; no scans",
+  "objective": [
+   {
+    "qno": "AFD-1.2 (also AFD2-1B)",
+    "kind": "unclear",
+    "category": "english-comprehension",
+    "summary": "5 True/False(/Not Given) statements on a given interview with R.K. Laxman (on his work, music, mechanics, abstract painting, Indian humour, current cartoonists); statements themselves not reproduced",
+    "visual": false,
+    "answer": "",
+    "ourTopic": "language",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "LAD-4a",
+    "kind": "short-answer",
+    "category": "GK-art-design-history",
+    "summary": "Name one Indian craft and the community it belongs to (open recall, leads into the 4b graphic task)",
+    "visual": false,
+    "answer": "",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   }
+  ],
+  "subjective": [
+   {
+    "discipline": "Product Design",
+    "qno": "PD-1",
+    "type": "perspective/view drawing",
+    "summary": "Perspective view of a USB C-type cable",
+    "marks": ""
+   },
+   {
+    "discipline": "Product Design",
+    "qno": "PD-2",
+    "type": "symbol/logo",
+    "summary": "Using shapes, represent the words: family, companionship, failure, insect bite, darkness",
+    "marks": ""
+   },
+   {
+    "discipline": "Product Design",
+    "qno": "PD-3",
+    "type": "product redesign",
+    "summary": "Design a compact art kit for fine arts students",
+    "marks": ""
+   },
+   {
+    "discipline": "Product Design",
+    "qno": "PD-4",
+    "type": "sequential drawing",
+    "summary": "Sequential drawing of the making of a kitchen knife",
+    "marks": ""
+   },
+   {
+    "discipline": "Product Design",
+    "qno": "PD-5",
+    "type": "problem-solution",
+    "summary": "Draw problems you face at a railway station and draw the solution",
+    "marks": ""
+   },
+   {
+    "discipline": "Lifestyle Accessory Design",
+    "qno": "LAD-1",
+    "type": "illustration",
+    "summary": "Pick elements from a given carved painting; make symmetrical and asymmetrical illustrations, with a note explaining each",
+    "marks": ""
+   },
+   {
+    "discipline": "Lifestyle Accessory Design",
+    "qno": "LAD-2",
+    "type": "illustration",
+    "summary": "Government initiative to save natural resources: illustrate and narrate conversations between a human and (a) water, (b) earth, (c) a tree",
+    "marks": ""
+   },
+   {
+    "discipline": "Lifestyle Accessory Design",
+    "qno": "LAD-3",
+    "type": "sequential drawing",
+    "summary": "Making a paper boat in 5 steps",
+    "marks": ""
+   },
+   {
+    "discipline": "Lifestyle Accessory Design",
+    "qno": "LAD-4b",
+    "type": "poster",
+    "summary": "Diagram or graphic: artisans as skilled resources for India's development, OR women artisans as skilled resources for sustainable development of local crafts",
+    "marks": ""
+   },
+   {
+    "discipline": "Universal Design",
+    "qno": "UD-1",
+    "type": "product redesign",
+    "summary": "Choose healthcare, kitchen or kids' toys; design a product inspired by the given forms and patterns",
+    "marks": ""
+   },
+   {
+    "discipline": "Universal Design",
+    "qno": "UD-2A",
+    "type": "symbol/logo",
+    "summary": "Design a symbol for binary gender",
+    "marks": ""
+   },
+   {
+    "discipline": "Universal Design",
+    "qno": "UD-2B",
+    "type": "poster",
+    "summary": "Public awareness poster on binary gender, with a tagline",
+    "marks": ""
+   },
+   {
+    "discipline": "Universal Design",
+    "qno": "UD-3",
+    "type": "sequential drawing",
+    "summary": "Dominant hand broken: draw brushing teeth or buttoning a T-shirt with the other hand, in 5 boxes",
+    "marks": ""
+   },
+   {
+    "discipline": "Universal Design",
+    "qno": "UD-4A",
+    "type": "product redesign",
+    "summary": "Given gas stove image: identify problems for visually impaired users, then redesign and draw a solution",
+    "marks": ""
+   },
+   {
+    "discipline": "Universal Design",
+    "qno": "UD-4B",
+    "type": "storyboard",
+    "summary": "Show one of those problems as sketches in 3 boxes",
+    "marks": ""
+   },
+   {
+    "discipline": "Universal Design",
+    "qno": "UD-5A",
+    "type": "essay/writing",
+    "summary": "Write 3 problems elderly people face with medicine packaging",
+    "marks": ""
+   },
+   {
+    "discipline": "Universal Design",
+    "qno": "UD-5B",
+    "type": "problem-solution",
+    "summary": "Design a solution for one of the stated problems",
+    "marks": ""
+   },
+   {
+    "discipline": "Animation Film Design",
+    "qno": "AFD-1.1",
+    "type": "essay/writing",
+    "summary": "Essay with a title on R.K. Laxman's line 'Of course, Indians have good humour', from the given interview",
+    "marks": ""
+   },
+   {
+    "discipline": "Animation Film Design",
+    "qno": "AFD-2",
+    "type": "essay/writing",
+    "summary": "Story: a 19-year-old girl wakes up as a 60-year-old on the day of her dance audition (6 pm); narrate her day until she sleeps",
+    "marks": ""
+   },
+   {
+    "discipline": "Animation Film Design",
+    "qno": "AFD-2b",
+    "type": "essay/writing",
+    "summary": "Describe her room: what she can see, smell and feel",
+    "marks": ""
+   },
+   {
+    "discipline": "Animation Film Design",
+    "qno": "AFD-3.1",
+    "type": "illustration",
+    "summary": "Given photo of a lock: a small robot lives in it inside an abandoned automobile factory; illustrate him cleaning and redecorating it",
+    "marks": ""
+   },
+   {
+    "discipline": "Animation Film Design",
+    "qno": "AFD-3.2",
+    "type": "layout",
+    "summary": "Given outline of the lock: divide it into the robot's whole house (stairs, doors, windows)",
+    "marks": ""
+   },
+   {
+    "discipline": "Animation Film Design",
+    "qno": "AFD-4.1",
+    "type": "illustration",
+    "summary": "Given room plan (cupboard, bed, door, study table; grandfather, girl, bird): a sparrow flies in, grandfather tells granddaughter to switch off the fan; illustrate all three in the room",
+    "marks": ""
+   },
+   {
+    "discipline": "Animation Film Design",
+    "qno": "AFD-4.2",
+    "type": "perspective/view drawing",
+    "summary": "Redraw the same scene from one character's point of view",
+    "marks": ""
+   },
+   {
+    "discipline": "Animation Film Design (recollection 2)",
+    "qno": "AFD2-1A",
+    "type": "essay/writing",
+    "summary": "Essay beginning 'Of course Indians have a sense of humour...', with a title, based on the given Laxman conversation",
+    "marks": ""
+   },
+   {
+    "discipline": "Animation Film Design (recollection 2)",
+    "qno": "AFD2-2A",
+    "type": "essay/writing",
+    "summary": "Under 300 words: 19-year-old girl in her 60-year-old body on her dance audition day (6:30), until bedtime; must make logical sense",
+    "marks": ""
+   },
+   {
+    "discipline": "Animation Film Design (recollection 2)",
+    "qno": "AFD2-2B",
+    "type": "essay/writing",
+    "summary": "Describe your house late at night, including sounds inside and outside",
+    "marks": ""
+   },
+   {
+    "discipline": "Animation Film Design (recollection 2)",
+    "qno": "AFD2-3A",
+    "type": "illustration",
+    "summary": "Robot living in the lock of a factory shut for months: sketch it cleaning its house",
+    "marks": ""
+   },
+   {
+    "discipline": "Animation Film Design (recollection 2)",
+    "qno": "AFD2-3B",
+    "type": "layout",
+    "summary": "Illustrate the interior of the robot's house inside the given lock outline",
+    "marks": ""
+   },
+   {
+    "discipline": "Animation Film Design (recollection 2)",
+    "qno": "AFD2-4A",
+    "type": "illustration",
+    "summary": "Room layout with grandfather by the bed, granddaughter at the study table, bird flying in: grandfather telling her to switch off the fan",
+    "marks": ""
+   },
+   {
+    "discipline": "Animation Film Design (recollection 2)",
+    "qno": "AFD2-4B",
+    "type": "perspective/view drawing",
+    "summary": "Same scene from one character's point of view",
+    "marks": ""
+   },
+   {
+    "discipline": "Toy & Game Design",
+    "qno": "TGD-1a",
+    "type": "illustration",
+    "summary": "Design and illustrate a paediatrician's waiting area for kids aged 3 to 5",
+    "marks": ""
+   },
+   {
+    "discipline": "Toy & Game Design",
+    "qno": "TGD-1b",
+    "type": "illustration",
+    "summary": "Explain one specific intervention with sketches",
+    "marks": ""
+   },
+   {
+    "discipline": "Toy & Game Design",
+    "qno": "TGD-2a",
+    "type": "sequential drawing",
+    "summary": "Explain the features of a toy you played with, sketching each step",
+    "marks": ""
+   },
+   {
+    "discipline": "Toy & Game Design",
+    "qno": "TGD-2b",
+    "type": "product redesign",
+    "summary": "Modify that toy for today's generation; describe 3 changed features",
+    "marks": ""
+   },
+   {
+    "discipline": "Toy & Game Design",
+    "qno": "TGD-3",
+    "type": "storyboard",
+    "summary": "Panel 5 is given: imagine and draw panels 1 to 4, then write the story in 5 lines",
+    "marks": ""
+   },
+   {
+    "discipline": "Toy & Game Design",
+    "qno": "TGD-4a",
+    "type": "essay/writing",
+    "summary": "NEP policy-maker: chart how a current play product or activity helps children retain attention, understand concepts and apply knowledge (product, reason, benefit, explanation per area)",
+    "marks": ""
+   },
+   {
+    "discipline": "Toy & Game Design",
+    "qno": "TGD-4b",
+    "type": "essay/writing",
+    "summary": "Policy to bring play into schools: the policy, reason, benefit and explanation",
+    "marks": ""
+   },
+   {
+    "discipline": "Textile Design",
+    "qno": "TD-1a",
+    "type": "essay/writing",
+    "summary": "Hired by an international designer to build 2 pieces of furniture for an igloo: write 3 problems its users face",
+    "marks": ""
+   },
+   {
+    "discipline": "Textile Design",
+    "qno": "TD-1b",
+    "type": "product redesign",
+    "summary": "Draw the 2 pieces of furniture; state materials and the reason for each in 2 lines",
+    "marks": ""
+   },
+   {
+    "discipline": "Textile Design",
+    "qno": "TD-2",
+    "type": "illustration",
+    "summary": "Draw creepers growing on supporting trees, then a textile fibre inspired by them; state its function",
+    "marks": ""
+   },
+   {
+    "discipline": "Textile Design",
+    "qno": "TD-3",
+    "type": "essay/writing",
+    "summary": "Under 50 words: your view on the vertically integrated textile manufacturing industry",
+    "marks": ""
+   },
+   {
+    "discipline": "Textile Design",
+    "qno": "TD-4",
+    "type": "essay/writing",
+    "summary": "Your view on convergence of the handloom sector",
+    "marks": ""
+   },
+   {
+    "discipline": "Textile Design",
+    "qno": "TD-5",
+    "type": "essay/writing",
+    "summary": "Advantages and disadvantages of the vertically integrated textile manufacturing industry",
+    "marks": ""
+   },
+   {
+    "discipline": "Interaction Design",
+    "qno": "IxD-1",
+    "type": "sequential drawing",
+    "summary": "4-frame sequence: an election kiosk that encourages people to vote",
+    "marks": ""
+   },
+   {
+    "discipline": "Interaction Design",
+    "qno": "IxD-2",
+    "type": "storyboard",
+    "summary": "4-frame interactive digital baking lesson (cake or bread) for 10 to 12 year olds",
+    "marks": ""
+   },
+   {
+    "discipline": "Interaction Design",
+    "qno": "IxD-3",
+    "type": "product redesign",
+    "summary": "Interactive toy for pets left at home by working owners",
+    "marks": ""
+   },
+   {
+    "discipline": "Interaction Design",
+    "qno": "IxD-4A",
+    "type": "product redesign",
+    "summary": "Design a tabletop robot with a 10x6 cm screen",
+    "marks": ""
+   },
+   {
+    "discipline": "Interaction Design",
+    "qno": "IxD-4B",
+    "type": "symbol/logo",
+    "summary": "Robot screen expressions for 5 scenarios; only 4 are listed: confused, delighted, didn't understand command, network issues",
+    "marks": ""
+   }
+  ],
+  "notes": "Memory-based, discipline-wise list from Silica. The CDAT (objective) section is only described: 37 questions on GK, English comprehension, 3D visualisation, logical ability and visual reasoning. None are reproduced, so the doc supplies no Part A-style items. The only objective-like items are the Animation T/F(/Not Given) comprehension (statements not given) and an open-recall \"name an Indian craft and its community\". Marks conflict: header says CDAT 40 + DDAT 60, notes say CDAT 30 marks/30 min + DDAT 70 marks/2 h; total 2.5 h either way. Animation Film Design appears twice: two candidates' recollections of the same paper, with small differences (6 pm vs 6:30 audition; room description vs house at night). Drawing sections allowed pen or pencil, with no marks for colour. Recurring Part B-relevant themes: sequential drawing of a process (knife, paper boat, one-handed brushing or buttoning, election kiosk), problem-solution in Indian settings (railway station, gas stove for the visually impaired, medicine packaging for the elderly), representing abstract words with shapes, symbol plus poster with tagline, storyboard from a given end panel, and point-of-view redrawing. Typos are from the source (\"binary gender\", \"vertically manufacturing\" for vertically integrated). IxD-4B says 5 scenarios but lists 4. No answer key."
+ },
+ {
+  "paper": "NID M.Des 2021 Mains (Part B, discipline-specific) \u2014 Silica reconstruction",
+  "year": 2021,
+  "format": "Coaching reconstruction (Silica, \"Original Paper (Part B)\"), typed text, not a scan of the actual booklet. 7 pages: cover, 5 pages of questions grouped under 11 discipline headings (Transportation & Automobile, Apparel, Film & Communication, Animation, Product, Graphic, Interaction, Furniture & Interior, Textile, Information, Strategic Design Management), and an ad page. No marks, durations, or question counts per paper stated. Almost entirely subjective; the only objective items are five data-interpretation sub-questions inside Strategic Design Management Q4, described but not reproduced.",
+  "isMDes": true,
+  "hasAnswerKey": false,
+  "readable": "good \u2014 all 7 pages read (text layer complete and matches rendered images; light Silica watermark doesn't obscure text). Page 1 cover, page 7 advert. Referenced figures (tweezer drawing, SUV side view, shirt flat sketch, headphone, sofa/chair images, textile print, jar-and-mouse figures, pie charts) are not included.",
+  "objective": [
+   {
+    "qno": "SDM-4(a)(i-v)",
+    "kind": "NAT",
+    "category": "numerical",
+    "summary": "Five objective questions on pie charts of university students by stream (journalism, design, IT, banking etc.) and boys/girls per stream: count in a stream, boys or girls in a stream, boys:girls ratios. Individual items and data not reproduced.",
+    "visual": true,
+    "answer": "",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   }
+  ],
+  "subjective": [
+   {
+    "discipline": "Transportation & Automobile Design",
+    "qno": "T1",
+    "type": "illustration",
+    "summary": "Draw a vehicle (any type) over a given drawing of a tweezer with rounded front edges; write an explanation",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Transportation & Automobile Design",
+    "qno": "T2",
+    "type": "symbol/logo",
+    "summary": "Body graphics and logo for a new Mumbai\u2013Ahmedabad high-speed train, relevant to culture/demographics; justify",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Transportation & Automobile Design",
+    "qno": "T3",
+    "type": "perspective/view drawing",
+    "summary": "Given SUV side view: identify make and model; draw 3/4 front and rear views",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Transportation & Automobile Design",
+    "qno": "T4",
+    "type": "problem-solution",
+    "summary": "Tree along a highway: write a narrative of the tree's emotion; as transport designer address its problem and explain concept",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Transportation & Automobile Design",
+    "qno": "T5",
+    "type": "problem-solution",
+    "summary": "Overcrowded bus: identify key problem (~200 words, bullet justification), solution (~100 words)",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Apparel Design",
+    "qno": "A1",
+    "type": "product redesign",
+    "summary": "Design a space-travel suit for 2060 considering space, durability, gravity; describe it",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Apparel Design",
+    "qno": "A2",
+    "type": "product redesign",
+    "summary": "Given shirt flat sketch: break into parts; design something new from those parts",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Apparel Design",
+    "qno": "A3",
+    "type": "essay/writing",
+    "summary": "Traditional Indian sustainability practices; issues they create; solutions",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Apparel Design",
+    "qno": "A4",
+    "type": "sequential drawing",
+    "summary": "Old lady stitching a button in 3 steps; identify her problem and a solution",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Film & Communication",
+    "qno": "F1",
+    "type": "essay/writing",
+    "summary": "Person late for exam centre stuck in a traffic jam: write about the situation",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Film & Communication",
+    "qno": "F2",
+    "type": "illustration",
+    "summary": "Show a person stuck in lockdown in a place of fear and insecurity due to an incident",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Animation Design",
+    "qno": "AN1",
+    "type": "essay/writing",
+    "summary": "Essay on gender equality",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Animation Design",
+    "qno": "AN2",
+    "type": "symbol/logo",
+    "summary": "Logo for a movie based on the theme, with short note",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Animation Design",
+    "qno": "AN3",
+    "type": "poster",
+    "summary": "Poster for the same movie using the logo",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Animation Design",
+    "qno": "AN4",
+    "type": "illustration",
+    "summary": "Two composite creatures from any 2 animals, at rest and in action",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Animation Design",
+    "qno": "AN5",
+    "type": "essay/writing",
+    "summary": "Story based on a lighthouse with no extra characters",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Animation Design",
+    "qno": "AN6",
+    "type": "illustration",
+    "summary": "Draw interiors of a house in a box",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Animation Design",
+    "qno": "AN7",
+    "type": "essay/writing",
+    "summary": "Write a story for an animated movie/short film",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Animation Design",
+    "qno": "AN8",
+    "type": "storyboard",
+    "summary": "Story from given elements: doll-like 1\u20132-year-old's animated face, aeroplane, spider web, hands with bacteria",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Product Design",
+    "qno": "P1",
+    "type": "product redesign",
+    "summary": "Storage unit to carry 20 vaccines door to door in villages",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Product Design",
+    "qno": "P2",
+    "type": "illustration",
+    "summary": "Draw own hand holding a phone while taking a selfie",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Product Design",
+    "qno": "P3",
+    "type": "product redesign",
+    "summary": "AI-assisted device for old people",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Product Design",
+    "qno": "P4",
+    "type": "poster",
+    "summary": "Poster on COVID vaccination",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Graphic Design",
+    "qno": "G1",
+    "type": "sequential drawing",
+    "summary": "Illustrate steps of draping a saree or tying a tie",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Graphic Design",
+    "qno": "G2",
+    "type": "symbol/logo",
+    "summary": "Combine symbols for fire extinguisher, no photography, slippery ahead into one object; state its purpose and name it",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Interaction Design",
+    "qno": "I1",
+    "type": "sequential drawing",
+    "summary": "Given headphone image: illustrate actions for volume control and changing playlist",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Interaction Design",
+    "qno": "I2",
+    "type": "poster",
+    "summary": "Physical fitness awareness poster for India with message for social media/SMS/billboards",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Interaction Design",
+    "qno": "I3",
+    "type": "product redesign",
+    "summary": "Table lamp for millennials",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Furniture & Interior Design",
+    "qno": "FI1",
+    "type": "illustration",
+    "summary": "Five given sofa/chair images: add stick figures showing loneliness, excitement, cheerfulness",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Furniture & Interior Design",
+    "qno": "FI2",
+    "type": "illustration",
+    "summary": "Illustrate alternative uses of shoe, briefcase, letterbox, old shirt, old soda can",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Furniture & Interior Design",
+    "qno": "FI3",
+    "type": "layout",
+    "summary": "Layout for a doctor's consultation room",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Furniture & Interior Design",
+    "qno": "FI4",
+    "type": "layout",
+    "summary": "Arrange a 15'x15' hospital room with given furniture",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Furniture & Interior Design",
+    "qno": "FI5",
+    "type": "sequential drawing",
+    "summary": "Draw and explain in 10 steps a tyre tied to a tree as a swing",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Textile Design",
+    "qno": "TX1",
+    "type": "essay/writing",
+    "summary": "Start a company: name, product range, org structure, visualise and explain 5 USPs",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Textile Design",
+    "qno": "TX2",
+    "type": "illustration",
+    "summary": "Draw 5 unconventional uses of a towel, labelled",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Textile Design",
+    "qno": "TX3",
+    "type": "essay/writing",
+    "summary": "Given textile print: explain composition and relevant use (80\u2013100 words)",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Textile Design",
+    "qno": "TX4",
+    "type": "illustration",
+    "summary": "Textile print from carrot, comb, wheel for curtains: child's room, outdoor restaurant, hospital",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Textile Design",
+    "qno": "TX5",
+    "type": "essay/writing",
+    "summary": "100-word narration on sustainability using RIVER, TRANSMITTER, MIDDLEMAN",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Textile Design",
+    "qno": "TX6",
+    "type": "essay/writing",
+    "summary": "View on techno textile, khadi, or social impact of fashion, with 5 keywords",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Information Design",
+    "qno": "ID1",
+    "type": "layout",
+    "summary": "Infographic and icons on a hierarchy level",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Information Design",
+    "qno": "ID2",
+    "type": "layout",
+    "summary": "10 social media cards for flood-affected people with guidelines and safety measures",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Information Design",
+    "qno": "ID3",
+    "type": "layout",
+    "summary": "Social media card for one message in English and a regional language",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Strategic Design Management",
+    "qno": "SDM1",
+    "type": "essay/writing",
+    "summary": "Differentiate Red Ocean and Blue Ocean strategy with examples",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Strategic Design Management",
+    "qno": "SDM2",
+    "type": "essay/writing",
+    "summary": "Two figures, mouse on open grain jar before/after eating: interpret in business terms, give tagline, examples",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Strategic Design Management",
+    "qno": "SDM3",
+    "type": "poster",
+    "summary": "Poster for school kids discouraging open defecation and promoting enclosed toilets",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Strategic Design Management",
+    "qno": "SDM4(b)",
+    "type": "essay/writing",
+    "summary": "Interpret pie charts of students by stream/gender, draw conclusions, present pictorially",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Strategic Design Management",
+    "qno": "SDM5",
+    "type": "symbol/logo",
+    "summary": "Signs for situations such as escalator for elderly, traffic rush hour",
+    "marks": "not stated"
+   }
+  ],
+  "notes": "Memory-based coaching recall, not an official booklet: wording is reported speech (\"An image of a headphone was given\", \"There were 2 figures\"), so phrasing is approximate and given images are missing. This is the NID M.Des Mains discipline-specific paper, not DAT Prelims, so it has almost no Part A\u2013style content. The only objective block is SDM Q4(a): five pie-chart data-interpretation questions (counts, gender split, ratios). No existing generator covers it; logic-and-counting is the nearest topic. Themes that recur and suit CEED Part B: Indian everyday settings (overcrowded bus, village vaccine delivery, saree draping, high-speed train, flood relief, open defecation); COVID/lockdown topics, typical of 2021; sequential step drawings (button stitching, saree or tie, tyre swing); alternative or unconventional uses (shoe, briefcase, towel); combining symbols into one; emotion shown with stick figures; posters with a message; and redesigning a product for a user group (elderly, millennials). Silica watermark on every content page; page 7 is an advert."
+ },
+ {
+  "paper": "NID DAT Mains/Part B (discipline-wise subjective), M.Des, Silica reconstruction",
+  "year": 2022,
+  "format": "Coaching reconstruction by Silica titled \"NID M.Des 2022 Original Paper (Part B)\". 7 pages: cover, 5 text pages, back-page advert. Typed text list of discipline-specific subjective questions across 12 disciplines (Transportation & Automobile, Apparel, Film & Communication, Retail Experience, Animation, Photography, Product, Lifestyle Accessory, Graphic, Universal, Interaction, Furniture & Interior). No objective section, no marks, no duration, no answer key. Referenced images/figures are described in words, not reproduced.",
+  "isMDes": true,
+  "hasAnswerKey": false,
+  "readable": "good: all 7 pages have a clean text layer and render clearly. p1 cover, p7 Silica advert only. No unreadable pages.",
+  "objective": [],
+  "subjective": [
+   {
+    "discipline": "Transportation & Automobile Design",
+    "qno": "1.1",
+    "type": "illustration",
+    "summary": "Take the given frustrated facial expression and sketch it into the front view of a car.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Transportation & Automobile Design",
+    "qno": "1.2",
+    "type": "perspective/view drawing",
+    "summary": "Given Ambassador car side view; redraw in front 3/4 and rear 3/4.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Transportation & Automobile Design",
+    "qno": "1.3",
+    "type": "essay/writing or storyboard",
+    "summary": "Essay or storyboard of a transportation device that can be worn as a backpack.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Transportation & Automobile Design",
+    "qno": "1.4",
+    "type": "poster",
+    "summary": "Poster by the Ministry of Transportation promoting a vehicle.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Transportation & Automobile Design",
+    "qno": "1.5",
+    "type": "essay/writing",
+    "summary": "List precautions when a child travels on a 2-wheeler.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Apparel Design",
+    "qno": "2.1",
+    "type": "product redesign",
+    "summary": "Design a space-travel passenger costume for comfort, safety, weightlessness; mention key elements.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Apparel Design",
+    "qno": "2.2",
+    "type": "essay/writing",
+    "summary": "Two ways of repurposing utility products in Indian households; how sustainable fashion changed the world.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Apparel Design",
+    "qno": "2.3",
+    "type": "perspective/view drawing",
+    "summary": "From front and back views of a shirt, draw all sides in proportion, then create something with the same sides.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Apparel Design",
+    "qno": "2.4",
+    "type": "sequential drawing",
+    "summary": "Three-box sequence of an elderly woman stitching a button; draw two issues she faced with solutions.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Film & Communication",
+    "qno": "3.1",
+    "type": "essay/writing",
+    "summary": "Views on lockdown-era shift of film releases to OTT, written as a conversation (half page).",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Film & Communication",
+    "qno": "3.2",
+    "type": "essay/writing",
+    "summary": "Conversation between two people on 'OTT being the future of cinema'.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Film & Communication",
+    "qno": "3.3",
+    "type": "essay/writing",
+    "summary": "Two people in a car in heavy rain; write the 7-8 line conversation ending with 'Wait let me explain, I didn't mean it that way.'",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Film & Communication",
+    "qno": "3.4",
+    "type": "storyboard",
+    "summary": "From 15 given film shots, choose 10 and order them into a meaningful story.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Film & Communication",
+    "qno": "3.5",
+    "type": "illustration",
+    "summary": "Write about and draw your emotionally valued favourite room/corner at home (1 page).",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Design for Retail Experience",
+    "qno": "4.1",
+    "type": "illustration",
+    "summary": "Draw and describe (25 words each) 5 elements of visual merchandising.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Design for Retail Experience",
+    "qno": "4.2",
+    "type": "symbol/logo",
+    "summary": "a) Draw a milk vending machine with 25-word description; b) logo for a milk vendor (hard work, dedication).",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Design for Retail Experience",
+    "qno": "4.3",
+    "type": "poster",
+    "summary": "a) Poster for Covid-19 warriors (salute, hard work, pride); b) badge for Covid-19 warriors.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Design for Retail Experience",
+    "qno": "4.4",
+    "type": "illustration",
+    "summary": "Apple and orange conversing in a supermarket with a customer nearby; draw a funny conversation.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Animation Design",
+    "qno": "5.1",
+    "type": "poster",
+    "summary": "Poster and write-up on climate change based on a given Greta Thunberg speech.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Animation Design",
+    "qno": "5.2",
+    "type": "storyboard",
+    "summary": "Given two creatures (winged elephant; horse front with mechanical panther back), write a story and sketch a scene.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Animation Design",
+    "qno": "5.3",
+    "type": "storyboard",
+    "summary": "Comic strip of two people fighting over a box from which a monster emerges; turn it into a comic-book cover.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Photography",
+    "qno": "6.1",
+    "type": "essay/writing",
+    "summary": "Two given photos (rain-soaked railway station puddle jump; man posing with bricks): write hashtags, compare, caption both.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Photography",
+    "qno": "6.2",
+    "type": "layout",
+    "summary": "Image of many people talking: write five keywords, make a composition from the image, explain concept.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Product Design",
+    "qno": "7.1",
+    "type": "sequential drawing",
+    "summary": "Process of sharpening a pencil in 5 frames (5x10 cm).",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Product Design",
+    "qno": "7.2",
+    "type": "product redesign",
+    "summary": "Design a communication device for a 75-year-old man; show working and salient features.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Product Design",
+    "qno": "7.3",
+    "type": "poster",
+    "summary": "Poster promoting the device from 7.2.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Product Design",
+    "qno": "7.4",
+    "type": "perspective/view drawing",
+    "summary": "Draw a pencil in isometric view in transformed forms: bend, scale, twist, press.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Product Design",
+    "qno": "7.5",
+    "type": "illustration",
+    "summary": "Draw two things an old broom would tell a new broom.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Product Design",
+    "qno": "7.6",
+    "type": "illustration",
+    "summary": "Study of three products/devices/accessories that improved quality of life, with write-up (3 boxes ~7 cm).",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Product Design",
+    "qno": "7.7",
+    "type": "illustration",
+    "summary": "As a product designer in 2035, draw and write about a day in your life.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Lifestyle Accessory Design",
+    "qno": "8.1",
+    "type": "illustration",
+    "summary": "Draw and write responses to any two: what the rabbit said to the turtle, farmer to crops, little girl about her dream.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Lifestyle Accessory Design",
+    "qno": "8.2",
+    "type": "product redesign",
+    "summary": "Pick an Indian state's craft and artisan; recreate the craft fused with modern design or show a final product made with it.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Lifestyle Accessory Design",
+    "qno": "8.3",
+    "type": "illustration",
+    "summary": "From given fish and cartoon human figure, compose one as main character of an action movie for 14-15 year olds.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Lifestyle Accessory Design",
+    "qno": "8.4",
+    "type": "illustration",
+    "summary": "Deconstruct a given sea-shell artefact into parts and create two images expressing aggression and care.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Graphic Design",
+    "qno": "9.1",
+    "type": "essay/writing",
+    "summary": "Given logos of scooter, fire extinguisher, petrol pump, exhaust fan: list the type of design used in each.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Graphic Design",
+    "qno": "9.2",
+    "type": "essay/writing",
+    "summary": "Describe a scenario using tyre ('tier'), telephone, lock, kite and ant.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Graphic Design",
+    "qno": "9.3",
+    "type": "layout",
+    "summary": "Reassemble jumbled logo pieces in the right orientation.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Graphic Design",
+    "qno": "9.4",
+    "type": "sequential drawing",
+    "summary": "Process of cutting a pomegranate in eight frames.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Graphic Design",
+    "qno": "9.5",
+    "type": "sequential drawing",
+    "summary": "Five frames showing how to get vaccinated and obtain the first online Covid-19 certificate.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Universal Design",
+    "qno": "10.1",
+    "type": "problem-solution",
+    "summary": "Airport problems faced by senior citizens; identify critical ones and depict solutions.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Universal Design",
+    "qno": "10.2",
+    "type": "essay/writing",
+    "summary": "Conversation between a wheelchair and crutches at a railway station (<200 words).",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Universal Design",
+    "qno": "10.3",
+    "type": "layout",
+    "summary": "Design a book cover: front, back and spine.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Universal Design",
+    "qno": "10.4",
+    "type": "product redesign",
+    "summary": "Design an easy-to-use TV remote for senior citizens.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Interaction Design",
+    "qno": "11.1",
+    "type": "problem-solution",
+    "summary": "Five design criteria for products for 75-year-olds; design a novel interactive product meeting all five.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Interaction Design",
+    "qno": "11.2",
+    "type": "storyboard",
+    "summary": "Living in a smart home: pick a product, define 5 functions beyond its actual use with salient features; draw five frames using it.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Interaction Design",
+    "qno": "11.3",
+    "type": "layout",
+    "summary": "Tablet calendar app (weather, events, festivals, views): draw monthly view with all components and weekly view with rain tracking.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Interaction Design",
+    "qno": "11.4",
+    "type": "illustration",
+    "summary": "Sketch five hand gestures a smartwatch can track, five ways it controls a smartphone, and a scenario of one gesture in use.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Furniture and Interior Design",
+    "qno": "12.1",
+    "type": "product redesign",
+    "summary": "Design a chair using any three of four given shapes.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Furniture and Interior Design",
+    "qno": "12.2",
+    "type": "perspective/view drawing",
+    "summary": "Draw furniture and accessories inside given empty projected room boxes for a 75-year-old grandmother.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Furniture and Interior Design",
+    "qno": "12.3",
+    "type": "product redesign",
+    "summary": "Five objects cut in half vertically: create a fresh design from a half shape and describe it.",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Furniture and Interior Design",
+    "qno": "12.4",
+    "type": "matching",
+    "summary": "Match five seating positions to five chairs marked with pressure points (closed-answer matching, no key given).",
+    "marks": "not stated"
+   },
+   {
+    "discipline": "Furniture and Interior Design",
+    "qno": "12.5",
+    "type": "product redesign",
+    "summary": "Nine chairs with seat and backrest given; complete each inspired by an animal (monkey, elephant, snake, lion, bat).",
+    "marks": "not stated"
+   }
+  ],
+  "notes": "The document has no objective questions: it covers only the discipline-specific Part B / Mains studio-test questions. The only closed-answer item is 12.4, a matching task (seating positions to pressure-point chairs). It is recorded as subjective because it sits in the drawing section; the nearest app topic is observation, and no app generator produces it. Authenticity: this is a memory-based coaching reconstruction, not an official booklet. The source figures are not included, only described (\"will be given\", \"were given\"). There are typos: \"cchoose\", \"tier\" (probably tyre), \"fromn\", \"discrete\" (deconstruct). There are no marks, durations or candidate instructions. Recurring themes: elderly or senior users (75-year-old man and grandmother, senior-citizen airport and remote), Covid-19 (warriors poster, vaccination flow), OTT after lockdown, sequential process frames (pencil sharpening, pomegranate, button stitching), dialogues between objects or animals (brooms, apple and orange, wheelchair and crutches, rabbit and turtle), and Indian craft fusion. Useful for the app's Part B as themes in Indian everyday settings. The Greta Thunberg prompt names a real person, so check it against banned.txt before adapting it."
+ },
+ {
+  "paper": "NID DAT Prelims 2024 M.Des Information Design (discipline-specific paper)",
+  "year": 2024,
+  "format": "Careers360 memory-based recollection, 1 page, 6 subjective questions paraphrased (\"They gave...\"). No marks, duration, figures or objective section stated.",
+  "isMDes": true,
+  "hasAnswerKey": false,
+  "readable": "good (1 page, typed text with full text layer; Careers360 watermark does not obscure text)",
+  "objective": [],
+  "subjective": [
+   {
+    "discipline": "Information Design",
+    "qno": "1",
+    "type": "sequential drawing / storyboard",
+    "summary": "Given 8 steps of election-day polling, draw 5 frames of visuals explaining the voting process.",
+    "marks": ""
+   },
+   {
+    "discipline": "Information Design",
+    "qno": "2",
+    "type": "illustration / labelled cross-section",
+    "summary": "Pick 2 fruits from pineapple, coconut, custard apple and one more; draw each whole and in cross-section, labelling the parts.",
+    "marks": ""
+   },
+   {
+    "discipline": "Information Design",
+    "qno": "3",
+    "type": "symbol/icon set",
+    "summary": "Circle one of 4 given icon styles, then draw a list of objects (bicycle, DSLR camera, trash can, a few more) as icons in that style.",
+    "marks": ""
+   },
+   {
+    "discipline": "Information Design",
+    "qno": "4",
+    "type": "diagram captioning + essay/writing",
+    "summary": "Caption every region and intersection of a given 3-circle Venn diagram so the relationships hold, then write a story showcasing the items and their relationships.",
+    "marks": ""
+   },
+   {
+    "discipline": "Information Design",
+    "qno": "5",
+    "type": "storyboard + problem-solution (app design)",
+    "summary": "Identify two issues food delivery apps fail to address, storyboard them, then design a new app that addresses them.",
+    "marks": ""
+   },
+   {
+    "discipline": "Information Design",
+    "qno": "6",
+    "type": "illustration / de-abstraction of diagram",
+    "summary": "Redraw a given simple circuit diagram (scientific symbols) without abstraction so laypeople can understand it.",
+    "marks": ""
+   }
+  ],
+  "notes": "Memory-based list from Careers360, not an official booklet; wording is paraphrased and the referenced figures (8 polling steps, 4 icon styles, Venn diagram, circuit diagram) are not reproduced. No objective questions recorded. Themes typical of Information Design: sequencing a process into frames, labelled cross-sections, consistent icon styling, relationship/set diagrams, storyboarding a service problem, translating technical notation for lay audiences. Q4's Venn captioning has a logic flavour but is open-ended. Indian context in Q1 (election-day voting) and Q2 (custard apple, coconut)."
+ },
+ {
+  "paper": "NID DAT 2022 Prelims (memory-based, Careers360)",
+  "year": 2022,
+  "format": "Memory-based list of question topics (Careers360-style), 1 page. Sections: General Knowledge (4), Logical Reasoning (3), Arithmetic (3), Part B (2 drawing/design tasks). No question counts, marks, duration, options or figures given; several items are only topic labels (\"Folding/unfolding questions\", \"Gear mechanism\", \"Mirror image question\").",
+  "isMDes": false,
+  "hasAnswerKey": false,
+  "readable": "good \u2014 single page with a text layer; rendered PNG matches the text exactly.",
+  "objective": [
+   {
+    "qno": "GK1",
+    "kind": "short-answer",
+    "category": "GK-current-affairs",
+    "summary": "Full form of UPI",
+    "visual": false,
+    "answer": "",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "GK2",
+    "kind": "short-answer",
+    "category": "GK-general",
+    "summary": "Hour difference between Indian Standard Time and Greenwich Mean Time",
+    "visual": false,
+    "answer": "",
+    "ourTopic": "everyday-science",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "GK3",
+    "kind": "short-answer",
+    "category": "GK-general",
+    "summary": "Penguins are native to which hemisphere",
+    "visual": false,
+    "answer": "",
+    "ourTopic": "everyday-science",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "GK4",
+    "kind": "short-answer",
+    "category": "GK-art-design-history",
+    "summary": "Director of the biographical film Manto",
+    "visual": false,
+    "answer": "",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "LR1",
+    "kind": "unclear",
+    "category": "visual-reasoning",
+    "summary": "Paper folding/unfolding questions (topic label only, no figure given)",
+    "visual": true,
+    "answer": "",
+    "ourTopic": "folding-and-patterns",
+    "ourGenerator": "fold-punch-unfold"
+   },
+   {
+    "qno": "LR2",
+    "kind": "short-answer",
+    "category": "logical-reasoning",
+    "summary": "Coding-decoding: if MOP = COP and a second pair (blanks in source), then COS = ?",
+    "visual": false,
+    "answer": "",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "letters"
+   },
+   {
+    "qno": "LR3",
+    "kind": "unclear",
+    "category": "mechanisms",
+    "summary": "Gear mechanism question (topic label only)",
+    "visual": true,
+    "answer": "",
+    "ourTopic": "mechanisms",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "AR1",
+    "kind": "unclear",
+    "category": "logical-reasoning",
+    "summary": "Seating arrangement puzzle (topic label only)",
+    "visual": false,
+    "answer": "",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "AR2",
+    "kind": "unclear",
+    "category": "visual-reasoning",
+    "summary": "Chess board alternate-squares question (likely counting squares/colours; details not given)",
+    "visual": true,
+    "answer": "",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "AR3",
+    "kind": "unclear",
+    "category": "visual-reasoning",
+    "summary": "Mirror image question (topic label only)",
+    "visual": true,
+    "answer": "",
+    "ourTopic": "3d-visualisation",
+    "ourGenerator": "mirror-water-image"
+   }
+  ],
+  "subjective": [
+   {
+    "discipline": "common",
+    "qno": "B1",
+    "type": "perspective/view drawing",
+    "summary": "Parts of a bicycle are given; draw a complete bicycle with correct proportions using those parts",
+    "marks": ""
+   },
+   {
+    "discipline": "common",
+    "qno": "B2",
+    "type": "product redesign",
+    "summary": "Modify a given tap for three users: a six-year-old child, an artist, a visually impaired person",
+    "marks": ""
+   }
+  ],
+  "notes": "Level not stated anywhere; content (basic GK, bicycle proportion drawing, tap redesign for users) reads like NID B.Des DAT Prelims, not M.Des \u2014 no discipline-specific M.Des sections. Treat isMDes=false as a judgment, not stated fact. Memory-based and sparse: most items are topic labels without options, figures or answers, so they are only useful as topic-frequency signal (folding, coding-decoding, gears, seating, chessboard counting, mirror image; GK on India/current affairs and film). \"Arithmetic\" heading in source oddly holds reasoning items. Coding-decoding item has blanks in the source itself. No answers given. Mirror image mapped to 3d-visualisation topic by generator family (flat mirror-water-image); could equally sit under observation."
+ },
+ {
+  "paper": "NID DAT Prelims, Series E (Careers360 memory-based question list with answers)",
+  "year": 2024,
+  "format": "Memory-based list by Careers360 (watermarked), 2 pages, not an official booklet. Six questions recalled from candidates, written as loose paraphrases. Two are rebuilt by the publisher (\"Based on the description provided, the following could be the question\"). The numbering is inconsistent: four unnumbered \"Q.\" items, then 11 and 12, which suggests an excerpt from a longer list. No parts, marks, duration or question count are given. Programme (B.Des or M.Des) is not stated.",
+  "isMDes": false,
+  "hasAnswerKey": true,
+  "readable": "good. Both pages are clean digital text with a full text layer, rendered and read in full. Careers360 watermark does not obscure text.",
+  "objective": [
+   {
+    "qno": "1 (unnumbered)",
+    "kind": "short-answer",
+    "category": "GK-current-affairs",
+    "summary": "How many sustainability goals (UN SDGs) were created this year",
+    "visual": false,
+    "answer": "17 SDGs in total; no new goals created as of 2023 (publisher's answer)",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "2 (unnumbered)",
+    "kind": "MCQ",
+    "category": "GK-current-affairs",
+    "summary": "Which country hosts the G20 summit in 2024 (Japan / Indonesia / Brazil)",
+    "visual": false,
+    "answer": "Brazil (publisher's answer)",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "3 (unnumbered)",
+    "kind": "MCQ",
+    "category": "numerical",
+    "summary": "10th term of geometric series 5, -10, 20, -40, 80... (options 2560, -2560, 1280, -1280); the publisher reconstructed the wording",
+    "visual": false,
+    "answer": "-2560 (publisher-worked solution)",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "4 (unnumbered)",
+    "kind": "MCQ",
+    "category": "logical-reasoning",
+    "summary": "Statement-conclusion: companies hold yoga classes + increased health awareness; pick the logical conclusion (wording and options rebuilt by the publisher)",
+    "visual": false,
+    "answer": "D) Companies offering yoga classes are likely responding to the increased awareness of mental and physical health (publisher's answer)",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "11",
+    "kind": "MCQ",
+    "category": "GK-art-design-history",
+    "summary": "Which is a weaving technique (warp and weft / Danish bond / inlay work / one more)",
+    "visual": false,
+    "answer": "Warp and weft (publisher's answer)",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "12",
+    "kind": "MCQ",
+    "category": "everyday-science",
+    "summary": "Number of layers in a Tetra Pak carton (4 / 6 / 7 / 5)",
+    "visual": false,
+    "answer": "6 (publisher's answer)",
+    "ourTopic": "everyday-science",
+    "ourGenerator": "none"
+   }
+  ],
+  "subjective": [],
+  "notes": "The year is inferred, not stated: \"no new goals created as of 2023\" and the G20 2024 question point to the DAT 2024 Prelims (exam held Dec 2023). Nothing marks it as M.Des, so isMDes is false, though it could be either programme. All answers come from Careers360, not an official key. Q3 and Q4 are the publisher's guesses at the full question; the candidate recalled only the gist. Q11's options are recalled partly (\"I think inlay work and one more\"). No drawing or subjective tasks are recorded. No questions are visual. Themes: current-affairs GK (SDGs, G20), basic numeracy, statement-conclusion logic, craft/textile knowledge, packaging-material trivia. Low value as source material: there are few items, the wording is paraphrased, and none fits an existing generator."
+ },
+ {
+  "paper": "NID M.Des 2024 Prelims (DAT) \u2014 Interaction Design discipline-specific paper (Careers360 memory-based recall)",
+  "year": 2024,
+  "format": "Memory-based recall list from Careers360, 1 page, typed (not an official booklet). Only the 5 subjective discipline questions are listed. No marks, duration or instructions are given, and there is no objective section.",
+  "isMDes": true,
+  "hasAnswerKey": false,
+  "readable": "good. 1 page with a text layer and a Careers360 watermark. Fully readable.",
+  "objective": [],
+  "subjective": [
+   {
+    "qno": "1",
+    "discipline": "Interaction Design",
+    "type": "storyboard",
+    "summary": "Government of India digital billboard on throwing waste in designated bins / not littering: design 3 display frames that tell a short narrative carrying the message.",
+    "marks": ""
+   },
+   {
+    "qno": "2",
+    "discipline": "Interaction Design",
+    "type": "product redesign",
+    "summary": "From a given list of phone features (speakers, illumination source, LCD screen, etc.), pick 4 and propose new features built on them to make the phone useful for elderly users.",
+    "marks": ""
+   },
+   {
+    "qno": "3",
+    "discipline": "Interaction Design",
+    "type": "symbol/logo",
+    "summary": "Design 4 emojis that let elderly people living alone tell their children and relatives about their state of health.",
+    "marks": ""
+   },
+   {
+    "qno": "4",
+    "discipline": "Interaction Design",
+    "type": "problem-solution",
+    "summary": "Village gatherings under trees: pick one activity (meeting up for fun / meditation / exchange of ideas) and design a digital experience around it; sketch the ideas and add a short write-up.",
+    "marks": ""
+   },
+   {
+    "qno": "5",
+    "discipline": "Interaction Design",
+    "type": "layout",
+    "summary": "Design a fresh, delightful phonebook app for 2 of 3 user groups (family / friends / domestic help); sketch the screens in the mockup frames provided.",
+    "marks": ""
+   }
+  ],
+  "notes": "Single-page Careers360 memory recall covering only the 2024 NID M.Des Prelims Interaction Design discipline section. No common objective/GK part appears here, so nothing maps to Part A topics or generators. Q2 is paraphrased by the recaller (\"They gave a list...\"), so the full feature list is missing. Recurring themes: elderly users (Q2, Q3), Indian public and rural settings (Q1 civic billboard, Q4 village tree gatherings), and phone/app UI reimagined for specific user groups (Q5). This fits CEED Part B-style UI and storyboard prompts set in Indian everyday contexts. Authenticity: plausible but unverified recall; the wording is informal and has a typo (\"digitaal\")."
+ },
+ {
+  "paper": "NID DAT Prelims M.Des 2018 (Booklet Code 30, Series A), Silica-solved compilation",
+  "year": 2018,
+  "format": "The official NID M.Des 2018 Prelims question booklet (code 30, series A), typeset. Silica wrapped it with two cover pages (p1, p19). It runs 3 hours for 100 marks with no negative marking. Part I has 59 objective MCQs with four options each, marked on OMR: Q1-18 at 0.5, Q19-35 at 1.0, Q36-51 at 1.5, Q52-55 at 2.0 and Q56-59 at 3.0 marks. Part II has 3 subjective questions: Q60 (8 marks), Q61 (10) and Q62 (12). Page 18 is a scan of the official NID answer key for Part I, with the NID stamp and partial-credit marks. Pages 20-24 hold Part II, answered with sample drawings and handwritten guidelines and tips by Silica ('Solved by NID Alumni').",
+  "isMDes": true,
+  "hasAnswerKey": true,
+  "readable": "good. All 24 pages were rendered and read. Pages 2-8, 10-13 and 15-16 have a text layer. Pages 1, 9, 14 and 17-24 are image-only but clear. Exception: in Q56 (p16) the four object images are low-resolution and dithered, so they are only roughly legible (arch/dome-like forms). The answer key on p18 is a clear scan.",
+  "objective": [
+   {
+    "qno": "1",
+    "kind": "MCQ",
+    "category": "GK-art-design-history",
+    "summary": "Which dance style always takes its story from the Mahabharata/Ramayana",
+    "visual": false,
+    "answer": "A or D (key accepts both, 0.5 each)",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "2",
+    "kind": "MCQ",
+    "category": "GK-art-design-history",
+    "summary": "Which is not a UNESCO World Heritage site (Somnath, Champaner, Konark, CST)",
+    "visual": false,
+    "answer": "A",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "3",
+    "kind": "MCQ",
+    "category": "GK-art-design-history",
+    "summary": "Artist who painted Guernica",
+    "visual": false,
+    "answer": "D",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "4",
+    "kind": "MCQ",
+    "category": "GK-general",
+    "summary": "Languages Jesus was known to speak",
+    "visual": false,
+    "answer": "B",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "5",
+    "kind": "MCQ",
+    "category": "GK-current-affairs",
+    "summary": "Country where Majuli, the largest river island, is located",
+    "visual": false,
+    "answer": "A",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "6",
+    "kind": "MCQ",
+    "category": "GK-current-affairs",
+    "summary": "Country running the first hydrogen fuel-cell hybrid tram",
+    "visual": false,
+    "answer": "C",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "7",
+    "kind": "MCQ",
+    "category": "GK-current-affairs",
+    "summary": "What the Supreme Court declared a fundamental right on 24 Aug 2017",
+    "visual": false,
+    "answer": "C",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "8",
+    "kind": "MCQ",
+    "category": "GK-art-design-history",
+    "summary": "Country that initiated the Good Design Mark",
+    "visual": false,
+    "answer": "B",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "9",
+    "kind": "MCQ",
+    "category": "everyday-science",
+    "summary": "Order substances (blood, lemon juice, vinegar, soap) by increasing acidity",
+    "visual": false,
+    "answer": "D",
+    "ourTopic": "everyday-science",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "10",
+    "kind": "MCQ",
+    "category": "GK-general",
+    "summary": "Who founded Amazon.com",
+    "visual": false,
+    "answer": "C",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "11",
+    "kind": "MCQ",
+    "category": "colour",
+    "summary": "Who introduced the colour wheel in 1666",
+    "visual": false,
+    "answer": "A",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "12",
+    "kind": "MCQ",
+    "category": "GK-art-design-history",
+    "summary": "Which is not an embroidery technique (Chikankari, Phulkari, Kalamkari, Kashidakari)",
+    "visual": false,
+    "answer": "C",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "13",
+    "kind": "MCQ",
+    "category": "GK-current-affairs",
+    "summary": "What the UN declared 2016-2025 as",
+    "visual": false,
+    "answer": "B",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "14",
+    "kind": "MCQ",
+    "category": "GK-current-affairs",
+    "summary": "What GST is not applicable on",
+    "visual": false,
+    "answer": "D",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "15",
+    "kind": "MCQ",
+    "category": "GK-current-affairs",
+    "summary": "Which country is an elected member of the UN Human Rights Council",
+    "visual": false,
+    "answer": "A or C (key accepts both, 0.5 each)",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "16",
+    "kind": "MCQ",
+    "category": "GK-art-design-history",
+    "summary": "Architects of Sansad Bhawan",
+    "visual": false,
+    "answer": "A",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "17",
+    "kind": "MCQ",
+    "category": "visual-perception",
+    "summary": "Which word does not describe the effect of a concentric-circles image",
+    "visual": true,
+    "answer": "C",
+    "ourTopic": "observation",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "18",
+    "kind": "MCQ",
+    "category": "everyday-science",
+    "summary": "How often the lunar calendar adds an extra month",
+    "visual": false,
+    "answer": "D",
+    "ourTopic": "everyday-science",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "19",
+    "kind": "MCQ",
+    "category": "mechanisms",
+    "summary": "What a vernier caliper (pictured) can measure",
+    "visual": true,
+    "answer": "D (1.0); A/B/C get 0.25 each",
+    "ourTopic": "mechanisms",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "20",
+    "kind": "MCQ",
+    "category": "GK-current-affairs",
+    "summary": "Identify four government scheme logos",
+    "visual": true,
+    "answer": "B",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "21",
+    "kind": "MCQ",
+    "category": "logical-reasoning",
+    "summary": "Which is a case of 'by design, not by accident'",
+    "visual": false,
+    "answer": "D",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "22",
+    "kind": "MCQ",
+    "category": "logical-reasoning",
+    "summary": "Trick question: windows on a 100-ft office building next to a cinema hall",
+    "visual": false,
+    "answer": "B",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "23",
+    "kind": "MCQ",
+    "category": "numerical",
+    "summary": "Handshakes among 12 designers",
+    "visual": false,
+    "answer": "C",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "24",
+    "kind": "MCQ",
+    "category": "numerical",
+    "summary": "Missing number in a segmented number circle",
+    "visual": true,
+    "answer": "B",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "25",
+    "kind": "MCQ",
+    "category": "vocabulary",
+    "summary": "Antonym of 'perpetuated' from the passage on architecture and sameness",
+    "visual": false,
+    "answer": "C",
+    "ourTopic": "language",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "26",
+    "kind": "MCQ",
+    "category": "english-comprehension",
+    "summary": "Author's main objective in the universal-design passage",
+    "visual": false,
+    "answer": "A",
+    "ourTopic": "language",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "27",
+    "kind": "MCQ",
+    "category": "english-comprehension",
+    "summary": "What architects need to pay attention to, per the passage",
+    "visual": false,
+    "answer": "C",
+    "ourTopic": "language",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "28",
+    "kind": "MCQ",
+    "category": "english-comprehension",
+    "summary": "Most appropriate title for the passage",
+    "visual": false,
+    "answer": "A",
+    "ourTopic": "language",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "29",
+    "kind": "MCQ",
+    "category": "3d-visualisation",
+    "summary": "Which strip wrapped on a tower drawing has a perspective flaw",
+    "visual": true,
+    "answer": "C",
+    "ourTopic": "3d-visualisation",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "30",
+    "kind": "MCQ",
+    "category": "visual-reasoning",
+    "summary": "3x3 shape matrix (sides/fill pattern); pick the missing cell",
+    "visual": true,
+    "answer": "D",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "matrix-completion"
+   },
+   {
+    "qno": "31",
+    "kind": "MCQ",
+    "category": "observation",
+    "summary": "How many pentagons cover a football",
+    "visual": true,
+    "answer": "B",
+    "ourTopic": "observation",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "32",
+    "kind": "MCQ",
+    "category": "observation",
+    "summary": "Count triangles on one polyhedron in a Jamnitzer-style engraving",
+    "visual": true,
+    "answer": "B",
+    "ourTopic": "observation",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "33",
+    "kind": "MCQ",
+    "category": "observation",
+    "summary": "Which skin-texture photo belongs to the animal at the top of evolution (human)",
+    "visual": true,
+    "answer": "D",
+    "ourTopic": "observation",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "34",
+    "kind": "MCQ",
+    "category": "observation",
+    "summary": "Match the feeling of a portrait photo to one of four portraits",
+    "visual": true,
+    "answer": "B",
+    "ourTopic": "observation",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "35",
+    "kind": "MCQ",
+    "category": "GK-art-design-history",
+    "summary": "Which drawing is a fish-eye view",
+    "visual": true,
+    "answer": "C",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "36",
+    "kind": "MCQ",
+    "category": "english-comprehension",
+    "summary": "Trigger of the 'Pale Blue Dot' speech",
+    "visual": false,
+    "answer": "C",
+    "ourTopic": "language",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "37",
+    "kind": "MCQ",
+    "category": "english-comprehension",
+    "summary": "Year the speech could NOT have been written",
+    "visual": false,
+    "answer": "C or D (key accepts both, 1.5 each)",
+    "ourTopic": "language",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "38",
+    "kind": "MCQ",
+    "category": "english-comprehension",
+    "summary": "Emotion the author is experiencing",
+    "visual": false,
+    "answer": "A",
+    "ourTopic": "language",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "39",
+    "kind": "MCQ",
+    "category": "english-comprehension",
+    "summary": "What 'Blue Dot' refers to",
+    "visual": false,
+    "answer": "B",
+    "ourTopic": "language",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "40",
+    "kind": "MCQ",
+    "category": "english-comprehension",
+    "summary": "Who the Eameses were in contact with before the MoMA India exhibition",
+    "visual": false,
+    "answer": "A",
+    "ourTopic": "language",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "41",
+    "kind": "MCQ",
+    "category": "english-comprehension",
+    "summary": "What American audiences were unconcerned with, per the passage",
+    "visual": false,
+    "answer": "B",
+    "ourTopic": "language",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "42",
+    "kind": "MCQ",
+    "category": "logical-reasoning",
+    "summary": "Coding: river names to numbers; find Narmada",
+    "visual": false,
+    "answer": "A",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "43",
+    "kind": "MCQ",
+    "category": "numerical",
+    "summary": "Time-zone arithmetic: flight arrival time in Tokyo (JST)",
+    "visual": false,
+    "answer": "A",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "44",
+    "kind": "MCQ",
+    "category": "numerical",
+    "summary": "Order perimeters of circle, square and triangle of equal area",
+    "visual": false,
+    "answer": "A",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "45",
+    "kind": "MCQ",
+    "category": "visual-reasoning",
+    "summary": "Square paper folded twice, shapes cut; pick the unfolded result",
+    "visual": true,
+    "answer": "A",
+    "ourTopic": "folding-and-patterns",
+    "ourGenerator": "fold-punch-unfold"
+   },
+   {
+    "qno": "46",
+    "kind": "MCQ",
+    "category": "visual-reasoning",
+    "summary": "Chair, bowl, clothes peg; which image fits the context",
+    "visual": true,
+    "answer": "B",
+    "ourTopic": "observation",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "47",
+    "kind": "MCQ",
+    "category": "3d-visualisation",
+    "summary": "Four extruded profiles; which two look identical from the right",
+    "visual": true,
+    "answer": "D",
+    "ourTopic": "3d-visualisation",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "48",
+    "kind": "MCQ",
+    "category": "3d-visualisation",
+    "summary": "Letter W rotated 180 deg about Y, 180 deg about X, 90 deg about Z; resulting letter",
+    "visual": false,
+    "answer": "B",
+    "ourTopic": "3d-visualisation",
+    "ourGenerator": "mirror-water-image"
+   },
+   {
+    "qno": "49",
+    "kind": "MCQ",
+    "category": "colour",
+    "summary": "Which rainbow colours turn black through red glasses",
+    "visual": false,
+    "answer": "C",
+    "ourTopic": "everyday-science",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "50",
+    "kind": "MCQ",
+    "category": "3d-visualisation",
+    "summary": "Revolve circle/triangle/star/ellipse about a vertical axis; rank solids by stability",
+    "visual": true,
+    "answer": "D",
+    "ourTopic": "3d-visualisation",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "51",
+    "kind": "MCQ",
+    "category": "numerical",
+    "summary": "Missing number in sequence 10 6 8 16 13 ? 24 34 20 18 27 12",
+    "visual": false,
+    "answer": "C",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "52",
+    "kind": "MCQ",
+    "category": "GK-art-design-history",
+    "summary": "Match four chair photos to Abstract/Sustainability/Organic/Minimalism",
+    "visual": true,
+    "answer": "A (2.0); B 0.5, C 0.25, D 0.25",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "53",
+    "kind": "MCQ",
+    "category": "visual-reasoning",
+    "summary": "Figure-to-number rule (divided square/triangle = value); find value for square with 3 strips",
+    "visual": true,
+    "answer": "C",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "54",
+    "kind": "MCQ",
+    "category": "3d-visualisation",
+    "summary": "Which of four objects with holes look like a square within a square from both front and top",
+    "visual": true,
+    "answer": "A (2.0); C 1.5",
+    "ourTopic": "3d-visualisation",
+    "ourGenerator": "iso-to-ortho"
+   },
+   {
+    "qno": "55",
+    "kind": "MCQ",
+    "category": "visual-reasoning",
+    "summary": "Figure series of moving line/box elements; pick figure 5",
+    "visual": true,
+    "answer": "B",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "56",
+    "kind": "MCQ",
+    "category": "visual-reasoning",
+    "summary": "Match four proverbs to four abstract arch/dome object images",
+    "visual": true,
+    "answer": "B (3.0); A, C, D 0.5 each",
+    "ourTopic": "observation",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "57",
+    "kind": "MCQ",
+    "category": "logical-reasoning",
+    "summary": "Max non-attacking queens on a chessboard",
+    "visual": false,
+    "answer": "C",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "58",
+    "kind": "MCQ",
+    "category": "visual-reasoning",
+    "summary": "Picture equation: hen drawing + ? = stylised rooster; pick the image",
+    "visual": true,
+    "answer": "C (3.0); B, D 1.5 each",
+    "ourTopic": "observation",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "59",
+    "kind": "MCQ",
+    "category": "visual-reasoning",
+    "summary": "Emoji story 'An Opportunity'; choose a consistent emoji ending",
+    "visual": true,
+    "answer": "C (3.0); A, B 1.0 each",
+    "ourTopic": "language",
+    "ourGenerator": "none"
+   }
+  ],
+  "subjective": [
+   {
+    "discipline": "common",
+    "qno": "60",
+    "type": "storytelling + illustration",
+    "summary": "(a) Write a short story using comb, scissor, matchstick, potato and ice-cream. (b) Draw the most interesting scene from it with no text or dialogue; colour and shading not evaluated.",
+    "marks": "8"
+   },
+   {
+    "discipline": "common",
+    "qno": "61",
+    "type": "observation drawing",
+    "summary": "Draw three existing objects that are operated or used only by the thumb and index finger, and name each one.",
+    "marks": "10"
+   },
+   {
+    "discipline": "common",
+    "qno": "62",
+    "type": "product ideation",
+    "summary": "India Tubes Pvt. Ltd. has surplus steel tubes (4-10 mm OD). Sketch 4 innovative, simple products made by bending, cutting or joining the tubes, in pencil only, each with a self-descriptive name.",
+    "marks": "12"
+   }
+  ],
+  "notes": "Authentic official booklet: footer code A/30/XX-XVIII/I for Part I and D/30/XX-XVIII/I for Part II. The p18 answer key is a scanned official NID key with a seal. It accepts two answers for Q1, Q15 and Q37, and gives graded partial credit on Q19, Q52, Q54, Q56, Q58 and Q59 (options not listed score 0). This is the only source of answers recorded above. For Part II, Silica gives student-style sample answers, not an official key: a barber-and-wife story with a sketch, finger-held objects (dart, pencil, board pin), and tube products (desk lamp, smoke pipe, faucet, lighter). It also adds handwritten guidelines and tips on p22 and p24, which are Silica commentary. Recurring themes: heavy Indian current affairs and GK, Indian craft and architecture, perspective and projection judgement, emotion and visual-metaphor matching, and Part B-style tasks that combine story and sketch. Generator fit is thin: only Q30 (matrix-completion) and Q45 (fold-punch-unfold) match cleanly. Q54 is a partial match to iso-to-ortho. Q48 is a 3-axis rotation of a letter; mirror-water-image is the closest match but not exact."
+ },
+ {
+  "paper": "NID M.Des 2016 DAT Prelims (booklet code 18, series A), Silica reprint \"Original Paper Solved by NID Alumni\"",
+  "year": 2016,
+  "format": "Scanned original NID question booklet (27 pages): p1 Silica cover; pp2-19 Part I question booklet (A/TAD41/15); p20 answer key for booklet 18 series A Part I, bearing an NID seal and signatures (\"for uploading on website\"); p21 second Silica cover; pp22-27 Part II (M/TAD41/15-II) with handwritten sample answers, tips and guidelines by Silica/alumni. Part I: 88 objective MCQs, 4 options each: Q1-44 at 0.5 marks, Q45-62 at 1.0, Q63-69 at 2.0, Q70-81 at 0.75, Q82-83 at 1.5, Q84-88 at 0.8 (several options are acceptable, pick the most correct, partial credit). Part II: 3 subjective questions (Q89-91) at 10 marks each. Total 100 marks, 3 hours for Parts I and II together, no negative marking.",
+  "isMDes": true,
+  "hasAnswerKey": true,
+  "readable": "good. Every page is a scan with no text layer, except p1, which has 24 chars. All 27 pages were read. The answer key on p20 was re-rendered at 220 dpi to confirm each letter. The Silica watermark sits over Part II, but the text there is still readable.",
+  "objective": [
+   {
+    "qno": "1",
+    "kind": "MCQ",
+    "category": "GK-geography",
+    "summary": "Which of Singapore, Hong Kong, Manila and Jakarta lies furthest east",
+    "visual": false,
+    "answer": "C",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "2",
+    "kind": "MCQ",
+    "category": "GK-current-affairs",
+    "summary": "Which Indian sportsperson reached world No. 1 in singles in 2015",
+    "visual": false,
+    "answer": "A",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "3",
+    "kind": "MCQ",
+    "category": "GK-general",
+    "summary": "Full form of EMI",
+    "visual": false,
+    "answer": "A",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "4",
+    "kind": "MCQ",
+    "category": "everyday-science",
+    "summary": "How a person's reflection looks in a full-length rectangular concave mirror",
+    "visual": false,
+    "answer": "A",
+    "ourTopic": "everyday-science",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "5",
+    "kind": "MCQ",
+    "category": "GK-art-design-history",
+    "summary": "States of origin of Madhubani and Warli folk art (images shown)",
+    "visual": true,
+    "answer": "B",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "6",
+    "kind": "MCQ",
+    "category": "GK-general",
+    "summary": "What Corporate Social Responsibility (CSR) relates to",
+    "visual": false,
+    "answer": "D",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "7",
+    "kind": "MCQ",
+    "category": "GK-current-affairs",
+    "summary": "Country whose refugees moved to Europe en masse in 2015",
+    "visual": false,
+    "answer": "D",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "8",
+    "kind": "MCQ",
+    "category": "english-comprehension",
+    "summary": "Word that best sums up a 'go with your own river/flow' passage",
+    "visual": false,
+    "answer": "A",
+    "ourTopic": "language",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "9",
+    "kind": "MCQ",
+    "category": "GK-art-design-history",
+    "summary": "Creator of Amar Chitra Katha",
+    "visual": false,
+    "answer": "D",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "10",
+    "kind": "MCQ",
+    "category": "GK-general",
+    "summary": "Country that turns most of its garbage into electricity and imports garbage",
+    "visual": false,
+    "answer": "A",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "11",
+    "kind": "MCQ",
+    "category": "everyday-science",
+    "summary": "Which material does not come from the Earth: clay, metal, leather or plastic",
+    "visual": false,
+    "answer": "C",
+    "ourTopic": "everyday-science",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "12",
+    "kind": "MCQ",
+    "category": "vocabulary",
+    "summary": "Meaning of cartography",
+    "visual": false,
+    "answer": "B",
+    "ourTopic": "language",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "13",
+    "kind": "MCQ",
+    "category": "everyday-science",
+    "summary": "Origins of air pollution: natural, man-made or both",
+    "visual": false,
+    "answer": "C",
+    "ourTopic": "everyday-science",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "14",
+    "kind": "MCQ",
+    "category": "vocabulary",
+    "summary": "Right adjective for the word RIVER",
+    "visual": false,
+    "answer": "C",
+    "ourTopic": "language",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "15",
+    "kind": "MCQ",
+    "category": "GK-culture",
+    "summary": "Literature the Jataka Tales belong to",
+    "visual": false,
+    "answer": "D",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "16",
+    "kind": "MCQ",
+    "category": "GK-general",
+    "summary": "Index generally used to measure inflation in India",
+    "visual": false,
+    "answer": "C",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "17",
+    "kind": "MCQ",
+    "category": "GK-general",
+    "summary": "Edison's other invention besides the light bulb",
+    "visual": false,
+    "answer": "C",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "18",
+    "kind": "MCQ",
+    "category": "GK-current-affairs",
+    "summary": "Country hit by an earthquake, tsunami and nuclear accident in March 2011",
+    "visual": false,
+    "answer": "C",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "19",
+    "kind": "MCQ",
+    "category": "colour",
+    "summary": "Colour scheme that coriander and cabbage colours fall under",
+    "visual": false,
+    "answer": "B",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "20",
+    "kind": "MCQ",
+    "category": "GK-history",
+    "summary": "Fourth old-world river-valley civilisation besides Indus, Egypt and Yellow River",
+    "visual": false,
+    "answer": "B",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "21",
+    "kind": "MCQ",
+    "category": "everyday-science",
+    "summary": "What a mobile phone's SAR value measures exposure to",
+    "visual": false,
+    "answer": "B",
+    "ourTopic": "everyday-science",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "22",
+    "kind": "MCQ",
+    "category": "GK-general",
+    "summary": "UN body whose objectives include fostering cultural collaboration",
+    "visual": false,
+    "answer": "C",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "23",
+    "kind": "MCQ",
+    "category": "GK-science-history",
+    "summary": "Astronomer who first claimed the planets revolve around the sun",
+    "visual": false,
+    "answer": "B",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "24",
+    "kind": "MCQ",
+    "category": "GK-art-design-history",
+    "summary": "Identify the pictured product (Starck's Juicy Salif lemon squeezer)",
+    "visual": true,
+    "answer": "C",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "25",
+    "kind": "MCQ",
+    "category": "GK-art-design-history",
+    "summary": "Perspective type of Piranesi's interior drawing of Santa Maria Maggiore",
+    "visual": true,
+    "answer": "C",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "26",
+    "kind": "MCQ",
+    "category": "observation",
+    "summary": "Polygon that matches the cross-section of a ladyfinger (okra)",
+    "visual": false,
+    "answer": "C",
+    "ourTopic": "observation",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "27",
+    "kind": "MCQ",
+    "category": "GK-culture",
+    "summary": "Odd group out among sets of Indian film-makers, writers and personalities",
+    "visual": false,
+    "answer": "D",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "28",
+    "kind": "MCQ",
+    "category": "observation",
+    "summary": "Colour of a commercial aircraft's black box",
+    "visual": false,
+    "answer": "D",
+    "ourTopic": "observation",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "29",
+    "kind": "MCQ",
+    "category": "design-knowledge",
+    "summary": "What the \u00a9 symbol stands for",
+    "visual": false,
+    "answer": "C",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "30",
+    "kind": "MCQ",
+    "category": "GK-art-design-history",
+    "summary": "Indian personality honoured in the pictured Google Doodle (cartoonist)",
+    "visual": true,
+    "answer": "C",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "31",
+    "kind": "MCQ",
+    "category": "GK-craft-textile",
+    "summary": "What ginning means in cloth making",
+    "visual": false,
+    "answer": "D",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "32",
+    "kind": "MCQ",
+    "category": "GK-current-affairs",
+    "summary": "What the dates 9/11, 26/11 and 13/11 are known for",
+    "visual": false,
+    "answer": "B",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "33",
+    "kind": "MCQ",
+    "category": "GK-history",
+    "summary": "Country where the Industrial Revolution began",
+    "visual": false,
+    "answer": "D",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "34",
+    "kind": "MCQ",
+    "category": "GK-general",
+    "summary": "Father of India's atomic energy programme",
+    "visual": false,
+    "answer": "B",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "35",
+    "kind": "MCQ",
+    "category": "GK-current-affairs",
+    "summary": "Kannada rationalist writer whose 2015 death sparked protests",
+    "visual": false,
+    "answer": "D",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "36",
+    "kind": "MCQ",
+    "category": "GK-current-affairs",
+    "summary": "Indian airport that became fully solar-powered in 2015",
+    "visual": false,
+    "answer": "A",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "37",
+    "kind": "MCQ",
+    "category": "GK-culture",
+    "summary": "False statement about authors of Indian literary works",
+    "visual": false,
+    "answer": "B",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "38",
+    "kind": "MCQ",
+    "category": "GK-technology",
+    "summary": "Everyday example of an IVRS (interactive voice response system)",
+    "visual": false,
+    "answer": "A",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "39",
+    "kind": "MCQ",
+    "category": "GK-culture",
+    "summary": "First silent feature film made in India",
+    "visual": false,
+    "answer": "D",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "40",
+    "kind": "MCQ",
+    "category": "GK-general",
+    "summary": "Most abundant fossil fuel in India",
+    "visual": false,
+    "answer": "B",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "41",
+    "kind": "MCQ",
+    "category": "GK-art-design-history",
+    "summary": "Logo crop identification: which fragment belongs to a finance company",
+    "visual": true,
+    "answer": "B",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "42",
+    "kind": "MCQ",
+    "category": "GK-art-design-history",
+    "summary": "Logo crop identification: consumer-goods company",
+    "visual": true,
+    "answer": "A",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "43",
+    "kind": "MCQ",
+    "category": "GK-art-design-history",
+    "summary": "Logo crop identification: surface-d\u00e9cor company",
+    "visual": true,
+    "answer": "D",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "44",
+    "kind": "MCQ",
+    "category": "GK-art-design-history",
+    "summary": "Logo crop identification: transport company",
+    "visual": true,
+    "answer": "C",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "45",
+    "kind": "MCQ",
+    "category": "visual-reasoning",
+    "summary": "Odd one out among four rectilinear outline shapes (rotations/reflections)",
+    "visual": true,
+    "answer": "D",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "rotation-2d"
+   },
+   {
+    "qno": "46",
+    "kind": "MCQ",
+    "category": "observation",
+    "summary": "Name the animals from four pairs of footprints",
+    "visual": true,
+    "answer": "B",
+    "ourTopic": "observation",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "47",
+    "kind": "MCQ",
+    "category": "visual-reasoning",
+    "summary": "Odd one out among six right-angle arrow figures (rotation vs reflection)",
+    "visual": true,
+    "answer": "C",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "rotation-2d"
+   },
+   {
+    "qno": "48",
+    "kind": "MCQ",
+    "category": "numerical",
+    "summary": "Km saved by cycling the hypotenuse instead of the two legs (6 km, 9 km)",
+    "visual": true,
+    "answer": "D",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "49",
+    "kind": "MCQ",
+    "category": "visual-communication",
+    "summary": "Best caption for an image of a running alarm clock",
+    "visual": true,
+    "answer": "D",
+    "ourTopic": "language",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "50",
+    "kind": "MCQ",
+    "category": "numerical",
+    "summary": "Probability that a random point falls in the shaded innermost of three nested squares",
+    "visual": true,
+    "answer": "B",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "51",
+    "kind": "MCQ",
+    "category": "visual-reasoning",
+    "summary": "Odd one out among four patterns (three geometric, one Escher tessellation)",
+    "visual": true,
+    "answer": "D",
+    "ourTopic": "folding-and-patterns",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "52",
+    "kind": "MCQ",
+    "category": "observation",
+    "summary": "Order the clock times of five pillar shadows using a compass",
+    "visual": true,
+    "answer": "D",
+    "ourTopic": "everyday-science",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "53",
+    "kind": "MCQ",
+    "category": "GK-art-design-history",
+    "summary": "What Vaastu-Purusha mandala and Vitruvian Man exemplify",
+    "visual": true,
+    "answer": "C",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "54",
+    "kind": "MCQ",
+    "category": "observation",
+    "summary": "Meaning of the triangle, circle and square marks on Indian currency notes",
+    "visual": true,
+    "answer": "C",
+    "ourTopic": "observation",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "55",
+    "kind": "MCQ",
+    "category": "visual-reasoning",
+    "summary": "Which grey value(s) cover the most area in a composite of tilted squares",
+    "visual": true,
+    "answer": "C",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "56",
+    "kind": "MCQ",
+    "category": "english-comprehension",
+    "summary": "Statement closest to the idea of a character's unconscious desires in storytelling",
+    "visual": false,
+    "answer": "D",
+    "ourTopic": "language",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "57",
+    "kind": "MCQ",
+    "category": "3d-visualisation",
+    "summary": "Number of faces and edges of an icosahedron (reference solids shown)",
+    "visual": true,
+    "answer": "A",
+    "ourTopic": "3d-visualisation",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "58",
+    "kind": "MCQ",
+    "category": "everyday-science",
+    "summary": "Match plastics (melamine, Teflon, Bakelite, PVC) to their uses",
+    "visual": false,
+    "answer": "B",
+    "ourTopic": "everyday-science",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "59",
+    "kind": "MCQ",
+    "category": "logical-reasoning",
+    "summary": "Most likely taxi plate from four witnesses' partly matching accounts",
+    "visual": false,
+    "answer": "C",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "60",
+    "kind": "MCQ",
+    "category": "logical-reasoning",
+    "summary": "Last flower planted in a five-flower repeating sequence of 48 plants",
+    "visual": false,
+    "answer": "C",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "61",
+    "kind": "MCQ",
+    "category": "english-comprehension",
+    "summary": "Word that best summarises an animal-liberation passage",
+    "visual": false,
+    "answer": "B&D (key: both correct)",
+    "ourTopic": "language",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "62",
+    "kind": "MCQ",
+    "category": "everyday-science",
+    "summary": "Where a ball thrown straight up in a car at constant velocity lands",
+    "visual": false,
+    "answer": "A",
+    "ourTopic": "everyday-science",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "63",
+    "kind": "MCQ",
+    "category": "numerical",
+    "summary": "Number of square tiles (perimeter 64 in) to cover a 64 x 128 in floor",
+    "visual": false,
+    "answer": "A",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "64",
+    "kind": "MCQ",
+    "category": "vocabulary",
+    "summary": "Common word that pairs with chocolate, truth and squash",
+    "visual": false,
+    "answer": "C",
+    "ourTopic": "language",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "65",
+    "kind": "MCQ",
+    "category": "observation",
+    "summary": "Name the scripts in which 'Design' is written (7 Indian scripts)",
+    "visual": true,
+    "answer": "B",
+    "ourTopic": "observation",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "66",
+    "kind": "MCQ",
+    "category": "logical-reasoning",
+    "summary": "Arrangement of departmental store sections: which statement is true",
+    "visual": false,
+    "answer": "A&B (key: both correct)",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "67",
+    "kind": "MCQ",
+    "category": "visual-reasoning",
+    "summary": "Count circles, squares and triangles in an overlapping silhouette",
+    "visual": true,
+    "answer": "B",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "68",
+    "kind": "MCQ",
+    "category": "visual-reasoning",
+    "summary": "Which polyomino-like piece tiles a given irregular outline",
+    "visual": true,
+    "answer": "D",
+    "ourTopic": "folding-and-patterns",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "69",
+    "kind": "MCQ",
+    "category": "visual-reasoning",
+    "summary": "Match arithmetic expressions (3+4+5, 5-4-3, 3\u00b2+4\u00b2=5\u00b2, 4x3x5) to polygon compositions",
+    "visual": true,
+    "answer": "A",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "70",
+    "kind": "MCQ",
+    "category": "visual-communication",
+    "summary": "Which dotted-bar composition shows 'symmetry'",
+    "visual": true,
+    "answer": "C",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "71",
+    "kind": "MCQ",
+    "category": "visual-communication",
+    "summary": "Which dotted-bar composition shows 'emphasis'",
+    "visual": true,
+    "answer": "D",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "72",
+    "kind": "MCQ",
+    "category": "visual-communication",
+    "summary": "Which dotted-bar composition shows 'rhythm'",
+    "visual": true,
+    "answer": "A",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "73",
+    "kind": "MCQ",
+    "category": "visual-communication",
+    "summary": "Which dotted-bar composition shows 'movement'",
+    "visual": true,
+    "answer": "B",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "74",
+    "kind": "MCQ",
+    "category": "visual-communication",
+    "summary": "Which product image (shoe, perfume, lemon squeezer, sports car) reads as 'aggressive'",
+    "visual": true,
+    "answer": "C",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "75",
+    "kind": "MCQ",
+    "category": "visual-communication",
+    "summary": "Which product image reads as 'fluid'",
+    "visual": true,
+    "answer": "D",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "76",
+    "kind": "MCQ",
+    "category": "visual-communication",
+    "summary": "Which product image reads as 'flamboyant'",
+    "visual": true,
+    "answer": "A",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "77",
+    "kind": "MCQ",
+    "category": "visual-communication",
+    "summary": "Which product image reads as 'feminine'",
+    "visual": true,
+    "answer": "B",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "78",
+    "kind": "MCQ",
+    "category": "visual-communication",
+    "summary": "Which watch-face graphic shows 'which way to go'",
+    "visual": true,
+    "answer": "C",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "79",
+    "kind": "MCQ",
+    "category": "visual-communication",
+    "summary": "Which watch-face graphic shows 'many possibilities coexist'",
+    "visual": true,
+    "answer": "B",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "80",
+    "kind": "MCQ",
+    "category": "visual-communication",
+    "summary": "Which watch-face graphic shows 'overloaded with burden'",
+    "visual": true,
+    "answer": "D",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "81",
+    "kind": "MCQ",
+    "category": "visual-communication",
+    "summary": "Which watch-face graphic shows 'frozen'",
+    "visual": true,
+    "answer": "A",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "82",
+    "kind": "MCQ",
+    "category": "logical-reasoning",
+    "summary": "Number of triangles formed from a 2x3 dot grid using 3 dots (3 left over)",
+    "visual": true,
+    "answer": "C",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "83",
+    "kind": "MCQ",
+    "category": "logical-reasoning",
+    "summary": "Number of quadrilaterals formed from a 2x3 dot grid",
+    "visual": true,
+    "answer": "C",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "84",
+    "kind": "MCQ",
+    "category": "english-expression",
+    "summary": "Most expressive completion of 'She was ...'",
+    "visual": false,
+    "answer": "B (0.8); D gets 0.4",
+    "ourTopic": "language",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "85",
+    "kind": "MCQ",
+    "category": "english-expression",
+    "summary": "Most expressive completion of 'He was on a roller coaster ...'",
+    "visual": false,
+    "answer": "B (0.8); C gets 0.4",
+    "ourTopic": "language",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "86",
+    "kind": "MCQ",
+    "category": "english-expression",
+    "summary": "Most expressive completion of 'Failure is ...'",
+    "visual": false,
+    "answer": "D (0.8); C gets 0.4",
+    "ourTopic": "language",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "87",
+    "kind": "MCQ",
+    "category": "english-expression",
+    "summary": "Most expressive completion of 'The Moon is ...'",
+    "visual": false,
+    "answer": "B (0.8); A gets 0.4",
+    "ourTopic": "language",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "88",
+    "kind": "MCQ",
+    "category": "english-expression",
+    "summary": "Most expressive completion of 'The day I left my hometown, I was ...'",
+    "visual": false,
+    "answer": "D (0.8); B gets 0.4",
+    "ourTopic": "language",
+    "ourGenerator": "none"
+   }
+  ],
+  "subjective": [
+   {
+    "discipline": "common",
+    "qno": "89",
+    "type": "problem-solution",
+    "summary": "Pick one of three scenarios (a half-filled glass seeking water; a circle forced to share space with a triangle; a little girl meets a lost lioness in a city). Write three challenges the bold character faces and a solution for each. The sample answer picks the circle and triangle.",
+    "marks": "10"
+   },
+   {
+    "discipline": "common",
+    "qno": "90",
+    "type": "poster",
+    "summary": "Sketch a poster promoting a healthy diet among youth. It must include a burger and a tortoise, with an English title under six words. The sample shows a finished colour poster, thumbnails, guidelines and tips.",
+    "marks": "10"
+   },
+   {
+    "discipline": "common",
+    "qno": "91",
+    "type": "illustration",
+    "summary": "Draw, in a single frame, a creature that is part human, part endangered species (plant or animal) and part automobile, and cannot decide whether to travel to the past or the future. The sample is an annotated creature drawing with tips and guidelines.",
+    "marks": "10"
+   }
+  ],
+  "notes": "Answers come from the answer-key table on p20, which is headed 'Answer key for booklet code 18 series A [Part I]'. It carries what looks like an NID seal with signatures and the handwritten note 'for uploading on website', so it is most likely the official key, not a Silica solution. Key remarks: Q49 says all other options get 0.25 marks; Q61 and Q66 each accept two options (B&D and A&B); Q84-88 give 0.8 for the best option and 0.4 for one alternate. The Part II answers (pp22-27) are handwritten samples by Silica/NID alumni, not official, and carry a Silica watermark. Instructions: no negative marking, black pen on OMR, no calculators, Parts I and II share 3 hours. Recurring themes: heavy current-affairs/GK for 2015 (Q1-44, half a mark each); logo-crop identification (Q41-44); visual-semantics sets mapping abstract or product images to words (Q70-81); expressive sentence completion with partial credit (Q84-88); dot-grid counting (Q82-83). Few questions match the app's generators. Q45 and Q47 (odd one out by rotation vs reflection) are close to rotation-2d. Q68 (tiling a shape with one piece) and Q51 (pattern odd one out) fall under folding-and-patterns but no generator makes them. Q24 and Q74-77 reuse the same Juicy Salif lemon-squeezer image. Q57 is 3D knowledge (icosahedron faces and edges), not a generated 3D visualisation type. NID M.Des prelims differ in pattern from CEED Part A."
+ },
+ {
+  "paper": "NID M.Des 2017 DAT Prelims (Silica reprint, booklet code M/DM/82/XVI)",
+  "year": 2017,
+  "format": "Scanned reprint of the original NID M.Des 2017 Prelims booklet, published by Silica (coaching). 25 pages. p1 cover; pp2-17 Part I booklet pages 3-18 (Q1-67, all MCQ, OMR); pp18-19 answer key table \"NID Mdes 2017 Answer key\" (format and bonus-mark wording read like NID's official key, but reproduced by Silica); p20 second cover \"Solved by NID Alumni\"; pp21-25 Part II booklet pages 3-7 (Q68-71) with Silica's sample drawn solutions and handwritten guidelines. Marks: Q1-24 0.5 each, Q25-45 1.0 each, Q46-61 1.5 each, Q62-66 2.0 each, Q67 3.0; Part I total 70. Part II: Q68-69 10 each, Q70-71 5 each (30). Duration not stated.",
+  "isMDes": true,
+  "hasAnswerKey": true,
+  "readable": "good: all 25 pages are clean scans and fully legible. The text layer (pp1, 18, 19) is garbage encoding, so everything was read from images. Part II pages carry a Silica watermark and handwritten notes, but the question text is clear.",
+  "objective": [
+   {
+    "qno": "1",
+    "kind": "MCQ",
+    "category": "GK-current-affairs",
+    "summary": "Which sportsperson-sport pairing is wrong (Sania Mirza, Saina Nehwal, Mary Kom, Sakshi Malik)",
+    "visual": false,
+    "answer": "A",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "2",
+    "kind": "MCQ",
+    "category": "logical-reasoning",
+    "summary": "Basis on which the English letters are grouped into sets (frequency, pronunciation, visual similarity)",
+    "visual": false,
+    "answer": "B",
+    "ourTopic": "language",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "3",
+    "kind": "MCQ",
+    "category": "GK-art-design-history",
+    "summary": "Perspective drawings are classified by number of what (vanishing points etc.)",
+    "visual": false,
+    "answer": "C",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "4",
+    "kind": "MCQ",
+    "category": "GK-art-design-history",
+    "summary": "Identify the biohazard symbol",
+    "visual": true,
+    "answer": "B",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "5",
+    "kind": "MCQ",
+    "category": "GK",
+    "summary": "Who did not serve as both Vice-President and President of India",
+    "visual": false,
+    "answer": "D",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "6",
+    "kind": "MCQ",
+    "category": "vocabulary",
+    "summary": "Meaning of 'Podiatry'",
+    "visual": false,
+    "answer": "B",
+    "ourTopic": "language",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "7",
+    "kind": "MCQ",
+    "category": "observation",
+    "summary": "Pick the set of currency symbols drawn correctly ($ \u00a3 \u00a5 \u20ac \u20b9 variants)",
+    "visual": true,
+    "answer": "A",
+    "ourTopic": "observation",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "8",
+    "kind": "MCQ",
+    "category": "everyday-science",
+    "summary": "Mirror shapes used in car headlight and rear-view mirror",
+    "visual": false,
+    "answer": "B",
+    "ourTopic": "everyday-science",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "9",
+    "kind": "MCQ",
+    "category": "GK",
+    "summary": "Main reason Gandhi proposed Khadi",
+    "visual": false,
+    "answer": "D",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "10",
+    "kind": "MCQ",
+    "category": "logical-reasoning",
+    "summary": "Complete the letter series abba, bbaa, baab, ?",
+    "visual": false,
+    "answer": "C",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "11",
+    "kind": "MCQ",
+    "category": "GK",
+    "summary": "Pashtu is the language of which people",
+    "visual": false,
+    "answer": "B or C (key: either carries equal marks)",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "12",
+    "kind": "MCQ",
+    "category": "GK",
+    "summary": "Odd one out: Hieroglyph, Aztec, Inca, Maya",
+    "visual": false,
+    "answer": "A",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "13",
+    "kind": "MCQ",
+    "category": "GK-art-design-history",
+    "summary": "Correct facts about India's first planned city (Chandigarh, year, architect)",
+    "visual": false,
+    "answer": "C",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "14",
+    "kind": "MCQ",
+    "category": "logical-reasoning",
+    "summary": "Minimum colours to fill a nested-triangle figure so no adjacent regions share a colour",
+    "visual": true,
+    "answer": "B",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "15",
+    "kind": "MCQ",
+    "category": "everyday-science",
+    "summary": "Medium in which seismic waves travel fastest",
+    "visual": false,
+    "answer": "D",
+    "ourTopic": "everyday-science",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "16",
+    "kind": "MCQ",
+    "category": "GK",
+    "summary": "Name for storing and processing data on remote internet servers (cloud computing)",
+    "visual": false,
+    "answer": "C",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "17",
+    "kind": "MCQ",
+    "category": "everyday-science",
+    "summary": "How slow motion is obtained in movies (filming vs projection speed)",
+    "visual": false,
+    "answer": "C",
+    "ourTopic": "everyday-science",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "18",
+    "kind": "MCQ",
+    "category": "logical-reasoning",
+    "summary": "Venn diagram (rectangle, circle, triangle): which letter is married teachers living in a joint family",
+    "visual": true,
+    "answer": "B",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "19",
+    "kind": "MCQ",
+    "category": "GK",
+    "summary": "Which country is not a SAARC member",
+    "visual": false,
+    "answer": "A",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "20",
+    "kind": "MCQ",
+    "category": "english-comprehension",
+    "summary": "Which option conveys the meaning of a metaphor",
+    "visual": false,
+    "answer": "D",
+    "ourTopic": "language",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "21",
+    "kind": "MCQ",
+    "category": "everyday-science",
+    "summary": "Type of reaction when glucose is added to water",
+    "visual": false,
+    "answer": "C",
+    "ourTopic": "everyday-science",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "22",
+    "kind": "MCQ",
+    "category": "visual-reasoning",
+    "summary": "Next frame in a series of squares with a dot moving between corners",
+    "visual": true,
+    "answer": "B",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "23",
+    "kind": "MCQ",
+    "category": "GK",
+    "summary": "Country where Gross National Happiness originated",
+    "visual": false,
+    "answer": "C",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "24",
+    "kind": "MCQ",
+    "category": "everyday-science",
+    "summary": "Which data unit is larger than a terabyte",
+    "visual": false,
+    "answer": "A, B, C or D (key: all four carry equal marks; unattempted gets 0)",
+    "ourTopic": "everyday-science",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "25",
+    "kind": "MCQ",
+    "category": "observation",
+    "summary": "Match four leaf silhouettes to plants (tamarind, neem, coriander, mint)",
+    "visual": true,
+    "answer": "B",
+    "ourTopic": "observation",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "26",
+    "kind": "MCQ",
+    "category": "logical-reasoning",
+    "summary": "In SELDOM, find the letter after the one whose position in the word matches its position in the alphabet",
+    "visual": false,
+    "answer": "D",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "27",
+    "kind": "MCQ",
+    "category": "logical-reasoning",
+    "summary": "Walking distance via corner lifts and outer corridor to the entry of a 30x30 m office",
+    "visual": false,
+    "answer": "A",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "28",
+    "kind": "MCQ",
+    "category": "english-comprehension",
+    "summary": "Meaning of the Tao Te Ching quote on usefulness of emptiness",
+    "visual": false,
+    "answer": "B",
+    "ourTopic": "language",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "29",
+    "kind": "MCQ",
+    "category": "GK-art-design-history",
+    "summary": "Passage on abstract art: which painting (Mondrian, Picasso, Delaunay, Moholy-Nagy) does not fit",
+    "visual": true,
+    "answer": "B",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "30",
+    "kind": "MCQ",
+    "category": "3d-visualisation",
+    "summary": "Count surfaces of an isometric solid (hidden face flat)",
+    "visual": true,
+    "answer": "Key: 1.0 mark given to all candidates (question voided)",
+    "ourTopic": "3d-visualisation",
+    "ourGenerator": "iso-reading"
+   },
+   {
+    "qno": "31",
+    "kind": "MCQ",
+    "category": "visual-reasoning",
+    "summary": "Word-picture puzzle: 'FUNNY FUNNY / WORDS x4' read as which phrase",
+    "visual": true,
+    "answer": "B",
+    "ourTopic": "language",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "32",
+    "kind": "MCQ",
+    "category": "visual-reasoning",
+    "summary": "Square paper folded twice and cut in an R/arrow shape: pick the unfolded result",
+    "visual": true,
+    "answer": "C",
+    "ourTopic": "folding-and-patterns",
+    "ourGenerator": "fold-punch-unfold"
+   },
+   {
+    "qno": "33",
+    "kind": "MCQ",
+    "category": "everyday-science",
+    "summary": "Physics phenomenon in the 'young lady named Bright' limerick",
+    "visual": false,
+    "answer": "B",
+    "ourTopic": "everyday-science",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "34",
+    "kind": "MCQ",
+    "category": "visual-reasoning",
+    "summary": "Pick the keyword sequence (void, tactile, dense) that describes three abstract frames",
+    "visual": true,
+    "answer": "A",
+    "ourTopic": "observation",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "35",
+    "kind": "MCQ",
+    "category": "visual-reasoning",
+    "summary": "Mirror image of the alphanumeric string I7U9K8J0T1H",
+    "visual": true,
+    "answer": "Key: 1.0 mark given to all candidates (question voided)",
+    "ourTopic": "folding-and-patterns",
+    "ourGenerator": "mirror-water-image"
+   },
+   {
+    "qno": "36",
+    "kind": "MCQ",
+    "category": "3d-visualisation",
+    "summary": "Count surfaces of an isometric solid (hidden face flat)",
+    "visual": true,
+    "answer": "B",
+    "ourTopic": "3d-visualisation",
+    "ourGenerator": "iso-reading"
+   },
+   {
+    "qno": "37",
+    "kind": "MCQ",
+    "category": "3d-visualisation",
+    "summary": "Count surfaces of an isometric solid (hidden face flat)",
+    "visual": true,
+    "answer": "A",
+    "ourTopic": "3d-visualisation",
+    "ourGenerator": "iso-reading"
+   },
+   {
+    "qno": "38",
+    "kind": "MCQ",
+    "category": "visual-reasoning",
+    "summary": "Match the phrase 'Cut to Cut' to one of four typographic 'CUT' layouts P-S",
+    "visual": true,
+    "answer": "D",
+    "ourTopic": "language",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "39",
+    "kind": "MCQ",
+    "category": "visual-reasoning",
+    "summary": "Match the phrase 'Cut it Out' to one of four typographic 'CUT' layouts P-S",
+    "visual": true,
+    "answer": "A",
+    "ourTopic": "language",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "40",
+    "kind": "MCQ",
+    "category": "visual-reasoning",
+    "summary": "Match the phrase 'Cut above the rest' to one of four typographic 'CUT' layouts P-S",
+    "visual": true,
+    "answer": "B",
+    "ourTopic": "language",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "41",
+    "kind": "MCQ",
+    "category": "visual-reasoning",
+    "summary": "Match the phrase 'Cut to the chase' to one of four typographic 'CUT' layouts P-S",
+    "visual": true,
+    "answer": "C",
+    "ourTopic": "language",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "42",
+    "kind": "MCQ",
+    "category": "product-semantics",
+    "summary": "Which of four product photos (plug, watering can, salt-pepper pair, milk carton) suggests 'Emotive'",
+    "visual": true,
+    "answer": "C",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "43",
+    "kind": "MCQ",
+    "category": "product-semantics",
+    "summary": "Which product photo suggests 'Comfortable'",
+    "visual": true,
+    "answer": "A",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "44",
+    "kind": "MCQ",
+    "category": "product-semantics",
+    "summary": "Which product photo suggests 'Useless'",
+    "visual": true,
+    "answer": "B",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "45",
+    "kind": "MCQ",
+    "category": "product-semantics",
+    "summary": "Which product photo suggests 'Literal'",
+    "visual": true,
+    "answer": "D",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "46",
+    "kind": "MCQ",
+    "category": "english-comprehension",
+    "summary": "Most logical continuation of a passage on public spending and poor voters in India",
+    "visual": false,
+    "answer": "B",
+    "ourTopic": "language",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "47",
+    "kind": "MCQ",
+    "category": "visual-reasoning",
+    "summary": "Missing shape in a sequence of notched rectangles",
+    "visual": true,
+    "answer": "C",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "48",
+    "kind": "MCQ",
+    "category": "english-comprehension",
+    "summary": "Mangalgiri weavers passage: which phrase shows the middleman favourably",
+    "visual": false,
+    "answer": "D",
+    "ourTopic": "language",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "49",
+    "kind": "MCQ",
+    "category": "visual-reasoning",
+    "summary": "Square with four corner symbols rotated 90 anticlockwise, then 180 clockwise, then flipped about horizontal axis: pick the result",
+    "visual": true,
+    "answer": "C",
+    "ourTopic": "folding-and-patterns",
+    "ourGenerator": "rotation-2d"
+   },
+   {
+    "qno": "50",
+    "kind": "MCQ",
+    "category": "numerical",
+    "summary": "If 30% of X = Y, then Y% of 30 equals what",
+    "visual": false,
+    "answer": "C",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "51",
+    "kind": "MCQ",
+    "category": "numerical",
+    "summary": "Smoker re-rolls one-third butts from 27 cigarettes: total cigarettes smoked",
+    "visual": false,
+    "answer": "A",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "52",
+    "kind": "MCQ",
+    "category": "visual-reasoning",
+    "summary": "Which three of five polygon pieces assemble into a complete square",
+    "visual": true,
+    "answer": "C",
+    "ourTopic": "folding-and-patterns",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "53",
+    "kind": "MCQ",
+    "category": "numerical",
+    "summary": "8 Jan 2017 is Sunday: weekday of the 65th day from today",
+    "visual": false,
+    "answer": "B",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "54",
+    "kind": "MCQ",
+    "category": "english-comprehension",
+    "summary": "Most logical continuation of a passage on poor citizens' weak clout with politicians",
+    "visual": false,
+    "answer": "C",
+    "ourTopic": "language",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "55",
+    "kind": "MCQ",
+    "category": "logical-reasoning",
+    "summary": "Direction sense: two people walk 60 m apart and 30 m on: straight-line distance between them",
+    "visual": false,
+    "answer": "C",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "56",
+    "kind": "MCQ",
+    "category": "visual-reasoning",
+    "summary": "Figure series M-R of line and hook strokes: pick the figure for R",
+    "visual": true,
+    "answer": "D",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "57",
+    "kind": "MCQ",
+    "category": "numerical",
+    "summary": "Average of P, Q, R is 45; P exceeds it by as much as Q falls short: find R",
+    "visual": false,
+    "answer": "A",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "58",
+    "kind": "MCQ",
+    "category": "english-comprehension",
+    "summary": "Long passage on reading theory: what is the total act of reading",
+    "visual": false,
+    "answer": "C",
+    "ourTopic": "language",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "59",
+    "kind": "MCQ",
+    "category": "logical-reasoning",
+    "summary": "Matchstick triangle growing pattern: sticks needed for shapes 6, 8, 10",
+    "visual": true,
+    "answer": "B",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "60",
+    "kind": "MCQ",
+    "category": "logical-reasoning",
+    "summary": "Balance-scale pictures (football, teddy, pigeon, apple): how many footballs balance a teddy",
+    "visual": true,
+    "answer": "D",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "61",
+    "kind": "MCQ",
+    "category": "english-comprehension",
+    "summary": "Passage on chimps and gorillas lacking syntax: what the author implies",
+    "visual": false,
+    "answer": "B or D (key: either carries equal marks)",
+    "ourTopic": "language",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "62",
+    "kind": "MCQ",
+    "category": "3d-visualisation",
+    "summary": "Which cube results from folding net X (circle, square, half-hatched faces)",
+    "visual": true,
+    "answer": "Key: 2.0 marks given to all candidates (question voided)",
+    "ourTopic": "3d-visualisation",
+    "ourGenerator": "cube-net"
+   },
+   {
+    "qno": "63",
+    "kind": "MCQ",
+    "category": "logical-reasoning",
+    "summary": "Count squares formed by joining 4 dots in a 12-dot plus-shaped grid",
+    "visual": true,
+    "answer": "A",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "64",
+    "kind": "MCQ",
+    "category": "logical-reasoning",
+    "summary": "Minimum straight lines to separate each of 10 scattered stars from the others",
+    "visual": true,
+    "answer": "A or C (key: either carries equal marks)",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "65",
+    "kind": "MCQ",
+    "category": "GK-art-design-history",
+    "summary": "Match a sequence of four figure drawings (Schlemmer-style Bauhaus costume figures) to a keyword set",
+    "visual": true,
+    "answer": "B",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "66",
+    "kind": "MCQ",
+    "category": "visual-reasoning",
+    "summary": "Match four arrow compositions J-M to concepts (deception, growth, entropy, impact)",
+    "visual": true,
+    "answer": "B",
+    "ourTopic": "observation",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "67",
+    "kind": "MCQ",
+    "category": "visual-reasoning",
+    "summary": "Twelve ring and sector pieces: which combinations make two identical circles",
+    "visual": true,
+    "answer": "B",
+    "ourTopic": "folding-and-patterns",
+    "ourGenerator": "none"
+   }
+  ],
+  "subjective": [
+   {
+    "discipline": "common",
+    "qno": "68",
+    "type": "illustration",
+    "summary": "Draw and label facial expressions for any five of six basic emotions: anger, disgust, fear, sadness, surprise, joy",
+    "marks": "10"
+   },
+   {
+    "discipline": "common",
+    "qno": "69",
+    "type": "illustration",
+    "summary": "Use four given abstract strokes (a-d) to draw four recognisable objects with the strokes kept visible; may scale and rotate; caption each",
+    "marks": "10"
+   },
+   {
+    "discipline": "common",
+    "qno": "70",
+    "type": "visual puzzle (drawing)",
+    "summary": "Draw one line on each of two grid figures (A and B) to divide each into two identical parts, in colour pen only",
+    "marks": "5"
+   },
+   {
+    "discipline": "common",
+    "qno": "71",
+    "type": "illustration",
+    "summary": "Using line only, complete a partial ice-cream cart (umbrella, A-board) on a street pavement and draw a 5-year-old girl with her 70-year-old grandfather around it",
+    "marks": "5"
+   }
+  ],
+  "notes": "The Part I instructions say questions 1-67 are MCQ, to be marked on an OMR sheet, with no name written anywhere in the booklet. Part II (booklet DM/82/XVI/II) has drawing questions answered in the booklet. The Part II pages in this PDF show only Q68-71 (booklet pp3-7). Booklet pp1-2, likely the instructions, are not included, so I can't tell whether Part II had more questions. Q70 Fig A's original figure is only partly visible under Silica's grid overlay.\n\nAnswer key: it covers Q1-67. Q30, Q35 and Q62 were voided, with marks given to all candidates. Q11, Q61 and Q64 accept two options each. Q24 accepts all four options. The bonus-mark wording looks like NID's official revised key, but this copy comes through Silica, a coaching institute. Treat the answers as provenance-uncertain rather than official.\n\nThe Part II pages carry Silica's sample solutions and handwritten tips, such as using minimum lines and keeping captions to one or two words. These are coaching advice, not NID's.\n\nRecurring themes:\n- GK on India and the world.\n- Product and visual semantics: matching images to words like emotive or literal, and typographic layouts of \"CUT\".\n- Counting surfaces on isometric solids, three times.\n- Reading comprehension passages about India's poor.\n- Bauhaus and abstract art.\n\nGenerator fit is thin. Only fold-punch-unfold, mirror-water-image, rotation-2d, cube-net and iso-reading (surface counting) map to existing generators. The iso-reading mapping assumes that generator covers face counting."
+ },
+ {
+  "paper": "NID M.Des DAT Prelims 2019 (Silica compilation: Part I CDAT + Part II domain tests for CD, ID, IDDS, TALAD, IT)",
+  "year": 2019,
+  "format": "Coaching compilation (Silica, \"Original Paper Solved by NID Alumni\") of what appear to be scans of the real 2019 NID M.Des DAT Prelims booklets. 64 PDF pages. Part I CDAT (common, booklet code 8M/XX-XIX/I): only booklet pages 3-10 of 12 included (cover, instructions and rough pages missing). 12 questions, 25 marks: Q1 1 mark; Q2-Q9 2 marks each; Q10-Q11 2.5 marks each; Q12 3 marks. Part I is unsolved. Part II domain-specific booklets, each 75 marks, with a candidate's or alumni's handwritten sample answers: Communication Design (1-CD, Q1-5), Industrial Design (2-ID, Q1-6), Interdisciplinary Design Studies (4-IDDS, Q1-7), Textile/Apparel/Lifestyle/Accessory (5-TALAD, Q1-14), IT-Integrated Programmes (3-IT, Q1-6). No duration is stated anywhere.",
+  "isMDes": true,
+  "hasAnswerKey": false,
+  "readable": "good. Part I pages 3-10 have a text layer and render cleanly. Pages 11-64 are scans with no text layer, but every one reads clearly despite the SILICA watermark. Handwriting is legible. No page is unreadable.",
+  "objective": [
+   {
+    "qno": "P1-Q1",
+    "kind": "MCQ",
+    "category": "visual-reasoning",
+    "summary": "Pick the missing box in a series of panels, each with a vertical bar and three stacked symbols (circle, crossed circle, hatched circle, double bar) whose order and side change; 6 options A-F",
+    "visual": true,
+    "answer": "",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "P1-Q2",
+    "kind": "short-answer",
+    "category": "colour",
+    "summary": "Flags of Pakistan and Bhutan shown in greyscale; name each flag's colour scheme from a list (Complementary, Analogous, Monochrome, Primary, Secondary, None)",
+    "visual": true,
+    "answer": "",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "P1-Q3",
+    "kind": "short-answer",
+    "category": "GK-branding",
+    "summary": "Name the brand or company behind each of 4 animal logos (leaping puma, lion, crocodile, leaping jaguar)",
+    "visual": true,
+    "answer": "",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "P1-Q4",
+    "kind": "short-answer",
+    "category": "GK-branding",
+    "summary": "For 4 logo fragments, name the company's domain from Telecommunication, Automobile, Pharmaceutical, Food & Beverages",
+    "visual": true,
+    "answer": "",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "P1-Q5",
+    "kind": "short-answer",
+    "category": "observation",
+    "summary": "Identify 4 vegetable leaves from Lemon, Lady Finger, Bitter gourd, Tomato",
+    "visual": true,
+    "answer": "",
+    "ourTopic": "observation",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "P1-Q6",
+    "kind": "NAT",
+    "category": "visual-reasoning",
+    "summary": "How many copies of an irregular polygon (shape A) tile a larger zig-zag-edged shape (shape B) with no gaps or overlaps",
+    "visual": true,
+    "answer": "",
+    "ourTopic": "logic-and-counting",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "P1-Q7",
+    "kind": "short-answer",
+    "category": "GK-culture",
+    "summary": "Match 4 objects (woven basket, sombrero, draped striped garment, onion-domed cathedral) to Ethiopia, Bhutan, Mexico or Russia",
+    "visual": true,
+    "answer": "",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "P1-Q8",
+    "kind": "short-answer",
+    "category": "GK-art-design-history",
+    "summary": "Name the Indian state of each of 4 folk or wall art images (Gond-like, Madhubani-like, Warli-like, Tanjore-like)",
+    "visual": true,
+    "answer": "",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "P1-Q9",
+    "kind": "short-answer",
+    "category": "GK-art-design-history",
+    "summary": "Match 4 artworks in Set 01 (A-D) to 4 artworks in Set 02 (1-4) by shared visual expression or art movement (surrealism, expressionism, cubism)",
+    "visual": true,
+    "answer": "",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "P1-Q10",
+    "kind": "short-answer",
+    "category": "observation",
+    "summary": "Spot and circle 5 differences between two line drawings of a seated child",
+    "visual": true,
+    "answer": "",
+    "ourTopic": "observation",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "P1-Q11",
+    "kind": "short-answer",
+    "category": "GK-current-affairs",
+    "summary": "Write the UN Sustainable Development Goal shown by each of 5 icons (water drop in glass, infinity loop, gender equality symbol, eye with globe, heartbeat line with heart)",
+    "visual": true,
+    "answer": "",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "ID-Q6",
+    "kind": "short-answer",
+    "category": "GK-design-materials",
+    "summary": "Match the column-1 items (washbasin image, wind turbine image, Surgery, Eames, Snap fit, feather image, Bearing/Friction, folded-sheet tables image, ring-stacking toy image) to column-2 items (buckle image, Marble, fidget spinner image, Modular, Motor skill development, Slip-casting, bamboo image, Electricity, robot arm image, Graphene); 5 marks",
+    "visual": true,
+    "answer": "Solver's handwritten entries, not an official key: 2-F, 3-I, 4-H, 5-C, 6-J, 7-K, 8-A, 9-D, 10-E",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "TALAD-Q1",
+    "kind": "short-answer",
+    "category": "GK-art-design-history",
+    "summary": "Identify a symbol (fanned black stripes) and the country it belongs to or was designed in; 1 mark",
+    "visual": true,
+    "answer": "Solver's handwritten answer: Craftmark, India",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "TALAD-Q2",
+    "kind": "short-answer",
+    "category": "GK-art-design-history",
+    "summary": "In a quote from 'Handmade in India' (Aditi Ranjan & M P Ranjan) about mastery of material, tools and processes, who does 'his or her' refer to; 1 mark",
+    "visual": false,
+    "answer": "Solver's handwritten answer: Author - Aditi Ranjan, M P Ranjan",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "TALAD-Q3",
+    "kind": "MCQ",
+    "category": "GK-textiles",
+    "summary": "Which fibre is not a bast fibre: Jute, Okra, Banana, Milkweed; 1 mark",
+    "visual": false,
+    "answer": "Solver ticked (D) Milkweed",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "TALAD-Q4",
+    "kind": "MCQ",
+    "category": "GK-art-design-history",
+    "summary": "What 'new aesthetics' is: Derrida deconstruction, Foucault order of things, James Bridle blending of virtual and physical, or Kant reasoned judgment; 1 mark",
+    "visual": false,
+    "answer": "Solver ticked (c) blending of virtual and physical by James Bridle",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "TALAD-Q5",
+    "kind": "short-answer",
+    "category": "GK-art-design-history",
+    "summary": "Identify the artist and title of an image of a porcelain urinal; 1 mark",
+    "visual": true,
+    "answer": "Solver's handwritten answer: Fountain by Marcel Duchamp, 1917",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "TALAD-Q6",
+    "kind": "short-answer",
+    "category": "GK-textiles",
+    "summary": "Fill the blank: the certification for textiles with at least 70% organic fibres, given its environmental and social criteria; 1 mark",
+    "visual": false,
+    "answer": "",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "TALAD-Q7",
+    "kind": "MCQ",
+    "category": "GK-business",
+    "summary": "Yes or No: does a GST number apply to a handbag maker with turnover under Rs 10 lakh selling in more than one state; 2 marks",
+    "visual": false,
+    "answer": "Solver ticked No",
+    "ourTopic": "none",
+    "ourGenerator": "none"
+   },
+   {
+    "qno": "TALAD-Q8",
+    "kind": "short-answer",
+    "category": "GK-textiles",
+    "summary": "Match VITUS 3D Scanner, Pantone, WGSN and Heimtextil to: leading home-textile trade fair, trend forecasting company code, system for matching colour, Sizing; 2 marks",
+    "visual": false,
+    "answer": "Solver's handwritten entries: 2-E, 3-D, 4-C, 5-A",
+    "ourTopic": "design-knowledge",
+    "ourGenerator": "none"
+   }
+  ],
+  "subjective": [
+   {
+    "discipline": "common",
+    "qno": "P1-Q12",
+    "type": "pattern continuation drawing",
+    "summary": "Find the pattern in 3 black symmetric line motifs and draw the 4th, in black at the same stroke thickness",
+    "marks": "3"
+   },
+   {
+    "discipline": "Communication Design",
+    "qno": "CD-Q1",
+    "type": "illustration / scenario drawing",
+    "summary": "Draw one scene in which 5 given pictograms (litter bin, fire extinguisher, recycle, no photography, slippery floor) would appear, placed at the right locations, colours and scale",
+    "marks": "20"
+   },
+   {
+    "discipline": "Communication Design",
+    "qno": "CD-Q2A",
+    "type": "essay/writing",
+    "summary": "Gender-equality campaign for your college or organisation: write 5 situations where equality can improve, max 2 sentences each",
+    "marks": "5"
+   },
+   {
+    "discipline": "Communication Design",
+    "qno": "CD-Q2B",
+    "type": "poster",
+    "summary": "Design a poster on one situation from Task A; colour allowed",
+    "marks": "10"
+   },
+   {
+    "discipline": "Communication Design",
+    "qno": "CD-Q3",
+    "type": "scribble completion",
+    "summary": "Complete 5 incomplete scribbles with at most 3 lines each and give each a one-word title",
+    "marks": "15 (3 x 5)"
+   },
+   {
+    "discipline": "Communication Design",
+    "qno": "CD-Q4",
+    "type": "storyboard",
+    "summary": "Trapped in a burning building: show in 3 frames how you save yourself and others",
+    "marks": "15 (5 x 3)"
+   },
+   {
+    "discipline": "Communication Design",
+    "qno": "CD-Q5",
+    "type": "essay/writing",
+    "summary": "Write a story using the sensory qualities of any 4 of 5 pictured objects (speaker, bulb, bell, drum, steaming bowl)",
+    "marks": "10"
+   },
+   {
+    "discipline": "Industrial Design",
+    "qno": "ID-Q1",
+    "type": "alternate uses drawing",
+    "summary": "Draw 5 uses, other than the intended one, for a bottle cap or a toothpick",
+    "marks": "10"
+   },
+   {
+    "discipline": "Industrial Design",
+    "qno": "ID-Q2a",
+    "type": "perspective/view drawing",
+    "summary": "Draw a 3D view of a water bottle and glass shown as a front elevation",
+    "marks": "5"
+   },
+   {
+    "discipline": "Industrial Design",
+    "qno": "ID-Q2b",
+    "type": "perspective/view drawing",
+    "summary": "Redraw in 3D with the bottle at half size and the glass at double size",
+    "marks": "5"
+   },
+   {
+    "discipline": "Industrial Design",
+    "qno": "ID-Q3",
+    "type": "problem identification sketches",
+    "summary": "Sketch and describe 5 problems a person faces drinking a hot beverage from a mug",
+    "marks": "10"
+   },
+   {
+    "discipline": "Industrial Design",
+    "qno": "ID-Q4",
+    "type": "problem-solution",
+    "summary": "Sketch 2 original solutions that wake you up with no chance of falling back asleep",
+    "marks": "15"
+   },
+   {
+    "discipline": "Industrial Design",
+    "qno": "ID-Q5",
+    "type": "product design",
+    "summary": "Design one carrier for a trek holding a water bottle, sandwich, book, phone and shoes: (A) labelled realistic drawing of the product, (B) realistic sketch of it in use",
+    "marks": "25"
+   },
+   {
+    "discipline": "Interdisciplinary Design Studies",
+    "qno": "IDDS-Q1",
+    "type": "image interpretation + writing",
+    "summary": "Interpret a photo-montage (hourglass with melting ice above, a city below) and give a fitting proverb",
+    "marks": "5"
+   },
+   {
+    "discipline": "Interdisciplinary Design Studies",
+    "qno": "IDDS-Q2",
+    "type": "problem-solution (UX concepts)",
+    "summary": "Sketch and explain 2 concepts that improve the user experience on a crowded suburban railway platform shown in a photo",
+    "marks": "15"
+   },
+   {
+    "discipline": "Interdisciplinary Design Studies",
+    "qno": "IDDS-Q3A",
+    "type": "essay/writing",
+    "summary": "Three business ideas to make Khadi a global trend",
+    "marks": "6"
+   },
+   {
+    "discipline": "Interdisciplinary Design Studies",
+    "qno": "IDDS-Q3B",
+    "type": "layout / advertisement",
+    "summary": "Show one Khadi idea as an advertisement for an international magazine",
+    "marks": "4"
+   },
+   {
+    "discipline": "Interdisciplinary Design Studies",
+    "qno": "IDDS-Q4A",
+    "type": "essay/writing",
+    "summary": "List the factors IKEA should consider to launch stores in Somnath, Madurai, Amritsar and Varanasi",
+    "marks": "4"
+   },
+   {
+    "discipline": "Interdisciplinary Design Studies",
+    "qno": "IDDS-Q4B",
+    "type": "diagram",
+    "summary": "Draw a launch-plan diagram for IKEA in any 2 of those cities",
+    "marks": "6"
+   },
+   {
+    "discipline": "Interdisciplinary Design Studies",
+    "qno": "IDDS-Q5",
+    "type": "storyboard + writing",
+    "summary": "From 25 given icons, pick 12 and draw them in story order (Task A), then write the story (Task B)",
+    "marks": "15 (6 + 9)"
+   },
+   {
+    "discipline": "Interdisciplinary Design Studies",
+    "qno": "IDDS-Q6",
+    "type": "illustration",
+    "summary": "Draw a family (father, mother, 2 children under 10) choosing products from a display rack, using a given shopping-cart image as reference",
+    "marks": "10"
+   },
+   {
+    "discipline": "Interdisciplinary Design Studies",
+    "qno": "IDDS-Q7",
+    "type": "essay/writing",
+    "summary": "Describe the business potential for a company launching a pressure cooker designed for Below Poverty Line users",
+    "marks": "10"
+   },
+   {
+    "discipline": "Textile, Apparel, Lifestyle and Accessory Design",
+    "qno": "TALAD-Q9",
+    "type": "essay/writing",
+    "summary": "Explain how the waterless dyeing method works and its impact on a specific design",
+    "marks": "2"
+   },
+   {
+    "discipline": "Textile, Apparel, Lifestyle and Accessory Design",
+    "qno": "TALAD-Q10",
+    "type": "essay/writing",
+    "summary": "Explain 3 innovative materials inspired by biomimicry",
+    "marks": "3"
+   },
+   {
+    "discipline": "Textile, Apparel, Lifestyle and Accessory Design",
+    "qno": "TALAD-Q11",
+    "type": "drawing completion",
+    "summary": "Complete 3 given partial drawings (a woven hat-like form) into 3 distinct objects, each with a title",
+    "marks": "15"
+   },
+   {
+    "discipline": "Textile, Apparel, Lifestyle and Accessory Design",
+    "qno": "TALAD-Q12",
+    "type": "sequential drawing / metamorphosis",
+    "summary": "Draw frames 2-4 transforming a rotary telephone (frame 1) into a stingray (frame 5)",
+    "marks": "15"
+   },
+   {
+    "discipline": "Textile, Apparel, Lifestyle and Accessory Design",
+    "qno": "TALAD-Q13",
+    "type": "problem-solution",
+    "summary": "Highway widening through rock cutting, with workers showered by rock flakes and sand in harsh sun: (A) visually represent the scenario, (B) suggest 2 solutions",
+    "marks": "15 (5 + 10)"
+   },
+   {
+    "discipline": "Textile, Apparel, Lifestyle and Accessory Design",
+    "qno": "TALAD-Q14",
+    "type": "concept model / essay",
+    "summary": "Read a passage on Ruskin, Gandhi and Sarvodaya plus an image of a robot hand on a laptop; express your understanding as a model balancing text and image",
+    "marks": "15"
+   },
+   {
+    "discipline": "Information Technology-Integrated Programmes",
+    "qno": "IT-Q1",
+    "type": "essay/writing",
+    "summary": "Give 3 arguments on who should own a dead user's social media content and what should happen to the account",
+    "marks": "15"
+   },
+   {
+    "discipline": "Information Technology-Integrated Programmes",
+    "qno": "IT-Q2",
+    "type": "product redesign / concept illustration",
+    "summary": "Illustrate and describe a 'smart horn' that cuts honking noise, for 2-wheelers, 4-wheelers or commercial vehicles",
+    "marks": "15"
+   },
+   {
+    "discipline": "Information Technology-Integrated Programmes",
+    "qno": "IT-Q3",
+    "type": "symbol/logo",
+    "summary": "Choose a YouTube channel theme and give reasons; design its logo and tagline",
+    "marks": "15"
+   },
+   {
+    "discipline": "Information Technology-Integrated Programmes",
+    "qno": "IT-Q4",
+    "type": "problem-solution",
+    "summary": "Illustrate a new way for an elderly person to take a selfie on a smartphone and share it with loved ones",
+    "marks": "10"
+   },
+   {
+    "discipline": "Information Technology-Integrated Programmes",
+    "qno": "IT-Q5",
+    "type": "infographic",
+    "summary": "Turn a news report of the Amritsar Dussehra train accident into an infographic",
+    "marks": "10"
+   },
+   {
+    "discipline": "Information Technology-Integrated Programmes",
+    "qno": "IT-Q6",
+    "type": "problem-solution",
+    "summary": "Smartphone voting in India: describe 3 challenges and show solutions",
+    "marks": "10"
+   }
+  ],
+  "notes": "Page map:\n- p1-2: covers.\n- p3-10: Part I CDAT, typeset, unsolved.\n- p11-13: Part II cover and Communication Design (CD) divider.\n- p14-19: CD.\n- p20: Industrial Design (ID) divider.\n- p21-31: ID.\n- p32: divider titled 'Textile, Apparel, Lifestyle and Accessory Design'. It is mislabelled: the pages after it are the 4-IDDS (Interdisciplinary Design Studies) booklet.\n- p33-44: IDDS.\n- p45: real TALAD divider.\n- p46-54: TALAD.\n- p55: IT-Integrated divider.\n- p56-64: IT.\n\nUnnumbered pages: p37 is Silica-added 'Guidelines/Tips' with thumbnails for the Khadi question. p60 is a guidelines and thumbnails page for the IT smart-horn question, labelled 'Page 6 of 12', which duplicates the real p6.\n\nAnswers:\n- Part I has no answers.\n- Part II holds one candidate's or alumni's handwritten sample responses. They are not official, and some look doubtful (for example TALAD-Q2 'author', and ID-Q6 pairing 3-I and 4-H).\n- Objective answers recorded above are only those the document itself marks with ticks or handwriting. TALAD-Q6 is left blank.\n\nBooklet instructions repeat 'Do not write your name anywhere in the booklet' (disqualification). No time limits are given.\n\nRecurring themes:\n- GK on logos, brands and identity; Indian folk art by state; art movements; UN SDG icons; world cultural objects.\n- Visual reasoning: series completion, tiling count, spot the difference.\n- Part II: pictogram scenes, posters, scribble completion, storyboards, alternate uses, Indian everyday problems (crowded local train platforms, BPL pressure cooker, highway workers, honking), infographic from a news event.\n\nThe Part I format (written short answers, 25 marks) differs from CEED Part A's computer MCQ/MSQ/NAT. Only P1-Q1 (series MCQ) and P1-Q6 (tiling count NAT) are close to CEED-style visual items, and no existing generator covers either. P1-Q1 is nearest to matrix-completion but is a linear series.\n\nThe document looks authentic: real booklet codes (8M, 1-CD, 2-ID, 3-IT, 4-IDDS, 5-TALAD /XX-XIX/I), with page-of-12/16 footers and section marks.\n\nRendered pages: /private/tmp/claude-501/-Users-r1ckrck-Documents-Projects-pencil-down/51a5efe4-b615-4cd7-98f4-ad52c031d642/scratchpad/nid-pages/silica-mdes-2019/"
+ }
+]

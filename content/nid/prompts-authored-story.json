@@ -1,0 +1,307 @@
+[
+  {
+    "id": "nid-a-story-01",
+    "source": "authored",
+    "origin": null,
+    "type": "story",
+    "title": "Five things on a tiffin shelf",
+    "text": "A small eatery near a bus stand in Nashik has a shelf behind the counter. On it today: a steel three-tier tiffin carrier, a torn paper kite, a bicycle bell, a half-empty jar of mango pickle and a used railway ticket.\n\n(a) Write a story of 150 to 200 words, with a title, in which all five objects matter to what happens. None may appear only as decoration.\n(b) Choose the single best scene from your story and draw it in a frame about 15 cm × 12 cm. At least three of the five objects must be visible.\n(c) Write a one-line caption for the drawing that does not repeat the title.",
+    "rules": [
+      "Pencil or pen only",
+      "Colour optional, not marked",
+      "Story 150–200 words",
+      "All five objects used",
+      "1 frame, about 15 cm × 12 cm"
+    ],
+    "criteria": [
+      {
+        "name": "Story idea and structure",
+        "marks": 6
+      },
+      {
+        "name": "Use of all five objects",
+        "marks": 4
+      },
+      {
+        "name": "Choice and drawing of the scene",
+        "marks": 7
+      },
+      {
+        "name": "Title and caption",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-a-story-02",
+    "source": "authored",
+    "origin": null,
+    "type": "story",
+    "title": "Ceiling fan and air cooler, first hot day",
+    "text": "It is the first really hot afternoon of April in a two-room flat in Jaipur. The family has just bought a new air cooler and placed it on the floor, right under the old ceiling fan. The fan has been there for eighteen years.\n\n(a) Write the conversation between the ceiling fan and the air cooler, 10 to 12 lines, ending with a line that surprises the reader.\n(b) In one frame, illustrate the room at the moment of the conversation's last line, with at least one family member present who cannot hear it.\n(c) In under 40 words, say how your drawing shows which of the two is winning the argument.",
+    "rules": [
+      "Pencil or pen only",
+      "Colour optional, not marked",
+      "Conversation 10–12 lines",
+      "1 frame",
+      "Write-up under 40 words"
+    ],
+    "criteria": [
+      {
+        "name": "Character and voice of each object",
+        "marks": 6
+      },
+      {
+        "name": "Ending line",
+        "marks": 3
+      },
+      {
+        "name": "Illustration of the room and moment",
+        "marks": 8
+      },
+      {
+        "name": "Explanation",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-a-story-03",
+    "source": "authored",
+    "origin": null,
+    "type": "story",
+    "title": "A creature for the city's rooftops",
+    "text": "Imagine a creature that is part pressure cooker, part Great Indian Bustard (a tall, heavy, long-legged grassland bird that is now rare) and part money plant. It has started living on the rooftops of a crowded city neighbourhood.\n\n(a) Draw the creature twice: once at rest, once in action. Make clear which part comes from each source.\n(b) Give it a name and write under 80 words on where it sleeps, what it eats and what it does at 6 a.m.\n(c) Draw one scene of the first time a person on the next rooftop sees it.",
+    "rules": [
+      "Pencil or pen only",
+      "Colour optional, not marked",
+      "2 views of the creature, 1 scene",
+      "Write-up under 80 words"
+    ],
+    "criteria": [
+      {
+        "name": "Blend of the three sources",
+        "marks": 6
+      },
+      {
+        "name": "Drawing at rest and in action",
+        "marks": 5
+      },
+      {
+        "name": "Name and description",
+        "marks": 3
+      },
+      {
+        "name": "Encounter scene",
+        "marks": 6
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-a-story-04",
+    "source": "authored",
+    "origin": null,
+    "type": "story",
+    "title": "A monsoon day, told by an umbrella",
+    "text": "A black umbrella is left behind on a crowded Mumbai local train at 8:10 in the morning. By night it has passed through several hands.\n\nTell its day from the umbrella's point of view. The umbrella cannot move by itself; only people move it.\n\n(a) Draw 4 frames showing four moments of its day. Each frame must be drawn from where the umbrella is, so the reader sees what the umbrella sees.\n(b) Write the story in the first person, as the umbrella, in under 150 words.\n(c) Give the story a title.",
+    "rules": [
+      "Pencil or pen only",
+      "Colour optional, not marked",
+      "4 frames, each from the umbrella's point of view",
+      "Story under 150 words, first person"
+    ],
+    "criteria": [
+      {
+        "name": "Point of view held in every frame",
+        "marks": 6
+      },
+      {
+        "name": "Sequence and change across the day",
+        "marks": 5
+      },
+      {
+        "name": "Written story and voice",
+        "marks": 6
+      },
+      {
+        "name": "Title",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-a-story-05",
+    "source": "authored",
+    "origin": null,
+    "type": "story",
+    "title": "Between two given lines",
+    "text": "Your story must begin with this line:\n\n*\"Ajji's hearing aid stopped working on the morning of her granddaughter's wedding.\"*\n\nand end with this line:\n\n*\"She heard every word that mattered.\"*\n\n(a) Write the story between these two lines in 150 to 200 words. Do not change either line.\n(b) Draw 4 frames showing the four key moments of the story, in order.\n(c) Give the story a title of under five words.",
+    "rules": [
+      "Pencil or pen only",
+      "Colour optional, not marked",
+      "First and last lines unchanged",
+      "Story 150–200 words",
+      "4 frames",
+      "Title under five words"
+    ],
+    "criteria": [
+      {
+        "name": "Story that earns the last line",
+        "marks": 7
+      },
+      {
+        "name": "Choice of key moments",
+        "marks": 4
+      },
+      {
+        "name": "Drawing of the frames",
+        "marks": 6
+      },
+      {
+        "name": "Title",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-a-story-06",
+    "source": "authored",
+    "origin": null,
+    "type": "story",
+    "title": "A story for a reader who cannot read",
+    "text": "An anganwadi teacher in a village in Odisha wants a picture story for her group of four-year-olds. None of them can read yet. The story: a family's goat goes missing on market day and comes home on its own by evening.\n\n(a) Tell the story in 6 frames with no words, letters or numbers anywhere in the drawings.\n(b) In under 50 words, written for the teacher, explain how a child will know the order of the frames and that time has passed, without any text.",
+    "rules": [
+      "Pencil or pen only",
+      "Colour optional, not marked",
+      "6 frames",
+      "No words, letters or numbers inside the frames",
+      "Note under 50 words"
+    ],
+    "criteria": [
+      {
+        "name": "Story readable without text",
+        "marks": 5
+      },
+      {
+        "name": "Showing time and order visually",
+        "marks": 4
+      },
+      {
+        "name": "Drawing suited to a four-year-old",
+        "marks": 4
+      },
+      {
+        "name": "Note to the teacher",
+        "marks": 2
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-a-story-07",
+    "source": "authored",
+    "origin": null,
+    "type": "story",
+    "title": "The last bus of the night",
+    "text": "A conductor works the last city bus of the night, from the railway station to the depot. There are only three passengers when it starts, and none when it ends.\n\n(a) Write a story of 120 to 150 words about this trip. Use no dialogue.\n(b) Draw the inside of the bus at the turning point of your story. Show where the light comes from.\n(c) Draw the same moment again, this time seen from the road outside the bus.",
+    "rules": [
+      "Pencil or pen only",
+      "Colour optional, not marked",
+      "Story 120–150 words, no dialogue",
+      "2 drawings of the same moment"
+    ],
+    "criteria": [
+      {
+        "name": "Story and its turning point",
+        "marks": 6
+      },
+      {
+        "name": "Interior scene and light",
+        "marks": 5
+      },
+      {
+        "name": "Second viewpoint",
+        "marks": 5
+      },
+      {
+        "name": "Consistency between the two drawings",
+        "marks": 4
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-a-story-08",
+    "source": "authored",
+    "origin": null,
+    "type": "story",
+    "title": "Three pairs of shoes, no faces",
+    "text": "In a government school in Kerala, children leave their footwear outside the classroom door. On the morning of the annual exam, three pairs sit side by side: new black school shoes, older sandals handed down from an elder brother, and a pair of blue rubber slippers.\n\n(a) Write a story of under 120 words about how the exam day goes for the three children, told only through what happens to their footwear. Do not describe the children directly.\n(b) In one frame, illustrate the doorway scene. Give each pair a clear character, but do not draw eyes, mouths or faces. They must still look like ordinary footwear.\n(c) In under 40 words, explain how you showed character without faces.",
+    "rules": [
+      "Pencil or pen only",
+      "Colour optional, not marked",
+      "Story under 120 words",
+      "1 frame",
+      "No eyes, mouths or faces on the footwear",
+      "Write-up under 40 words"
+    ],
+    "criteria": [
+      {
+        "name": "Story told through the footwear",
+        "marks": 5
+      },
+      {
+        "name": "Character shown without faces",
+        "marks": 7
+      },
+      {
+        "name": "Scene composition",
+        "marks": 5
+      },
+      {
+        "name": "Explanation",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-a-story-09",
+    "source": "authored",
+    "origin": null,
+    "type": "story",
+    "title": "One kitchen window, three mornings",
+    "text": "A kitchen window in a small town in Punjab looks onto the same lane. A woman stands at it on three mornings: as a girl of 12, as a mother of 35, and as a grandmother of 60.\n\n(a) Draw 3 frames from the same viewpoint, one for each morning. Change the lane, the window and the objects on the sill to show how life around her has changed.\n(b) Write a story of under 120 words that connects the three mornings.\n(c) List 5 details you changed between the frames and what each one tells the viewer, one line each.",
+    "rules": [
+      "Pencil or pen only",
+      "Colour optional, not marked",
+      "3 frames, same viewpoint",
+      "Story under 120 words",
+      "5 details listed"
+    ],
+    "criteria": [
+      {
+        "name": "Change shown through detail",
+        "marks": 6
+      },
+      {
+        "name": "Drawing and consistent viewpoint",
+        "marks": 6
+      },
+      {
+        "name": "Story linking the mornings",
+        "marks": 5
+      },
+      {
+        "name": "List of details",
+        "marks": 3
+      }
+    ],
+    "images": []
+  }
+]

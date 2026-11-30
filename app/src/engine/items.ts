@@ -1,6 +1,6 @@
 // Resolves served item ids to display payloads and answer keys. Generated ids read their stored snapshot.
 import type { Content } from "../content/load";
-import type { Answer, Format, Option, PartBPrompt, Topic } from "../content/types";
+import type { Answer, Format, NidPrompt, Option, PartBPrompt, Topic } from "../content/types";
 import { OPTIONS } from "../content/types";
 import { type SnapshotCtx, generatedQuestion } from "./snapshots";
 
@@ -81,16 +81,23 @@ export function questionKey(
   return g ? { answer: g.answer, explanation: g.explanation, answerStatus: "constructed" } : null;
 }
 
-export function promptPayload(p: PartBPrompt) {
+export function promptPayload(p: PartBPrompt | NidPrompt) {
+  const nid = "type" in p;
   return {
     id: p.id,
     source: p.source,
-    slot: p.slot,
+    exam: nid ? ("NID" as const) : ("CEED" as const),
+    slot: nid ? p.type : p.slot, // CEED slot or NID type
     title: p.title,
     text: p.text,
     rules: p.rules,
     criteria: p.criteria,
-    images: p.images.map((i) => ({ url: `/content/part-b/${i.path}`, alt: i.alt })),
+    images: p.images.map((i) => ({ url: `/content/${nid ? "nid" : "part-b"}/${i.path}`, alt: i.alt })),
     year: p.origin?.year ?? null,
   };
+}
+
+/** A Part B engine prompt by id, from the CEED pool or the NID pool. */
+export function promptRecord(ctx: { content: Content }, id: string): PartBPrompt | NidPrompt | undefined {
+  return ctx.content.promptById.get(id) ?? ctx.content.nidPromptById.get(id);
 }

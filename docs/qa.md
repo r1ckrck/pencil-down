@@ -70,6 +70,15 @@ FIXED = failed on first check, corrected, re-verified. Commands run in `app/`; t
 | Reread 60 / 30 / 15 s then none; refused after the budget; recorded; clock runs through it | PASS | `session-b.test.ts › hiding … Reread`, `› Hard at the 22-min budget`; e2e Hard drill |
 | Step bar labels are visible text at 360 px | PASS | e2e Easy drill (phone project, 360 px): every bar name visible |
 
+## NID Prelims
+
+| Criterion | Status | Evidence |
+|---|---|---|
+| ≥ 30 real recollections and ≥ 8 authored per type; valid, Indian settings, 0 banned | PASS | 150 prompts (69 real, 81 authored; 12–20 per type) in `content/nid/`, written and then reviewed per file; `validate:content` clean |
+| Full paper: read-all 6, six distinct types × 28 min, 180 min; single question 28 min; script to the second | PASS | `session-nid.test.ts` (paper shape, forced steps at 2/9/10 min, 28-min end); e2e NID paper |
+| NID never appears in CEED screens, queries or counts, and the reverse | PASS | `session-nid.test.ts › NID and CEED stay apart` (history, dashboards, Today habits and 7-day numbers, least-practised slot); e2e NID question (CEED Progress has no NID row; NID toggle shows it; CEED results URL redirects) |
+| Nav: CEED Part A, CEED Part B, NID; Progress CEED / NID toggle | PASS | e2e nav and Progress toggle at 360 and 1440 px; phone walk (accent ≤ 1 per screen) |
+
 ## App
 
 | Criterion | Status | Evidence |

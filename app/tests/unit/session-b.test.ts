@@ -372,7 +372,7 @@ describe("Part B mock: read-all, then one question per screen", () => {
     const st = state(ctx, s.id, 116 * M);
     expect(st.partB!.currentPos).toBeNull();
     st.partB!.attempts.forEach((a) =>
-      expect(a).toMatchObject({ progress: "out", autoCommitted: true, secondsToCommit: commitMin[a.slot] * 60, usedMs: 22 * M }),
+      expect(a).toMatchObject({ progress: "out", autoCommitted: true, secondsToCommit: commitMin[a.slot as keyof typeof commitMin] * 60, usedMs: 22 * M }),
     );
     expect(st.session.status).toBe("live");
     expect(state(ctx, s.id, 120 * M).session.status).toBe("completed");

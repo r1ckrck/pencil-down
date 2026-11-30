@@ -25,7 +25,7 @@ export type BHubData = {
   photos: number;
 };
 
-function Section({ index, title, note, id, children }: { index: string; title: string; note: ReactNode; id?: string; children: ReactNode }) {
+export function Section({ index, title, note, id, children }: { index: string; title: string; note: ReactNode; id?: string; children: ReactNode }) {
   return (
     <section id={id} className="grid scroll-mt-8 gap-4 border-t border-hairline py-8 first:border-t-0 first:pt-0 md:grid-cols-[200px_1fr] md:gap-8">
       <div className="flex flex-col gap-2">

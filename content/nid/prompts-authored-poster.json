@@ -1,0 +1,307 @@
+[
+  {
+    "id": "nid-a-poster-01",
+    "source": "authored",
+    "origin": null,
+    "type": "poster",
+    "title": "Footbridge, not the tracks",
+    "text": "Every morning at a busy suburban railway station, office-goers jump down from the platform and cross the tracks to save two minutes instead of climbing the footbridge.\n\n(a) Write three possible headlines for a poster that stops them, each under six words. Circle the one you choose.\n(b) Design the poster in an A4 portrait frame. It will hang at the foot of the platform stairs, so it must be read in the time it takes to walk past it.\n(c) In under 60 words, explain why your image will work on a commuter who is already late.",
+    "rules": [
+      "Pencil or pen only",
+      "Colour optional, not marked",
+      "Headline under six words",
+      "Write-up under 60 words"
+    ],
+    "criteria": [
+      {
+        "name": "Headline and message",
+        "marks": 4
+      },
+      {
+        "name": "Visual idea",
+        "marks": 5
+      },
+      {
+        "name": "Layout and legibility at a glance",
+        "marks": 3
+      },
+      {
+        "name": "Reasoning in the write-up",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-a-poster-02",
+    "source": "authored",
+    "origin": null,
+    "type": "poster",
+    "title": "Three posts for the society tank",
+    "text": "It is May. The overhead tank in a 60-flat housing society in a hot city runs dry by 4 pm every day. The residents' committee wants to post on the society WhatsApp group to get families to use less water.\n\n(a) Design three square posts that work as a series, one each for the morning, afternoon and night. Each post has one image and a line of text under ten words.\n(b) Draw a small common mark or character that ties the three posts together, and show it on all three.\n(c) In under 80 words, say which household habit each post targets and why you put it at that time of day.",
+    "rules": [
+      "Pencil or pen only",
+      "Colour optional, not marked",
+      "3 square frames",
+      "Text under ten words per post",
+      "Write-up under 80 words"
+    ],
+    "criteria": [
+      {
+        "name": "Choice of habits and timing",
+        "marks": 5
+      },
+      {
+        "name": "Visual idea in each post",
+        "marks": 6
+      },
+      {
+        "name": "Consistency across the series",
+        "marks": 5
+      },
+      {
+        "name": "Clarity of the text",
+        "marks": 4
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-a-poster-03",
+    "source": "authored",
+    "origin": null,
+    "type": "poster",
+    "title": "ORS poster for a health sub-centre",
+    "text": "Mothers bring small children with loose motions to a primary health sub-centre in a village. Many do not know how to make ORS (oral rehydration solution) at home, and some cannot read well.\n\n(a) Show the making of ORS at home as a four-step strip inside a single poster: clean water, the packet, mixing, giving it in small sips. Use pictures first, numbers second, words last.\n(b) Add a headline of under six words, in English or Hindi written in Roman letters.\n(c) In under 60 words, say where on the sub-centre wall you would place the poster and why.",
+    "rules": [
+      "Pencil or pen only",
+      "Colour optional, not marked",
+      "One A3 portrait frame with 4 steps inside it",
+      "Headline under six words",
+      "Write-up under 60 words"
+    ],
+    "criteria": [
+      {
+        "name": "Steps readable without words",
+        "marks": 5
+      },
+      {
+        "name": "Headline",
+        "marks": 3
+      },
+      {
+        "name": "Layout and order",
+        "marks": 4
+      },
+      {
+        "name": "Placement reasoning",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-a-poster-04",
+    "source": "authored",
+    "origin": null,
+    "type": "poster",
+    "title": "Library poster: an elephant and a clock",
+    "text": "A municipal school library is losing books because children keep them for months. Design a poster for the library door asking children of classes 4 to 7 to return books on time.\n\n(a) Make three thumbnail sketches of different ideas. Each must include an elephant and a clock.\n(b) Develop one thumbnail into the final poster with a title of under five words.\n(c) Write one line, under 15 words, that the librarian can read out in the morning assembly to go with the poster.",
+    "rules": [
+      "Pencil or pen only",
+      "Colour allowed",
+      "Must include an elephant and a clock",
+      "Title under five words",
+      "Assembly line under 15 words",
+      "3 thumbnails, 1 final poster"
+    ],
+    "criteria": [
+      {
+        "name": "Range across thumbnails",
+        "marks": 4
+      },
+      {
+        "name": "Use of the two given objects",
+        "marks": 5
+      },
+      {
+        "name": "Final poster composition",
+        "marks": 4
+      },
+      {
+        "name": "Title and assembly line",
+        "marks": 2
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-a-poster-05",
+    "source": "authored",
+    "origin": null,
+    "type": "poster",
+    "title": "Wedding food, told by a grain of rice",
+    "text": "At a large wedding dinner in a banquet hall, plates go into the bin half full. Design a poster for the buffet counter, told entirely from the point of view of a single grain of rice.\n\n(a) Write the grain's message to the guest in first person, under 40 words. Pick the most important line from it as the headline.\n(b) Draw the poster in an A4 portrait frame. The grain must be the main character, and the guest must never be shown as a villain.\n(c) In under 60 words, say why a light tone works better than guilt at a celebration.",
+    "rules": [
+      "Pencil or pen only",
+      "Colour optional, not marked",
+      "Told in first person by a grain of rice",
+      "Message under 40 words",
+      "Write-up under 60 words"
+    ],
+    "criteria": [
+      {
+        "name": "Point of view held throughout",
+        "marks": 5
+      },
+      {
+        "name": "Tone suited to the occasion",
+        "marks": 5
+      },
+      {
+        "name": "Visual idea and composition",
+        "marks": 6
+      },
+      {
+        "name": "Write-up",
+        "marks": 4
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-a-poster-06",
+    "source": "authored",
+    "origin": null,
+    "type": "poster",
+    "title": "Three posts for a cycle repair shop",
+    "text": "An old cycle repair shop near a metro station in a big city wants office-goers to cycle the last two kilometres to work instead of taking an auto. The owner has a phone and an Instagram page.\n\n(a) List four reasons an office-goer gives for not cycling. Pick three.\n(b) Design three Instagram posts, one answering each reason, with a caption of under 15 words for each.\n(c) Design a profile picture for the shop's page that would still read at the size of a coin.",
+    "rules": [
+      "Pencil or pen only",
+      "Colour optional, not marked",
+      "3 square posts",
+      "Captions under 15 words each"
+    ],
+    "criteria": [
+      {
+        "name": "Insight into the user's objections",
+        "marks": 4
+      },
+      {
+        "name": "Posts that answer them",
+        "marks": 6
+      },
+      {
+        "name": "Captions",
+        "marks": 2
+      },
+      {
+        "name": "Profile mark at small size",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-a-poster-07",
+    "source": "authored",
+    "origin": null,
+    "type": "poster",
+    "title": "Poster on the back of an auto-rickshaw",
+    "text": "Your poster will be painted on the back of an auto-rickshaw, the panel below the rear window: a wide, short strip about three times as wide as it is tall. The message asks pillion riders on two-wheelers to wear a helmet too. The rider behind sees it for about three seconds at a traffic signal.\n\n(a) Draw two versions of the strip in the given proportion: one led by an image, one led by words. Use no more than seven words on either.\n(b) Choose one, and draw the back of the auto-rickshaw with the strip in place, as seen from a scooter behind it.\n(c) In under 50 words, say what you removed to make it readable in three seconds.",
+    "rules": [
+      "Pencil or pen only",
+      "Colour optional, not marked",
+      "Strip in a 3:1 proportion",
+      "No more than seven words on the strip",
+      "Write-up under 50 words"
+    ],
+    "criteria": [
+      {
+        "name": "Message reads in three seconds",
+        "marks": 5
+      },
+      {
+        "name": "Use of the long, short format",
+        "marks": 4
+      },
+      {
+        "name": "Drawing of the auto-rickshaw in context",
+        "marks": 3
+      },
+      {
+        "name": "Reasoning in the write-up",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-a-poster-08",
+    "source": "authored",
+    "origin": null,
+    "type": "poster",
+    "title": "Hostel poster: an owl and a charger",
+    "text": "In a college hostel, students scroll on their phones until 3 am and then miss morning lectures. The warden wants a poster for the corridor next to the phone-charging points.\n\n(a) Write three headlines under six words each: one funny, one serious, one a question. Circle your choice.\n(b) Design the poster. It must include an owl and a phone charger.\n(c) Design a small sticker, built from the same idea and carrying under three words, that a student could stick on a charger.",
+    "rules": [
+      "Pencil or pen only",
+      "Colour allowed",
+      "Must include an owl and a phone charger",
+      "Headlines under six words",
+      "1 poster, 1 sticker"
+    ],
+    "criteria": [
+      {
+        "name": "Headline options",
+        "marks": 3
+      },
+      {
+        "name": "Use of the two given objects",
+        "marks": 5
+      },
+      {
+        "name": "Poster composition",
+        "marks": 4
+      },
+      {
+        "name": "Sticker as a spin-off",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-a-poster-09",
+    "source": "authored",
+    "origin": null,
+    "type": "poster",
+    "title": "A poster on a dentist's ceiling",
+    "text": "A small dental clinic in a town wants a poster on the ceiling above the dental chair. The patient lies on their back and looks straight up for about 20 seconds while the dentist gets ready. The message is to brush at night, not only in the morning.\n\n(a) Sketch the patient's view from the chair: what they see around the poster, and how close it is.\n(b) Design the poster for that view. The patient may be a child of eight or a grandmother of seventy, so it must work for both.\n(c) In under 60 words, say how the lying-down position and the nervous moment changed your design.",
+    "rules": [
+      "Pencil or pen only",
+      "Colour optional, not marked",
+      "Viewed from directly below, lying down",
+      "Must work for ages 8 and 70",
+      "Write-up under 60 words"
+    ],
+    "criteria": [
+      {
+        "name": "Use of the unusual viewpoint",
+        "marks": 5
+      },
+      {
+        "name": "Message for both users",
+        "marks": 4
+      },
+      {
+        "name": "Poster composition",
+        "marks": 3
+      },
+      {
+        "name": "Reasoning in the write-up",
+        "marks": 3
+      }
+    ],
+    "images": []
+  }
+]

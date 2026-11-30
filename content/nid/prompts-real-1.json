@@ -1,0 +1,981 @@
+[
+  {
+    "id": "nid-2016-bold-character",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2016,
+      "recalledBy": "NID booklet (Silica reprint)",
+      "adapted": true
+    },
+    "type": "problem-solution",
+    "title": "A bold character and its three challenges",
+    "text": "Choose one of the three characters below. Each is bold and sets out to do something difficult.\n\n1. A glass, half full of water, that goes looking for more water.\n2. A circle that is forced to share its space with a triangle.\n3. A little girl in a busy city lane who meets a lioness that has lost her way.\n\n(a) Write three challenges your character faces, one line each.\n(b) For each challenge, sketch a solution and label it. Three sketches in total.\n(c) In under 40 words, say which solution you would try first and why.",
+    "rules": [
+      "Pencil or pen only",
+      "One character only",
+      "3 challenges, 3 solution sketches",
+      "Write-up under 40 words"
+    ],
+    "criteria": [
+      {
+        "name": "Insight in the challenges",
+        "marks": 4
+      },
+      {
+        "name": "Originality of the solutions",
+        "marks": 5
+      },
+      {
+        "name": "Clarity of the sketches",
+        "marks": 3
+      },
+      {
+        "name": "Reasoning in the write-up",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2016-healthy-diet-poster",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2016,
+      "recalledBy": "NID booklet (Silica reprint)",
+      "adapted": true
+    },
+    "type": "poster",
+    "title": "Healthy diet: burger and tortoise",
+    "text": "Design a poster that persuades college students to eat a healthy diet. The poster must include a burger and a tortoise.\n\n(a) Draw three thumbnail layouts, each about 5 cm wide.\n(b) Develop one of them into the final poster in an A4 portrait frame. Give it an English title of fewer than six words.\n(c) Under the poster, write one line on what the tortoise stands for.",
+    "rules": [
+      "Pencil or pen only",
+      "Colour optional, not marked",
+      "Burger and tortoise must both appear",
+      "Title in English, under six words",
+      "3 thumbnails, 1 final poster"
+    ],
+    "criteria": [
+      {
+        "name": "Idea and message",
+        "marks": 5
+      },
+      {
+        "name": "Use of the burger and the tortoise",
+        "marks": 4
+      },
+      {
+        "name": "Layout and hierarchy",
+        "marks": 3
+      },
+      {
+        "name": "Title",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2016-hybrid-creature",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2016,
+      "recalledBy": "NID booklet (Silica reprint)",
+      "adapted": true
+    },
+    "type": "story",
+    "title": "Part human, part species, part vehicle",
+    "text": "Imagine a creature that is part human, part an endangered plant or animal of India, and part a vehicle. It cannot decide whether to travel to the past or to the future.\n\n(a) In a single frame, draw the creature at the moment it has to make this choice. Label which parts come from the human, the species and the vehicle.\n(b) Give the creature a name and write, in under 80 words, what it decides and why.",
+    "rules": [
+      "Pencil or pen only",
+      "Colour optional, not marked",
+      "Single frame",
+      "Write-up under 80 words"
+    ],
+    "criteria": [
+      {
+        "name": "Imagination in the hybrid",
+        "marks": 5
+      },
+      {
+        "name": "Drawing quality",
+        "marks": 4
+      },
+      {
+        "name": "Expression of the dilemma",
+        "marks": 3
+      },
+      {
+        "name": "Writing",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2017-five-emotions",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2017,
+      "recalledBy": "NID booklet (Silica reprint)",
+      "adapted": true
+    },
+    "type": "symbols",
+    "title": "One face, five emotions",
+    "text": "Six basic emotions are anger, disgust, fear, sadness, surprise and joy.\n\n(a) Draw the face of the same person showing any five of them, one face per box, five boxes. Label each face with its emotion.\n(b) Under each face, write one everyday moment that could cause it, one line each.",
+    "rules": [
+      "Pencil or pen only",
+      "5 faces of the same person",
+      "Label each emotion",
+      "One line per moment"
+    ],
+    "criteria": [
+      {
+        "name": "Accuracy of the expressions",
+        "marks": 6
+      },
+      {
+        "name": "Consistency of the face",
+        "marks": 3
+      },
+      {
+        "name": "Line quality",
+        "marks": 3
+      },
+      {
+        "name": "Fit of the moments",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2017-four-strokes",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2017,
+      "recalledBy": "NID booklet (Silica reprint)",
+      "adapted": true
+    },
+    "type": "alternative-uses",
+    "title": "Four strokes, four objects",
+    "text": "Draw each of the four strokes below at the top of its own box, as described.\n\n- Stroke 1: a zigzag with three sharp peaks, about 6 cm long.\n- Stroke 2: an open spiral of two and a half turns.\n- Stroke 3: a shallow arc with a small hook at one end.\n- Stroke 4: two parallel wavy lines about 1 cm apart.\n\n(a) Turn each stroke into a recognisable object, one object per stroke. The stroke must stay clearly visible in your drawing. You may scale or rotate it.\n(b) Caption each drawing with the name of the object.\n(c) Circle the drawing you think is least obvious and say why in one line.",
+    "rules": [
+      "Pencil or pen only",
+      "4 drawings, one per stroke",
+      "Stroke must remain visible",
+      "Caption each drawing"
+    ],
+    "criteria": [
+      {
+        "name": "Originality of the readings",
+        "marks": 5
+      },
+      {
+        "name": "Stroke kept visible",
+        "marks": 4
+      },
+      {
+        "name": "Drawing clarity",
+        "marks": 3
+      },
+      {
+        "name": "Captions and note",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2017-ice-cream-cart",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2017,
+      "recalledBy": "NID booklet (Silica reprint)",
+      "adapted": true
+    },
+    "type": "observation",
+    "title": "Ice-cream cart, girl and grandfather",
+    "text": "An ice-cream cart stands on a city pavement in the evening. It has a large umbrella over it and a folding A-frame menu board beside it.\n\n(a) Draw the cart, the umbrella and the A-board on the pavement.\n(b) Draw a 5-year-old girl and her 70-year-old grandfather at the cart, buying ice cream. Their size and posture should show their ages.\n(c) Add three details of the street around them that place the scene in an Indian city.",
+    "rules": [
+      "Line only, no shading",
+      "Pencil or pen only",
+      "Both figures must appear"
+    ],
+    "criteria": [
+      {
+        "name": "Proportion of the two figures",
+        "marks": 5
+      },
+      {
+        "name": "Cart and perspective",
+        "marks": 4
+      },
+      {
+        "name": "Interaction between the characters",
+        "marks": 3
+      },
+      {
+        "name": "Setting details",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2018-five-object-story",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2018,
+      "recalledBy": "NID booklet (Silica reprint)",
+      "adapted": true
+    },
+    "type": "story",
+    "title": "Comb, scissors, matchstick, potato, ice cream",
+    "text": "(a) Write a short story, under 150 words, that uses all five of these: a comb, a pair of scissors, a matchstick, a potato and an ice cream.\n(b) Draw the most interesting scene of your story in one frame. Use no text, speech bubbles or dialogue in the drawing.",
+    "rules": [
+      "Story under 150 words",
+      "All five objects must appear in the story",
+      "One frame, no text in the drawing",
+      "Colour and shading not marked"
+    ],
+    "criteria": [
+      {
+        "name": "Story idea",
+        "marks": 5
+      },
+      {
+        "name": "Use of all five objects",
+        "marks": 3
+      },
+      {
+        "name": "Choice of scene and composition",
+        "marks": 4
+      },
+      {
+        "name": "Drawing",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2018-thumb-and-finger",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2018,
+      "recalledBy": "NID booklet (Silica reprint)",
+      "adapted": true
+    },
+    "type": "observation",
+    "title": "Used with thumb and index finger",
+    "text": "(a) Draw three objects that already exist and are operated or used with only the thumb and index finger. Show each object held in the hand, in use.\n(b) Name each object.\n(c) For one of them, write two lines on how its shape suits that grip.",
+    "rules": [
+      "Pencil or pen only",
+      "3 existing objects, each shown in the hand",
+      "Name each object"
+    ],
+    "criteria": [
+      {
+        "name": "Choice of objects",
+        "marks": 3
+      },
+      {
+        "name": "Drawing of the hand and grip",
+        "marks": 6
+      },
+      {
+        "name": "Accuracy of the objects",
+        "marks": 3
+      },
+      {
+        "name": "Note on the grip",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2018-steel-tubes",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2018,
+      "recalledBy": "NID booklet (Silica reprint)",
+      "adapted": true
+    },
+    "type": "alternative-uses",
+    "title": "Products from surplus steel tubes",
+    "text": "A tube manufacturer in Faridabad has a large stock of surplus steel tubes, 4 mm to 10 mm in outer diameter, in long lengths.\n\n(a) Sketch four new, simple products made only by bending, cutting or joining these tubes.\n(b) Give each product a name that says what it does.\n(c) Under each sketch, write one line on who uses it and where.",
+    "rules": [
+      "Pencil only",
+      "4 products",
+      "Only bending, cutting or joining the tubes",
+      "Name each product"
+    ],
+    "criteria": [
+      {
+        "name": "Originality",
+        "marks": 6
+      },
+      {
+        "name": "Fit with tube processes",
+        "marks": 5
+      },
+      {
+        "name": "Sketch clarity",
+        "marks": 5
+      },
+      {
+        "name": "Names and use notes",
+        "marks": 4
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2019-smart-horn",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2019,
+      "recalledBy": "Silica Institute",
+      "adapted": true
+    },
+    "type": "problem-solution",
+    "title": "A smart horn that cuts needless honking",
+    "text": "On Indian roads, drivers often honk when it achieves nothing. Design a smart horn that cuts needless honking for one kind of vehicle: a two-wheeler, a car, or a commercial vehicle such as a bus or truck.\n\n(a) List three situations in which drivers honk without need.\n(b) Sketch your smart horn: the device, where it sits in the vehicle and how the driver uses it. Label it.\n(c) In under 80 words, explain how it reduces honking.",
+    "rules": [
+      "Pencil or pen only",
+      "One vehicle type",
+      "3 situations",
+      "Write-up under 80 words"
+    ],
+    "criteria": [
+      {
+        "name": "Understanding of the problem",
+        "marks": 3
+      },
+      {
+        "name": "Idea",
+        "marks": 5
+      },
+      {
+        "name": "Sketch and labels",
+        "marks": 4
+      },
+      {
+        "name": "Explanation",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2019-channel-logo",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2019,
+      "recalledBy": "Silica Institute",
+      "adapted": true
+    },
+    "type": "symbols",
+    "title": "Logo and tagline for a video channel",
+    "text": "You are starting an online video channel.\n\n(a) Choose its theme and give two reasons for the choice, in under 50 words.\n(b) Draw three rough logo ideas, then develop one into a final logo.\n(c) Write a tagline for the channel of fewer than eight words.",
+    "rules": [
+      "Pencil or pen only",
+      "Colour optional, not marked",
+      "3 rough logos, 1 final logo",
+      "Reasons under 50 words",
+      "Tagline under eight words"
+    ],
+    "criteria": [
+      {
+        "name": "Theme and reasoning",
+        "marks": 3
+      },
+      {
+        "name": "Logo idea",
+        "marks": 5
+      },
+      {
+        "name": "Logo execution",
+        "marks": 4
+      },
+      {
+        "name": "Tagline",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2019-elderly-selfie",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2019,
+      "recalledBy": "Silica Institute",
+      "adapted": true
+    },
+    "type": "screens",
+    "title": "A selfie for grandma to share",
+    "text": "Mrs Joshi, 72, lives alone in Pune. Her grandchildren live in Bengaluru. She finds it hard to take a selfie on her smartphone and send it to them.\n\n(a) List three difficulties she faces with the way it is done today.\n(b) Draw four to five phone screens that show a new way for her to take a selfie and share it with her family.\n(c) Annotate each screen in one line.",
+    "rules": [
+      "Pencil or pen only",
+      "4 to 5 screens",
+      "One line of annotation per screen"
+    ],
+    "criteria": [
+      {
+        "name": "Insight into the user",
+        "marks": 3
+      },
+      {
+        "name": "Flow",
+        "marks": 5
+      },
+      {
+        "name": "Clarity of the screens",
+        "marks": 4
+      },
+      {
+        "name": "Annotations",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2020-hand-stapler",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2020,
+      "recalledBy": "Silica Institute",
+      "adapted": true
+    },
+    "type": "observation",
+    "title": "Hand stapling paper",
+    "text": "(a) Draw a person's hand holding a stapler and stapling a few sheets of paper, at the moment of pressing down.\n(b) In a smaller box, draw the stapler alone, seen from above.\n(c) Label three parts of the stapler and the part of the hand that presses it.",
+    "rules": [
+      "Pencil or pen only",
+      "Shading allowed",
+      "Label 4 parts"
+    ],
+    "criteria": [
+      {
+        "name": "Proportion of the hand",
+        "marks": 5
+      },
+      {
+        "name": "Accuracy of the stapler",
+        "marks": 4
+      },
+      {
+        "name": "Line quality and detail",
+        "marks": 3
+      },
+      {
+        "name": "Labels",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2020-hazardous-air",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2020,
+      "recalledBy": "Silica Institute",
+      "adapted": true
+    },
+    "type": "problem-solution",
+    "title": "Measures against hazardous air",
+    "text": "In many Indian cities, the winter air is hazardous to breathe.\n\n(a) List four groups of people most affected, with one line each on why.\n(b) Pick one group and sketch two measures that protect them during their daily routine. Label each.\n(c) In under 60 words, say which measure would work better and why.",
+    "rules": [
+      "Pencil or pen only",
+      "4 groups, 2 measures",
+      "Write-up under 60 words"
+    ],
+    "criteria": [
+      {
+        "name": "Insight into who is affected",
+        "marks": 3
+      },
+      {
+        "name": "Ideas",
+        "marks": 5
+      },
+      {
+        "name": "Sketches and labels",
+        "marks": 4
+      },
+      {
+        "name": "Reasoning",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2020-furniture-lettering",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2020,
+      "recalledBy": "Silica Institute",
+      "adapted": true
+    },
+    "type": "symbols",
+    "title": "Furniture names as furniture",
+    "text": "Letter each word below so that the word itself looks like the furniture it names. For example, the word CHAIR could be lettered so that its letters form the seat, back and legs of a chair.\n\nWords: COFFEE TABLE, ROCKING CHAIR, STORE CABINET, BEAN BAG.\n\n(a) Draw all four words.\n(b) For one of them, write one line on the letter that was hardest and how you solved it.",
+    "rules": [
+      "Pencil or pen only",
+      "All 4 words",
+      "Every letter must stay readable"
+    ],
+    "criteria": [
+      {
+        "name": "Resemblance to the furniture",
+        "marks": 6
+      },
+      {
+        "name": "Legibility",
+        "marks": 4
+      },
+      {
+        "name": "Letterform craft",
+        "marks": 3
+      },
+      {
+        "name": "Note",
+        "marks": 2
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2026-three-scene-change",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2026,
+      "recalledBy": "Toprankers",
+      "adapted": true
+    },
+    "type": "sequence",
+    "title": "A transformation in three scenes",
+    "text": "Show a transformation that happens over time.\n\n(a) Choose a subject: a person, a place or an object in an Indian setting. Write in one line what changes.\n(b) Draw the transformation in three scenes, one per box: before, during and after.\n(c) Give each scene a caption of under ten words.",
+    "rules": [
+      "Pencil or pen only",
+      "3 frames",
+      "Captions under ten words each"
+    ],
+    "criteria": [
+      {
+        "name": "Choice of transformation",
+        "marks": 4
+      },
+      {
+        "name": "Continuity across scenes",
+        "marks": 4
+      },
+      {
+        "name": "Drawing",
+        "marks": 4
+      },
+      {
+        "name": "Captions",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2026-plastic-crate-uses",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2026,
+      "recalledBy": "Toprankers",
+      "adapted": true
+    },
+    "type": "alternative-uses",
+    "title": "New uses for a plastic crate",
+    "text": "A rigid plastic crate, of the kind used to carry milk packets or vegetables, is about 45 cm long, 30 cm wide and 25 cm deep. It is open at the top, its walls are a grid of slots, and it has a hand-hole on each short side.\n\n(a) Sketch five uses for the crate other than carrying goods.\n(b) Name and label each use.\n(c) Pick the best one and say in one line why.",
+    "rules": [
+      "Pencil or pen only",
+      "5 uses",
+      "Name each use"
+    ],
+    "criteria": [
+      {
+        "name": "Range of uses",
+        "marks": 4
+      },
+      {
+        "name": "Originality",
+        "marks": 5
+      },
+      {
+        "name": "Sketch clarity",
+        "marks": 3
+      },
+      {
+        "name": "Names and choice",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2026-solar-battery-posts",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2026,
+      "recalledBy": "Toprankers",
+      "adapted": true
+    },
+    "type": "poster",
+    "title": "Rooftop solar, with or without a battery",
+    "text": "The Nair family in Kochi has just had solar panels fitted on their roof. The installer offers a lithium battery that stores the day's power for the evening, at extra cost.\n\n(a) In under 100 words, give your opinion: is the battery worth it for a household like theirs?\n(b) Design three social-media posts, in square frames, that their housing society could share so neighbours understand the choice. Each post has an image and one line of text.\n(c) Write a caption of under 20 words for each post.",
+    "rules": [
+      "Pencil or pen only",
+      "Opinion under 100 words",
+      "3 square posts",
+      "Captions under 20 words each"
+    ],
+    "criteria": [
+      {
+        "name": "Opinion and reasoning",
+        "marks": 4
+      },
+      {
+        "name": "Post ideas",
+        "marks": 5
+      },
+      {
+        "name": "Visual layout",
+        "marks": 3
+      },
+      {
+        "name": "Copy",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2026-bus-seat-safety",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2026,
+      "recalledBy": "Toprankers",
+      "adapted": true
+    },
+    "type": "problem-solution",
+    "title": "Child safety in bus seats",
+    "text": "Children travel to school every day in buses and vans that have no seat belts, or belts nobody uses.\n\n(a) List three ways a seated child can be hurt in a moving school bus.\n(b) Sketch two safety solutions built into the seat, other than seat belts. Label each.\n(c) In under 60 words, explain how one of them protects a child when the bus brakes suddenly.",
+    "rules": [
+      "Pencil or pen only",
+      "No seat belts",
+      "2 solutions",
+      "Write-up under 60 words"
+    ],
+    "criteria": [
+      {
+        "name": "Understanding of the risks",
+        "marks": 3
+      },
+      {
+        "name": "Ideas",
+        "marks": 5
+      },
+      {
+        "name": "Sketches and labels",
+        "marks": 4
+      },
+      {
+        "name": "Explanation",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2026-bottle-three-settings",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2026,
+      "recalledBy": "Toprankers",
+      "adapted": true
+    },
+    "type": "redesign",
+    "title": "One water bottle, three settings",
+    "text": "Redesign a water bottle for three settings: a hospital bedside, a restaurant table and a family get-together at home.\n\n(a) For each setting, write two needs the bottle must meet.\n(b) Sketch a redesigned bottle for each setting and label its features.\n(c) Under each sketch, write one line on what changed and why.",
+    "rules": [
+      "Pencil or pen only",
+      "3 bottles, one per setting",
+      "Label features"
+    ],
+    "criteria": [
+      {
+        "name": "Needs identified",
+        "marks": 3
+      },
+      {
+        "name": "Fit of each design to its setting",
+        "marks": 5
+      },
+      {
+        "name": "Sketches",
+        "marks": 4
+      },
+      {
+        "name": "Notes",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2026-hand-metaphor",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2026,
+      "recalledBy": "Toprankers",
+      "adapted": true
+    },
+    "type": "observation",
+    "title": "A hand as a metaphor",
+    "text": "Choose one: a hand holding a hammer, a hand holding a plant, or a hand holding a rope.\n\n(a) Draw it carefully, so that the drawing stands for an idea larger than the object.\n(b) Give the drawing a caption of under ten words.\n(c) In under 200 words, explain the idea and how your drawing shows it.",
+    "rules": [
+      "Pencil or pen only",
+      "Shading allowed",
+      "Caption under ten words",
+      "Write-up under 200 words"
+    ],
+    "criteria": [
+      {
+        "name": "Drawing of the hand",
+        "marks": 7
+      },
+      {
+        "name": "Strength of the metaphor",
+        "marks": 5
+      },
+      {
+        "name": "Caption",
+        "marks": 3
+      },
+      {
+        "name": "Writing",
+        "marks": 5
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2026-elderly-fall",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2026,
+      "recalledBy": "Toprankers, Getmyuni and Careers360 analyses",
+      "adapted": true
+    },
+    "type": "sequence",
+    "title": "A night-time fall at home",
+    "text": "Kamla, 78, lives with her son's family in a flat in Indore. Late at night she gets up to use the bathroom and slips on the wet floor.\n\n(a) In four frames, storyboard the moment and show how a design you propose either prevents the fall or helps her get help quickly.\n(b) Label the design in the frames where it appears.\n(c) In under 60 words, explain why it suits her.",
+    "rules": [
+      "Pencil or pen only",
+      "4 frames",
+      "Write-up under 60 words"
+    ],
+    "criteria": [
+      {
+        "name": "Understanding of the user",
+        "marks": 3
+      },
+      {
+        "name": "Design idea",
+        "marks": 5
+      },
+      {
+        "name": "Storyboard clarity",
+        "marks": 4
+      },
+      {
+        "name": "Explanation",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2026-journey-grandmother",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2026,
+      "recalledBy": "Toprankers, Getmyuni and Careers360 analyses",
+      "adapted": true
+    },
+    "type": "story",
+    "title": "Travelling with grandmother",
+    "text": "(a) Write a short story, under 150 words, about a journey you take with your grandmother, by train, bus or auto.\n(b) Illustrate one moment from the story in a single frame, with both of you in it.\n(c) Give the illustration a title of under six words.",
+    "rules": [
+      "Pencil or pen only",
+      "Story under 150 words",
+      "Single frame",
+      "Title under six words"
+    ],
+    "criteria": [
+      {
+        "name": "Story",
+        "marks": 5
+      },
+      {
+        "name": "Choice of moment",
+        "marks": 3
+      },
+      {
+        "name": "Illustration",
+        "marks": 4
+      },
+      {
+        "name": "Title",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2026-product-you-love",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2026,
+      "recalledBy": "Toprankers, Getmyuni and Careers360 analyses",
+      "adapted": true
+    },
+    "type": "observation",
+    "title": "A product you love",
+    "text": "(a) Draw a product you own and love, from two views.\n(b) Draw it in use, in your hand or in your home.\n(c) In under 150 words, write why you love it and one thing you would change.",
+    "rules": [
+      "Pencil or pen only",
+      "2 views and 1 in-use drawing",
+      "Write-up under 150 words"
+    ],
+    "criteria": [
+      {
+        "name": "Accuracy of the drawings",
+        "marks": 5
+      },
+      {
+        "name": "In-use drawing",
+        "marks": 3
+      },
+      {
+        "name": "Insight in the writing",
+        "marks": 4
+      },
+      {
+        "name": "Writing clarity",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2026-shikanji-thandai",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2026,
+      "recalledBy": "Toprankers, Getmyuni and Careers360 analyses",
+      "adapted": true
+    },
+    "type": "poster",
+    "title": "Shikanji or thandai in a bottle",
+    "text": "A small juice shop in Jaipur wants to sell its shikanji or thandai in bottles to college students.\n\n(a) Choose one drink and design the bottle label, with a brand name.\n(b) Design an A4 portrait poster that launches it.\n(c) Write a tagline of fewer than six words.",
+    "rules": [
+      "Pencil or pen only",
+      "Colour optional, not marked",
+      "1 label and 1 A4 portrait poster",
+      "Tagline under six words"
+    ],
+    "criteria": [
+      {
+        "name": "Name and label",
+        "marks": 4
+      },
+      {
+        "name": "Poster idea",
+        "marks": 5
+      },
+      {
+        "name": "Layout",
+        "marks": 3
+      },
+      {
+        "name": "Tagline",
+        "marks": 3
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "nid-2026-narrow-street-signs",
+    "source": "real",
+    "origin": {
+      "exam": "NID",
+      "year": 2026,
+      "recalledBy": "Toprankers, Getmyuni and Careers360 analyses",
+      "adapted": true
+    },
+    "type": "symbols",
+    "title": "Five signs for narrow lanes",
+    "text": "In the narrow lanes of an old city, two-wheelers, handcarts, cows and walkers share a space barely two metres wide.\n\n(a) Write five messages these lanes need, one line each.\n(b) Design a signboard for each message, using a symbol and at most three words.\n(c) Under each sign, note in one line where it should be mounted.",
+    "rules": [
+      "Pencil or pen only",
+      "5 signs",
+      "At most three words per sign",
+      "Same visual style across all five"
+    ],
+    "criteria": [
+      {
+        "name": "Choice of messages",
+        "marks": 3
+      },
+      {
+        "name": "Clarity of the symbols",
+        "marks": 6
+      },
+      {
+        "name": "Consistency of the set",
+        "marks": 3
+      },
+      {
+        "name": "Placement notes",
+        "marks": 3
+      }
+    ],
+    "images": []
+  }
+]

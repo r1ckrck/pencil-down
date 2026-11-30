@@ -9,12 +9,14 @@ import type {
   Generator,
   PartAPaper,
   PartAQuestion,
+  NidPrompt,
+  NidType,
   PartBPaper,
   PartBPrompt,
   SimpleAnswer,
   Topic,
 } from "@/content/types";
-import { SLOTS, TOPICS } from "@/content/types";
+import { NID_TYPES, SLOTS, TOPICS } from "@/content/types";
 import { openDb } from "@/db/db";
 import { CURRENT_SCHEME } from "@/engine/scoring";
 import type { Ctx } from "@/engine/session";
@@ -115,6 +117,25 @@ export function prompt(id: string, slot: PartBPrompt["slot"], source: "real" | "
   };
 }
 
+export function nidPrompt(id: string, type: NidType, source: "real" | "authored"): NidPrompt {
+  return {
+    id,
+    source,
+    origin: source === "real" ? { exam: "NID", year: 2026, recalledBy: "Test", adapted: true } : null,
+    type,
+    title: `NID ${id}`,
+    text: `(a) Draw ${id}. (b) Write under 100 words.`,
+    rules: ["Pencil or pen"],
+    criteria: [
+      { name: "a", marks: 5 },
+      { name: "b", marks: 5 },
+      { name: "c", marks: 5 },
+      { name: "d", marks: 5 },
+    ],
+    images: [],
+  };
+}
+
 // perCell real questions for every topic × format.
 export function fixtureContent(
   opts: { perCell?: number; perFormat?: Record<Format, number>; extraQuestions?: PartAQuestion[]; papers?: PartAPaper[] } = {},
@@ -151,6 +172,7 @@ export function fixtureContent(
     papers: opts.papers ?? [],
     prompts,
     bPapers,
+    nidPrompts: NID_TYPES.flatMap((t) => [nidPrompt(`nid-real-${t}`, t, "real"), nidPrompt(`nid-a-${t}-01`, t, "authored")]),
     cards,
     topicWeights: { weights: WEIGHTS },
   });

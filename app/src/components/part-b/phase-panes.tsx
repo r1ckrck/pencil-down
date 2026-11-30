@@ -26,11 +26,33 @@ const IDEAS_STEPS: Record<string, string[]> = {
     "Don't judge yet. Your first idea is rarely the best.",
     "Aim for at least three before you choose.",
   ],
+  // NID: every question has sub-parts, and most have a written part.
+  nid: [
+    "Mark every sub-part and any word limit; each one carries marks.",
+    "Sketch quick thumbnails on paper: at least three directions before you choose.",
+    "Note the words for the written part as you go, so writing takes minutes, not the Draw time.",
+  ],
+  "alternative-uses": [
+    "List as many uses as you can on paper, fast, before judging any.",
+    "Push past the obvious ones; the marks go to the unexpected but workable.",
+    "Then pick the ones the question asks for.",
+  ],
+  sequence: [
+    "Fix the story first: start, turn, end. Then split it into the frames asked.",
+    "Thumbnail every frame small before drawing any one well.",
+    "Keep the same character and viewpoint readable across frames.",
+  ],
+  screens: [
+    "List the screens asked and what each must let the user do.",
+    "Thumbnail the flow first; detail comes in Draw.",
+    "Check each screen against the user named in the question.",
+  ],
 };
+const NID_KINDS = new Set(["redesign", "poster", "symbols", "problem-solution", "observation", "story"]);
 
 /** Ideas happen on paper. The screen only says how to work and when to stop. */
 export function IdeasPane({ slot, forced, busy, onPicked }: { slot: string; forced: boolean; busy: boolean; onPicked: () => void }) {
-  const steps = IDEAS_STEPS[slot] ?? IDEAS_STEPS.default;
+  const steps = IDEAS_STEPS[slot] ?? (NID_KINDS.has(slot) ? IDEAS_STEPS.nid : IDEAS_STEPS.default);
   return (
     <div className="flex flex-col gap-4" data-testid="ideas-pane">
       <section className="flex flex-col gap-2 rounded-md bg-code p-4">

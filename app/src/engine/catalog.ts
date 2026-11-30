@@ -1,8 +1,9 @@
 // What the start screens can offer: papers, topics, slots, playbooks, pool counts.
-import { SLOTS, TOPICS } from "../content/types";
+import { NID_TYPES, SLOTS, TOPICS } from "../content/types";
+import { NID_SQL } from "./kinds";
 import { getSettings } from "./settings";
 import { type Ctx, poolState } from "./session";
-import { isEligible } from "./selection";
+import { isEligible, leastPractisedNidType } from "./selection";
 
 export function catalog(ctx: Ctx) {
   const { content, generators, db } = ctx;
@@ -52,5 +53,29 @@ export function catalog(ctx: Ctx) {
       prompts: content.prompts.length,
       cards: content.cards.length,
     },
+  };
+}
+
+// NID Prelims start screen (spec §5.8): the nine types with pool counts, and the least practised one.
+export function nidCatalog(ctx: Ctx) {
+  const { content, db } = ctx;
+  const pool = poolState(db);
+  const counts = Object.fromEntries(
+    (
+      db
+        .prepare(`SELECT a.slot, COUNT(*) AS n FROM b_attempts a JOIN sessions s ON s.id = a.session_id WHERE ${NID_SQL} GROUP BY a.slot`)
+        .all() as { slot: string; n: number }[]
+    ).map((r) => [r.slot, r.n]),
+  );
+  return {
+    defaultMode: getSettings(db).lastMode,
+    leastPractised: leastPractisedNidType(counts),
+    types: NID_TYPES.map((t) => ({
+      type: t,
+      prompts: content.nidPrompts.filter((p) => p.type === t).length,
+      unseen: content.nidPrompts.filter((p) => p.type === t && !pool.seen.has(p.id)).length,
+      attempts: counts[t] ?? 0,
+    })),
+    counts: { prompts: content.nidPrompts.length, unseen: content.nidPrompts.filter((p) => !pool.seen.has(p.id)).length },
   };
 }

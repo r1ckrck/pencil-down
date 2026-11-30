@@ -58,6 +58,8 @@ export const KIND_LABEL: Record<Kind, string> = {
   "b-mock": "Part B mock",
   "b-past-paper": "Part B past paper",
   full: "Full exam",
+  "nid-paper": "NID paper",
+  "nid-drill": "NID question",
 };
 
 export const MODE_LABEL: Record<Mode, string> = { easy: "Easy", hard: "Hard", custom: "Custom" };
@@ -77,6 +79,7 @@ const PART_A_KINDS: Kind[] = ["mock", "drill", "revisit", "past-paper"];
 export function sessionHref(kind: Kind | string, id: number): string {
   if ((PART_A_KINDS as string[]).includes(kind)) return `/part-a/${id}`;
   if (kind === "full") return `/exam/${id}`;
+  if (kind.startsWith("nid-")) return `/nid/${id}`;
   return `/part-b/${id}`;
 }
 

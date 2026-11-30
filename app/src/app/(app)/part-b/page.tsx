@@ -9,7 +9,7 @@ import { today } from "@/engine/progress";
 import { getSettings } from "@/engine/settings";
 import { getCtx } from "@/server/api";
 
-export const metadata: Metadata = { title: "Part B" };
+export const metadata: Metadata = { title: "CEED Part B" };
 
 async function Hub() {
   await connection();
@@ -36,7 +36,7 @@ async function Hub() {
 export default function PartBPage() {
   return (
     <>
-      <PageHeader eyebrow="Part B" index="02" title="Part B">
+      <PageHeader eyebrow="CEED" index="02" title="CEED Part B">
         Read once, decide fast, commit, then draw. The paper does the drawing; this is the coach and the clock.
       </PageHeader>
       <Suspense fallback={<p className="font-mono text-label uppercase text-mute">Loading</p>}>
